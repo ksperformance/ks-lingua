@@ -1,0 +1,4326 @@
+{
+"book": "Angielski nie gryzie",
+"decks": [
+{
+"deck": "Rozdz. 1 – Alfabet i wymowa",
+"items": [
+{
+"en": "about",
+"pl": "o"
+},
+{
+"en": "agency",
+"pl": "agencja"
+},
+{
+"en": "airplane",
+"pl": "samolot"
+},
+{
+"en": "apartment",
+"pl": "mieszkanie"
+},
+{
+"en": "apple",
+"pl": "jabłko"
+},
+{
+"en": "baby",
+"pl": "niemowlę"
+},
+{
+"en": "back",
+"pl": "plecy"
+},
+{
+"en": "bathroom",
+"pl": "łazienka"
+},
+{
+"en": "beach",
+"pl": "plaża"
+},
+{
+"en": "beautiful",
+"pl": "piękny"
+},
+{
+"en": "beef",
+"pl": "wołowina"
+},
+{
+"en": "beer",
+"pl": "piwo"
+},
+{
+"en": "behind",
+"pl": "za"
+},
+{
+"en": "belly",
+"pl": "brzuch"
+},
+{
+"en": "black",
+"pl": "czarny"
+},
+{
+"en": "book",
+"pl": "książka"
+},
+{
+"en": "boss",
+"pl": "szef"
+},
+{
+"en": "breast",
+"pl": "pierś"
+},
+{
+"en": "bun",
+"pl": "bułka"
+},
+{
+"en": "burn",
+"pl": "oparzyć"
+},
+{
+"en": "bus",
+"pl": "autobus"
+},
+{
+"en": "butter",
+"pl": "masło"
+},
+{
+"en": "car",
+"pl": "samochód"
+},
+{
+"en": "castle",
+"pl": "zamek"
+},
+{
+"en": "cat",
+"pl": "kot"
+},
+{
+"en": "cave",
+"pl": "jaskinia"
+},
+{
+"en": "centre",
+"pl": "centrum"
+},
+{
+"en": "chair",
+"pl": "krzesło"
+},
+{
+"en": "cheese",
+"pl": "ser żółty"
+},
+{
+"en": "chemist",
+"pl": "apteka"
+},
+{
+"en": "cheque",
+"pl": "czek"
+},
+{
+"en": "cherry",
+"pl": "wiśnia"
+},
+{
+"en": "chess",
+"pl": "szachy"
+},
+{
+"en": "chicken",
+"pl": "kurczak"
+},
+{
+"en": "chips",
+"pl": "frytki"
+},
+{
+"en": "church",
+"pl": "kościół"
+},
+{
+"en": "cinema",
+"pl": "kino"
+},
+{
+"en": "city",
+"pl": "miasto"
+},
+{
+"en": "climb",
+"pl": "wspinać się"
+},
+{
+"en": "clock",
+"pl": "zegar"
+},
+{
+"en": "come",
+"pl": "przyjść"
+},
+{
+"en": "could",
+"pl": "mógłbym"
+},
+{
+"en": "cucumber",
+"pl": "ogórek"
+},
+{
+"en": "cup",
+"pl": "filiżanka"
+},
+{
+"en": "dangerous",
+"pl": "niebezpieczny"
+},
+{
+"en": "date",
+"pl": "data"
+},
+{
+"en": "departure",
+"pl": "odlot"
+},
+{
+"en": "desert",
+"pl": "pustynia"
+},
+{
+"en": "dish",
+"pl": "danie"
+},
+{
+"en": "documents",
+"pl": "dokumenty"
+},
+{
+"en": "dress",
+"pl": "sukienka"
+},
+{
+"en": "dry",
+"pl": "suchy, wytrawny"
+},
+{
+"en": "duty",
+"pl": "cło"
+},
+{
+"en": "early",
+"pl": "wcześnie"
+},
+{
+"en": "easy-going",
+"pl": "niefrasobliwy"
+},
+{
+"en": "engineer",
+"pl": "inżynier"
+},
+{
+"en": "envelope",
+"pl": "koperta"
+},
+{
+"en": "face",
+"pl": "twarz"
+},
+{
+"en": "family",
+"pl": "rodzina"
+},
+{
+"en": "fine",
+"pl": "dobrze"
+},
+{
+"en": "fish",
+"pl": "ryba"
+},
+{
+"en": "fog",
+"pl": "mgła"
+},
+{
+"en": "gap",
+"pl": "luka"
+},
+{
+"en": "gate",
+"pl": "bramka"
+},
+{
+"en": "generous",
+"pl": "hojny"
+},
+{
+"en": "ginger",
+"pl": "imbir"
+},
+{
+"en": "gloves",
+"pl": "rękawice"
+},
+{
+"en": "good",
+"pl": "dobry"
+},
+{
+"en": "great",
+"pl": "wspaniały"
+},
+{
+"en": "green",
+"pl": "zielony"
+},
+{
+"en": "guide",
+"pl": "przewodnik"
+},
+{
+"en": "hair",
+"pl": "włosy"
+},
+{
+"en": "happy",
+"pl": "szczęśliwy"
+},
+{
+"en": "he",
+"pl": "on"
+},
+{
+"en": "head",
+"pl": "głowa"
+},
+{
+"en": "heart",
+"pl": "serce"
+},
+{
+"en": "help",
+"pl": "pomóc"
+},
+{
+"en": "hope",
+"pl": "nadzieja"
+},
+{
+"en": "hot",
+"pl": "gorący"
+},
+{
+"en": "house",
+"pl": "dom"
+},
+{
+"en": "ice",
+"pl": "lód"
+},
+{
+"en": "jacket",
+"pl": "kurtka"
+},
+{
+"en": "jam",
+"pl": "dżem"
+},
+{
+"en": "January",
+"pl": "styczeń"
+},
+{
+"en": "jealousy",
+"pl": "zazdrość"
+},
+{
+"en": "job",
+"pl": "praca"
+},
+{
+"en": "journalist",
+"pl": "dziennikarz"
+},
+{
+"en": "journey",
+"pl": "podróż"
+},
+{
+"en": "July",
+"pl": "lipiec"
+},
+{
+"en": "June",
+"pl": "czerwiec"
+},
+{
+"en": "lake",
+"pl": "jezioro"
+},
+{
+"en": "late",
+"pl": "późno"
+},
+{
+"en": "less",
+"pl": "mniej"
+},
+{
+"en": "lift",
+"pl": "winda"
+},
+{
+"en": "like",
+"pl": "lubić"
+},
+{
+"en": "live",
+"pl": "żyć, mieszkać"
+},
+{
+"en": "look",
+"pl": "patrzeć"
+},
+{
+"en": "love",
+"pl": "kochać, miłość"
+},
+{
+"en": "make",
+"pl": "robić"
+},
+{
+"en": "man",
+"pl": "mężczyzna"
+},
+{
+"en": "mean",
+"pl": "skąpy"
+},
+{
+"en": "monkey",
+"pl": "małpa"
+},
+{
+"en": "more",
+"pl": "więcej"
+},
+{
+"en": "mug",
+"pl": "kubek"
+},
+{
+"en": "museum",
+"pl": "muzeum"
+},
+{
+"en": "my",
+"pl": "mój"
+},
+{
+"en": "navy blue",
+"pl": "granatowy"
+},
+{
+"en": "nephew",
+"pl": "siostrzeniec"
+},
+{
+"en": "nice",
+"pl": "miły"
+},
+{
+"en": "noodles",
+"pl": "makaron"
+},
+{
+"en": "open",
+"pl": "otwierać"
+},
+{
+"en": "opposite",
+"pl": "naprzeciw"
+},
+{
+"en": "painkiller",
+"pl": "środek przeciwbólowy"
+},
+{
+"en": "pants",
+"pl": "majtki"
+},
+{
+"en": "party",
+"pl": "przyjęcie"
+},
+{
+"en": "peach",
+"pl": "brzoskwinia"
+},
+{
+"en": "pessimist",
+"pl": "pesymista"
+},
+{
+"en": "phone",
+"pl": "telefon"
+},
+{
+"en": "photo",
+"pl": "zdjęcia"
+},
+{
+"en": "police",
+"pl": "policja"
+},
+{
+"en": "post",
+"pl": "poczta"
+},
+{
+"en": "pretty",
+"pl": "ładny"
+},
+{
+"en": "psychology",
+"pl": "psychologia"
+},
+{
+"en": "put",
+"pl": "położyć"
+},
+{
+"en": "qualifications",
+"pl": "kwalifikacje"
+},
+{
+"en": "quarter",
+"pl": "kwadrans"
+},
+{
+"en": "quite",
+"pl": "dość, całkiem"
+},
+{
+"en": "rice",
+"pl": "ryż"
+},
+{
+"en": "right",
+"pl": "prawy, właściwy"
+},
+{
+"en": "route",
+"pl": "trasa"
+},
+{
+"en": "running",
+"pl": "bieganie"
+},
+{
+"en": "sad",
+"pl": "smutny"
+},
+{
+"en": "sailing",
+"pl": "żeglowanie"
+},
+{
+"en": "school",
+"pl": "szkoła"
+},
+{
+"en": "scuba-diving",
+"pl": "nurkowanie"
+},
+{
+"en": "sea",
+"pl": "morze"
+},
+{
+"en": "she",
+"pl": "ona"
+},
+{
+"en": "ship",
+"pl": "statek"
+},
+{
+"en": "shower",
+"pl": "prysznic"
+},
+{
+"en": "shy",
+"pl": "nieśmiały"
+},
+{
+"en": "sick",
+"pl": "chory"
+},
+{
+"en": "something",
+"pl": "coś"
+},
+{
+"en": "soup",
+"pl": "zupa"
+},
+{
+"en": "spoon",
+"pl": "łyżka"
+},
+{
+"en": "square",
+"pl": "plac"
+},
+{
+"en": "straight",
+"pl": "prosto"
+},
+{
+"en": "stubborn",
+"pl": "uparty"
+},
+{
+"en": "sugar",
+"pl": "cukier"
+},
+{
+"en": "sunbathe",
+"pl": "opalać się"
+},
+{
+"en": "supper",
+"pl": "kolacja"
+},
+{
+"en": "surgeon",
+"pl": "chirurg"
+},
+{
+"en": "surname",
+"pl": "nazwisko"
+},
+{
+"en": "sweater",
+"pl": "sweter"
+},
+{
+"en": "sweet",
+"pl": "słodki"
+},
+{
+"en": "take",
+"pl": "wziąć"
+},
+{
+"en": "tent",
+"pl": "namiot"
+},
+{
+"en": "thank",
+"pl": "dziękować"
+},
+{
+"en": "that",
+"pl": "tamto"
+},
+{
+"en": "theatre",
+"pl": "teatr"
+},
+{
+"en": "there",
+"pl": "tam"
+},
+{
+"en": "thigh",
+"pl": "udo"
+},
+{
+"en": "think",
+"pl": "myśleć"
+},
+{
+"en": "this",
+"pl": "to"
+},
+{
+"en": "time",
+"pl": "czas"
+},
+{
+"en": "too",
+"pl": "zbyt"
+},
+{
+"en": "tourist",
+"pl": "turysta"
+},
+{
+"en": "train",
+"pl": "pociąg"
+},
+{
+"en": "travel",
+"pl": "podróżować"
+},
+{
+"en": "trip",
+"pl": "wycieczka"
+},
+{
+"en": "try",
+"pl": "próbować"
+},
+{
+"en": "turn",
+"pl": "skręcić"
+},
+{
+"en": "ugly",
+"pl": "brzydki"
+},
+{
+"en": "underground",
+"pl": "metro"
+},
+{
+"en": "veal",
+"pl": "cielęcina"
+},
+{
+"en": "vest",
+"pl": "podkoszulek"
+},
+{
+"en": "wake up",
+"pl": "budzić się"
+},
+{
+"en": "wash",
+"pl": "myć"
+},
+{
+"en": "water",
+"pl": "woda"
+},
+{
+"en": "we",
+"pl": "my"
+},
+{
+"en": "weather",
+"pl": "pogoda"
+},
+{
+"en": "what",
+"pl": "co"
+},
+{
+"en": "when",
+"pl": "kiedy"
+},
+{
+"en": "where",
+"pl": "gdzie"
+},
+{
+"en": "which",
+"pl": "który"
+},
+{
+"en": "white",
+"pl": "biały"
+},
+{
+"en": "who",
+"pl": "kto"
+},
+{
+"en": "whole",
+"pl": "cały"
+},
+{
+"en": "whose",
+"pl": "czyj"
+},
+{
+"en": "why",
+"pl": "dlaczego"
+},
+{
+"en": "wind",
+"pl": "wiatr"
+},
+{
+"en": "window",
+"pl": "okno"
+},
+{
+"en": "wool",
+"pl": "wełna"
+},
+{
+"en": "yes",
+"pl": "tak"
+},
+{
+"en": "you",
+"pl": "ty"
+},
+{
+"en": "your",
+"pl": "twój"
+}
+]
+},
+{
+"deck": "Rozdz. 2 – Pierwsze kontakty",
+"items": [
+{
+"en": "yes",
+"pl": "tak"
+},
+{
+"en": "no",
+"pl": "nie"
+},
+{
+"en": "Thank you!",
+"pl": "Dziękuję!"
+},
+{
+"en": "Thanks!",
+"pl": "Dzięki!"
+},
+{
+"en": "Here you go.",
+"pl": "Proszę. (podając coś)"
+},
+{
+"en": "Please.",
+"pl": "Proszę. (prosząc o coś)"
+},
+{
+"en": "Excuse me.",
+"pl": "Przepraszam."
+},
+{
+"en": "Sorry.",
+"pl": "Przepraszam."
+},
+{
+"en": "Good morning, Mr Brown!",
+"pl": "Dzień dobry, Panie Brown! (rano)"
+},
+{
+"en": "Good afternoon, Miss Jones!",
+"pl": "Dzień dobry, Panno Jones! (po południu)"
+},
+{
+"en": "Good evening, Missis Black!",
+"pl": "Dobry wieczór, Panno Black!"
+},
+{
+"en": "Hi, Jack!",
+"pl": "Cześć, Jack! (powitanie)"
+},
+{
+"en": "Bye, Sue!",
+"pl": "Cześć, Sue! (pożegnanie)"
+},
+{
+"en": "Hello!",
+"pl": "Cześć, dzień dobry!"
+},
+{
+"en": "Good night!",
+"pl": "Dobranoc!"
+},
+{
+"en": "Goodbye!",
+"pl": "Do widzenia!"
+},
+{
+"en": "See you!",
+"pl": "Do zobaczenia! / Na razie!"
+},
+{
+"en": "Pleased to meet you! / Nice to meet you!",
+"pl": "Miło mi!"
+},
+{
+"en": "How are you?",
+"pl": "Jak się masz? / Jak się Pan / Pani miewa?"
+},
+{
+"en": "I'm fine, thank you! And you?",
+"pl": "Bardzo dobrze, dziękuję! A ty? / A Pan / Pani?"
+},
+{
+"en": "What's up?",
+"pl": "Jak leci?"
+},
+{
+"en": "Not much, nothing new.",
+"pl": "Niezbyt wiele, nic nowego."
+},
+{
+"en": "Take care!",
+"pl": "Trzymaj się!"
+},
+{
+"en": "What's your name?",
+"pl": "Jak się nazywasz? / Jak masz na imię?"
+},
+{
+"en": "What's your nationality?",
+"pl": "Jakiej jesteś narodowości?"
+},
+{
+"en": "Where are you from?",
+"pl": "Skąd jesteś? / Skąd Pan / Pani jest?"
+},
+{
+"en": "I'm from London / Dallas / Warsaw.",
+"pl": "Jestem z Londynu / Dallas / Warszawy."
+},
+{
+"en": "I'm a foreigner.",
+"pl": "Jestem obcokrajowcem."
+},
+{
+"en": "I'm Polish.",
+"pl": "Jestem Polakiem / Polką."
+},
+{
+"en": "Where do you live?",
+"pl": "Gdzie mieszkasz?"
+},
+{
+"en": "I live in Warsaw at 12 Hoża Street.",
+"pl": "Mieszkam w Warszawie na ulicy Hożej 12."
+},
+{
+"en": "This is my friend, Alex.",
+"pl": "To jest mój kolega Alex."
+},
+{
+"en": "This is a friend of mine, Ellen.",
+"pl": "To jest moja koleżanka Ellen."
+},
+{
+"en": "What languages do you speak?",
+"pl": "Jakimi językami mówisz?"
+},
+{
+"en": "I speak German, French, Spanish, Polish, English and Italian.",
+"pl": "Mówię po niemiecku, francusku, hiszpańsku, polsku, angielsku i włosku."
+},
+{
+"en": "How do you say \"......\" in English?",
+"pl": "Jak się mówi po angielsku \"......\"?"
+},
+{
+"en": "at school",
+"pl": "w szkole"
+},
+{
+"en": "a teacher",
+"pl": "nauczyciel / nauczycielka"
+},
+{
+"en": "from here",
+"pl": "stąd"
+},
+{
+"en": "who",
+"pl": "kto"
+},
+{
+"en": "this",
+"pl": "ten, ta, to"
+},
+{
+"en": "tired",
+"pl": "zmęczony"
+},
+{
+"en": "bored",
+"pl": "znudzony"
+},
+{
+"en": "to learn",
+"pl": "uczyć się"
+},
+{
+"en": "names",
+"pl": "imiona"
+},
+{
+"en": "everyone",
+"pl": "każdy (tu: wszyscy)"
+},
+{
+"en": "later",
+"pl": "później"
+},
+{
+"en": "colleague",
+"pl": "współpracownik, kolega z pracy"
+}
+]
+},
+{
+"deck": "Rozdz. 3 – Czas i liczby",
+"items": [
+{
+"en": "zero",
+"pl": "zero"
+},
+{
+"en": "one",
+"pl": "jeden"
+},
+{
+"en": "two",
+"pl": "dwa"
+},
+{
+"en": "three",
+"pl": "trzy"
+},
+{
+"en": "four",
+"pl": "cztery"
+},
+{
+"en": "five",
+"pl": "pięć"
+},
+{
+"en": "six",
+"pl": "sześć"
+},
+{
+"en": "seven",
+"pl": "siedem"
+},
+{
+"en": "eight",
+"pl": "osiem"
+},
+{
+"en": "nine",
+"pl": "dziewięć"
+},
+{
+"en": "ten",
+"pl": "dziesięć"
+},
+{
+"en": "eleven",
+"pl": "jedenaście"
+},
+{
+"en": "twelve",
+"pl": "dwanaście"
+},
+{
+"en": "thirteen",
+"pl": "trzynaście"
+},
+{
+"en": "fourteen",
+"pl": "czternaście"
+},
+{
+"en": "fifteen",
+"pl": "piętnaście"
+},
+{
+"en": "sixteen",
+"pl": "szesnaście"
+},
+{
+"en": "seventeen",
+"pl": "siedemnaście"
+},
+{
+"en": "eighteen",
+"pl": "osiemnaście"
+},
+{
+"en": "nineteen",
+"pl": "dziewiętnaście"
+},
+{
+"en": "twenty",
+"pl": "dwadzieścia"
+},
+{
+"en": "thirty",
+"pl": "trzydzieści"
+},
+{
+"en": "forty",
+"pl": "czterdzieści"
+},
+{
+"en": "fifty",
+"pl": "pięćdziesiąt"
+},
+{
+"en": "sixty",
+"pl": "sześćdziesiąt"
+},
+{
+"en": "seventy",
+"pl": "siedemdziesiąt"
+},
+{
+"en": "eighty",
+"pl": "osiemdziesiąt"
+},
+{
+"en": "ninety",
+"pl": "dziewięćdziesiąt"
+},
+{
+"en": "one hundred",
+"pl": "sto"
+},
+{
+"en": "two hundred",
+"pl": "dwieście"
+},
+{
+"en": "three hundred",
+"pl": "trzysta"
+},
+{
+"en": "four hundred",
+"pl": "czterysta"
+},
+{
+"en": "five hundred",
+"pl": "pięćset"
+},
+{
+"en": "six hundred",
+"pl": "sześćset"
+},
+{
+"en": "seven hundred",
+"pl": "siedemset"
+},
+{
+"en": "eight hundred",
+"pl": "osiemset"
+},
+{
+"en": "nine hundred",
+"pl": "dziewięćset"
+},
+{
+"en": "one thousand",
+"pl": "tysiąc"
+},
+{
+"en": "Monday",
+"pl": "poniedziałek"
+},
+{
+"en": "Tuesday",
+"pl": "wtorek"
+},
+{
+"en": "Wednesday",
+"pl": "środa"
+},
+{
+"en": "Thursday",
+"pl": "czwartek"
+},
+{
+"en": "Friday",
+"pl": "piątek"
+},
+{
+"en": "Saturday",
+"pl": "sobota"
+},
+{
+"en": "Sunday",
+"pl": "niedziela"
+},
+{
+"en": "on (Monday)",
+"pl": "w (poniedziałek)"
+},
+{
+"en": "last (Tuesday)",
+"pl": "w ostatni (wtorek)"
+},
+{
+"en": "next (Wednesday)",
+"pl": "w następną (środę)"
+},
+{
+"en": "every (Saturday)",
+"pl": "w każdą (sobotę)"
+},
+{
+"en": "year",
+"pl": "rok"
+},
+{
+"en": "month",
+"pl": "miesiąc"
+},
+{
+"en": "day",
+"pl": "dzień"
+},
+{
+"en": "night",
+"pl": "noc"
+},
+{
+"en": "hour",
+"pl": "godzina"
+},
+{
+"en": "minute",
+"pl": "minuta"
+},
+{
+"en": "always",
+"pl": "zawsze"
+},
+{
+"en": "every day",
+"pl": "codziennie"
+},
+{
+"en": "usually",
+"pl": "zazwyczaj"
+},
+{
+"en": "often",
+"pl": "często"
+},
+{
+"en": "sometimes",
+"pl": "czasami"
+},
+{
+"en": "rarely / seldom",
+"pl": "rzadko"
+},
+{
+"en": "never",
+"pl": "nigdy"
+},
+{
+"en": "today",
+"pl": "dzisiaj"
+},
+{
+"en": "yesterday",
+"pl": "wczoraj"
+},
+{
+"en": "tomorrow",
+"pl": "jutro"
+},
+{
+"en": "this year",
+"pl": "w tym roku"
+},
+{
+"en": "last / next year",
+"pl": "w zeszłym / przyszłym roku"
+},
+{
+"en": "this month",
+"pl": "w tym miesiącu"
+},
+{
+"en": "What time is it?",
+"pl": "Która jest godzina?"
+},
+{
+"en": "It's 10 o'clock.",
+"pl": "Jest 10.00."
+},
+{
+"en": "It's half past one. / It's one-thirty.",
+"pl": "Jest 13.30."
+},
+{
+"en": "It's 5 p.m.",
+"pl": "Jest 17.00."
+},
+{
+"en": "It's a quarter past two.",
+"pl": "Jest 14.15."
+},
+{
+"en": "It's five to twelve.",
+"pl": "Jest 11.55."
+},
+{
+"en": "What time...?",
+"pl": "O której godzinie...?"
+},
+{
+"en": "in the morning",
+"pl": "rano"
+},
+{
+"en": "in the afternoon",
+"pl": "po południu"
+},
+{
+"en": "in the evening",
+"pl": "wieczorem"
+},
+{
+"en": "at noon",
+"pl": "w południe"
+},
+{
+"en": "at night",
+"pl": "w nocy"
+},
+{
+"en": "at midnight",
+"pl": "o północy"
+},
+{
+"en": "date",
+"pl": "data"
+},
+{
+"en": "What's the date today?",
+"pl": "Który dzisiaj jest?"
+},
+{
+"en": "Today is the fifteenth of February 2011.",
+"pl": "Dziś jest 15. lutego 2011 roku."
+},
+{
+"en": "When were you born?",
+"pl": "Kiedy się urodziłeś / urodziłaś?"
+},
+{
+"en": "I was born on the tenth of March 1991.",
+"pl": "Urodziłem / Urodziłam się 10. marca 1991 roku."
+},
+{
+"en": "How old are you?",
+"pl": "Ile masz lat?"
+},
+{
+"en": "I'm twenty-three years old.",
+"pl": "Mam 23 lata."
+},
+{
+"en": "birthday",
+"pl": "urodziny"
+},
+{
+"en": "Christmas",
+"pl": "Boże Narodzenie"
+},
+{
+"en": "New Year's Eve",
+"pl": "Sylwester"
+},
+{
+"en": "Easter",
+"pl": "Wielkanoc"
+},
+{
+"en": "New Year's Day",
+"pl": "Nowy Rok"
+},
+{
+"en": "Halloween",
+"pl": "Zaduszki"
+}
+]
+},
+{
+"deck": "Rozdz. 4 – Człowiek i rodzina",
+"items": [
+{
+"en": "man (l.mn. men)",
+"pl": "człowiek, mężczyzna"
+},
+{
+"en": "people",
+"pl": "ludzie"
+},
+{
+"en": "woman (l.mn. women)",
+"pl": "kobieta"
+},
+{
+"en": "boy",
+"pl": "chłopak"
+},
+{
+"en": "girl",
+"pl": "dziewczyna"
+},
+{
+"en": "baby (l.mn. babies)",
+"pl": "dziecko (niemowlę)"
+},
+{
+"en": "child (l.mn. children)",
+"pl": "dziecko"
+},
+{
+"en": "kid",
+"pl": "dziecko, dzieciak"
+},
+{
+"en": "young",
+"pl": "młody"
+},
+{
+"en": "adult",
+"pl": "dorosły"
+},
+{
+"en": "old",
+"pl": "stary"
+},
+{
+"en": "head",
+"pl": "głowa"
+},
+{
+"en": "hair",
+"pl": "włosy"
+},
+{
+"en": "eye / eyes",
+"pl": "oko / oczy"
+},
+{
+"en": "nose",
+"pl": "nos"
+},
+{
+"en": "mouth / lips",
+"pl": "usta"
+},
+{
+"en": "ear",
+"pl": "ucho / uszy"
+},
+{
+"en": "tooth (l.mn. teeth)",
+"pl": "ząb (zęby)"
+},
+{
+"en": "stomach",
+"pl": "brzuch"
+},
+{
+"en": "back",
+"pl": "plecy"
+},
+{
+"en": "hand",
+"pl": "ręka / dłoń"
+},
+{
+"en": "arm",
+"pl": "ramię"
+},
+{
+"en": "leg",
+"pl": "noga"
+},
+{
+"en": "neck",
+"pl": "szyja"
+},
+{
+"en": "short",
+"pl": "niski"
+},
+{
+"en": "tall",
+"pl": "wysoki"
+},
+{
+"en": "fat",
+"pl": "gruby"
+},
+{
+"en": "skinny",
+"pl": "chudy"
+},
+{
+"en": "slim",
+"pl": "szczupły"
+},
+{
+"en": "pretty",
+"pl": "ładny"
+},
+{
+"en": "handsome",
+"pl": "przystojny"
+},
+{
+"en": "ugly",
+"pl": "brzydki"
+},
+{
+"en": "cheerful",
+"pl": "wesoły"
+},
+{
+"en": "kind",
+"pl": "miły, sympatyczny"
+},
+{
+"en": "touchy",
+"pl": "drażliwy"
+},
+{
+"en": "stubborn",
+"pl": "uparty"
+},
+{
+"en": "long / short hair",
+"pl": "długie / krótkie włosy"
+},
+{
+"en": "straight / curly",
+"pl": "proste / kręcone"
+},
+{
+"en": "family",
+"pl": "rodzina"
+},
+{
+"en": "wife (l.mn. wives)",
+"pl": "żona"
+},
+{
+"en": "husband",
+"pl": "mąż"
+},
+{
+"en": "parents",
+"pl": "rodzice"
+},
+{
+"en": "mother",
+"pl": "matka"
+},
+{
+"en": "father",
+"pl": "ojciec"
+},
+{
+"en": "son",
+"pl": "syn"
+},
+{
+"en": "daughter",
+"pl": "córka"
+},
+{
+"en": "grandpa / grandma",
+"pl": "dziadek / babcia"
+},
+{
+"en": "uncle",
+"pl": "wujek"
+},
+{
+"en": "aunt",
+"pl": "ciocia"
+},
+{
+"en": "brother",
+"pl": "brat"
+},
+{
+"en": "sister",
+"pl": "siostra"
+},
+{
+"en": "nephew",
+"pl": "siostrzeniec"
+},
+{
+"en": "niece",
+"pl": "siostrzenica"
+},
+{
+"en": "grandchild (l.mn. grandchildren)",
+"pl": "wnuk / wnuczka"
+},
+{
+"en": "grandson",
+"pl": "wnuk"
+},
+{
+"en": "granddaughter",
+"pl": "wnuczka"
+},
+{
+"en": "cousin",
+"pl": "kuzyn / kuzynka"
+},
+{
+"en": "father-in-law / mother-in-law",
+"pl": "teść / teściowa"
+},
+{
+"en": "boyfriend / girlfriend",
+"pl": "chłopak / dziewczyna (sympatia)"
+},
+{
+"en": "friend",
+"pl": "kolega / koleżanka"
+},
+{
+"en": "best friend",
+"pl": "najlepszy przyjaciel / najlepsza przyjaciółka"
+},
+{
+"en": "Have you got any brothers or sisters?",
+"pl": "Czy masz rodzeństwo?"
+},
+{
+"en": "Yes, I have a brother.",
+"pl": "Tak, mam brata."
+},
+{
+"en": "Have you got any children?",
+"pl": "Czy masz dzieci?"
+},
+{
+"en": "No, I haven't got any children.",
+"pl": "Nie, nie mam dzieci."
+},
+{
+"en": "dark",
+"pl": "ciemny"
+},
+{
+"en": "brown",
+"pl": "brązowy"
+},
+{
+"en": "blonde",
+"pl": "blond"
+},
+{
+"en": "blue",
+"pl": "niebieski"
+},
+{
+"en": "to be married",
+"pl": "być w małżeństwie"
+},
+{
+"en": "too",
+"pl": "też, również"
+},
+{
+"en": "to live",
+"pl": "mieszkać, żyć"
+},
+{
+"en": "smile",
+"pl": "uśmiech"
+},
+{
+"en": "white",
+"pl": "biały"
+},
+{
+"en": "face",
+"pl": "twarz"
+}
+]
+},
+{
+"deck": "Rozdz. 5 – Dom i czynności codzienne",
+"items": [
+{
+"en": "house",
+"pl": "dom (budynek)"
+},
+{
+"en": "home",
+"pl": "dom (miejsce, w którym się mieszka)"
+},
+{
+"en": "building",
+"pl": "budynek"
+},
+{
+"en": "flat",
+"pl": "mieszkanie"
+},
+{
+"en": "kitchen",
+"pl": "kuchnia"
+},
+{
+"en": "bathroom",
+"pl": "łazienka"
+},
+{
+"en": "room",
+"pl": "pokój"
+},
+{
+"en": "bedroom",
+"pl": "sypialnia"
+},
+{
+"en": "eating room",
+"pl": "jadalnia"
+},
+{
+"en": "living room",
+"pl": "salon"
+},
+{
+"en": "stairs",
+"pl": "schody"
+},
+{
+"en": "hallway",
+"pl": "przedpokój"
+},
+{
+"en": "furniture",
+"pl": "meble"
+},
+{
+"en": "bed",
+"pl": "łóżko"
+},
+{
+"en": "lamp",
+"pl": "lampa"
+},
+{
+"en": "wardrobe",
+"pl": "szafa"
+},
+{
+"en": "shelf",
+"pl": "półka"
+},
+{
+"en": "chair",
+"pl": "krzesło"
+},
+{
+"en": "desk",
+"pl": "biurko"
+},
+{
+"en": "table",
+"pl": "stół"
+},
+{
+"en": "armchair",
+"pl": "fotel"
+},
+{
+"en": "shower",
+"pl": "prysznic"
+},
+{
+"en": "bath",
+"pl": "wanna"
+},
+{
+"en": "fridge",
+"pl": "lodówka"
+},
+{
+"en": "iron",
+"pl": "żelazko"
+},
+{
+"en": "washing machine",
+"pl": "pralka"
+},
+{
+"en": "cooker",
+"pl": "kuchenka"
+},
+{
+"en": "to wake up",
+"pl": "budzić się"
+},
+{
+"en": "to get up",
+"pl": "wstawać"
+},
+{
+"en": "to brush one's teeth",
+"pl": "myć zęby"
+},
+{
+"en": "to get dressed",
+"pl": "ubierać się"
+},
+{
+"en": "to go to work",
+"pl": "iść do pracy"
+},
+{
+"en": "to cook",
+"pl": "gotować"
+},
+{
+"en": "to eat",
+"pl": "jeść"
+},
+{
+"en": "to do",
+"pl": "robić"
+},
+{
+"en": "to have breakfast / lunch / dinner",
+"pl": "jeść śniadanie / obiad / kolację"
+},
+{
+"en": "to go to sleep",
+"pl": "iść spać"
+},
+{
+"en": "I always have lunch at home.",
+"pl": "Zawsze jadam obiad w domu."
+},
+{
+"en": "I never have breakfast.",
+"pl": "Nigdy nie jem śniadania."
+},
+{
+"en": "quick",
+"pl": "szybki"
+},
+{
+"en": "quickly",
+"pl": "szybko"
+},
+{
+"en": "large",
+"pl": "duży"
+},
+{
+"en": "every day",
+"pl": "codziennie"
+},
+{
+"en": "every night",
+"pl": "każdej nocy"
+},
+{
+"en": "twice",
+"pl": "dwa razy"
+},
+{
+"en": "to wash the dishes",
+"pl": "zmywać naczynia"
+},
+{
+"en": "food",
+"pl": "jedzenie"
+},
+{
+"en": "window",
+"pl": "okno"
+},
+{
+"en": "to sit",
+"pl": "siedzieć"
+},
+{
+"en": "cup of tea",
+"pl": "filiżanka herbaty"
+},
+{
+"en": "in the future",
+"pl": "w przyszłości"
+},
+{
+"en": "to want",
+"pl": "chcieć"
+},
+{
+"en": "to move",
+"pl": "przeprowadzić się"
+},
+{
+"en": "to vacuum",
+"pl": "odkurzać"
+},
+{
+"en": "to dust",
+"pl": "ścierać kurze"
+},
+{
+"en": "still",
+"pl": "ciągle, jeszcze"
+},
+{
+"en": "after",
+"pl": "po"
+},
+{
+"en": "too late",
+"pl": "za późno"
+},
+{
+"en": "to see",
+"pl": "widzieć"
+},
+{
+"en": "to spend time",
+"pl": "spędzać czas"
+}
+]
+},
+{
+"deck": "Rozdz. 6 – Jedzenie",
+"items": [
+{
+"en": "meal",
+"pl": "posiłek"
+},
+{
+"en": "breakfast",
+"pl": "śniadanie"
+},
+{
+"en": "lunch",
+"pl": "obiad"
+},
+{
+"en": "dinner",
+"pl": "kolacja (ew. późny obiad)"
+},
+{
+"en": "dessert",
+"pl": "deser"
+},
+{
+"en": "bread",
+"pl": "chleb"
+},
+{
+"en": "butter",
+"pl": "masło"
+},
+{
+"en": "milk",
+"pl": "mleko"
+},
+{
+"en": "egg",
+"pl": "jajko"
+},
+{
+"en": "marmalade",
+"pl": "dżem"
+},
+{
+"en": "cheese",
+"pl": "ser żółty"
+},
+{
+"en": "ham",
+"pl": "szynka"
+},
+{
+"en": "pasta",
+"pl": "makaron"
+},
+{
+"en": "rice",
+"pl": "ryż"
+},
+{
+"en": "meat",
+"pl": "mięso"
+},
+{
+"en": "chicken",
+"pl": "kurczak"
+},
+{
+"en": "fish",
+"pl": "ryba"
+},
+{
+"en": "seafood",
+"pl": "owoce morza"
+},
+{
+"en": "sugar",
+"pl": "cukier"
+},
+{
+"en": "salt",
+"pl": "sól"
+},
+{
+"en": "pepper (przyprawa)",
+"pl": "pieprz"
+},
+{
+"en": "mineral water",
+"pl": "woda mineralna"
+},
+{
+"en": "sparkling water",
+"pl": "woda gazowana"
+},
+{
+"en": "still water",
+"pl": "woda niegazowana"
+},
+{
+"en": "wine",
+"pl": "wino"
+},
+{
+"en": "coffee",
+"pl": "kawa"
+},
+{
+"en": "tea",
+"pl": "herbata"
+},
+{
+"en": "juice",
+"pl": "sok"
+},
+{
+"en": "fruit",
+"pl": "owoce"
+},
+{
+"en": "apple",
+"pl": "jabłko"
+},
+{
+"en": "pear",
+"pl": "gruszka"
+},
+{
+"en": "lemon",
+"pl": "cytryna"
+},
+{
+"en": "orange",
+"pl": "pomarańcza"
+},
+{
+"en": "grapes",
+"pl": "winogrona"
+},
+{
+"en": "peach",
+"pl": "brzoskwinia"
+},
+{
+"en": "apricot",
+"pl": "morela"
+},
+{
+"en": "banana",
+"pl": "banan"
+},
+{
+"en": "strawberry",
+"pl": "truskawka"
+},
+{
+"en": "plum",
+"pl": "śliwka"
+},
+{
+"en": "raspberry",
+"pl": "malina"
+},
+{
+"en": "vegetables",
+"pl": "warzywa"
+},
+{
+"en": "tomato",
+"pl": "pomidor"
+},
+{
+"en": "carrot",
+"pl": "marchewka"
+},
+{
+"en": "onion",
+"pl": "cebula"
+},
+{
+"en": "garlic",
+"pl": "czosnek"
+},
+{
+"en": "potato",
+"pl": "ziemniak"
+},
+{
+"en": "cucumber",
+"pl": "ogórek"
+},
+{
+"en": "lettuce",
+"pl": "sałata"
+},
+{
+"en": "pepper (warzywo)",
+"pl": "papryka"
+},
+{
+"en": "restaurant",
+"pl": "restauracja"
+},
+{
+"en": "waiter",
+"pl": "kelner"
+},
+{
+"en": "table",
+"pl": "stolik"
+},
+{
+"en": "menu",
+"pl": "menu"
+},
+{
+"en": "check",
+"pl": "rachunek"
+},
+{
+"en": "main course",
+"pl": "danie główne"
+},
+{
+"en": "appetizer",
+"pl": "przystawka"
+},
+{
+"en": "to book a table",
+"pl": "zarezerwować stolik"
+},
+{
+"en": "to order",
+"pl": "brać, zamawiać"
+},
+{
+"en": "Can/May I take your order?",
+"pl": "Czy mogę przyjąć zamówienie?"
+},
+{
+"en": "I'd like..., please.",
+"pl": "Chciałbym..., poproszę..."
+},
+{
+"en": "Check, please!",
+"pl": "Poproszę o rachunek!"
+},
+{
+"en": "except for",
+"pl": "oprócz"
+},
+{
+"en": "beef",
+"pl": "wołowina"
+},
+{
+"en": "sauce",
+"pl": "sos"
+},
+{
+"en": "fried",
+"pl": "smażony"
+},
+{
+"en": "broccoli",
+"pl": "brokuły"
+},
+{
+"en": "grilled",
+"pl": "grillowany"
+},
+{
+"en": "salmon",
+"pl": "łosoś"
+},
+{
+"en": "fresh",
+"pl": "świeży"
+},
+{
+"en": "spices",
+"pl": "przyprawy"
+},
+{
+"en": "pie",
+"pl": "ciasto z nadzieniem"
+},
+{
+"en": "chop",
+"pl": "posiekać"
+},
+{
+"en": "mix",
+"pl": "wymieszać"
+},
+{
+"en": "serve",
+"pl": "serwować"
+},
+{
+"en": "as",
+"pl": "jako"
+},
+{
+"en": "before",
+"pl": "przed"
+},
+{
+"en": "jar",
+"pl": "słoik"
+},
+{
+"en": "need",
+"pl": "potrzebować"
+},
+{
+"en": "plate",
+"pl": "talerz"
+}
+]
+},
+{
+"deck": "Rozdz. 7 – Zakupy",
+"items": [
+{
+"en": "shop",
+"pl": "sklep"
+},
+{
+"en": "greengrocer's",
+"pl": "warzywniak"
+},
+{
+"en": "supermarket",
+"pl": "supermarket"
+},
+{
+"en": "bookshop",
+"pl": "księgarnia"
+},
+{
+"en": "flower shop",
+"pl": "kwiaciarnia"
+},
+{
+"en": "butcher's",
+"pl": "sklep mięsny"
+},
+{
+"en": "shoe shop",
+"pl": "sklep obuwniczy"
+},
+{
+"en": "clothes shop",
+"pl": "sklep odzieżowy"
+},
+{
+"en": "shopping mall",
+"pl": "centrum handlowe"
+},
+{
+"en": "to go to a shop",
+"pl": "iść do sklepu"
+},
+{
+"en": "shirt",
+"pl": "koszula"
+},
+{
+"en": "T-shirt",
+"pl": "koszulka (T-shirt)"
+},
+{
+"en": "blouse",
+"pl": "bluzka (damska)"
+},
+{
+"en": "sweater",
+"pl": "sweter"
+},
+{
+"en": "trousers",
+"pl": "spodnie"
+},
+{
+"en": "skirt",
+"pl": "spódnica"
+},
+{
+"en": "dress",
+"pl": "sukienka"
+},
+{
+"en": "jacket",
+"pl": "kurtka"
+},
+{
+"en": "coat",
+"pl": "płaszcz"
+},
+{
+"en": "suit",
+"pl": "garnitur"
+},
+{
+"en": "scarf",
+"pl": "szalik"
+},
+{
+"en": "winter hat",
+"pl": "czapka zimowa"
+},
+{
+"en": "baseball cap",
+"pl": "czapka z daszkiem"
+},
+{
+"en": "gloves",
+"pl": "rękawiczki"
+},
+{
+"en": "tie",
+"pl": "krawat"
+},
+{
+"en": "handbag",
+"pl": "torebka damska"
+},
+{
+"en": "shoes",
+"pl": "buty"
+},
+{
+"en": "boots",
+"pl": "buty z cholewami, kozaki"
+},
+{
+"en": "sandals",
+"pl": "sandały"
+},
+{
+"en": "I'm wearing an elegant suit.",
+"pl": "Mam na sobie elegancki garnitur."
+},
+{
+"en": "Anna is wearing green clothes.",
+"pl": "Anna jest ubrana na zielono."
+},
+{
+"en": "white",
+"pl": "biały"
+},
+{
+"en": "black",
+"pl": "czarny"
+},
+{
+"en": "red",
+"pl": "czerwony"
+},
+{
+"en": "green",
+"pl": "zielony"
+},
+{
+"en": "yellow",
+"pl": "żółty"
+},
+{
+"en": "blue",
+"pl": "niebieski"
+},
+{
+"en": "orange",
+"pl": "pomarańczowy"
+},
+{
+"en": "pink",
+"pl": "różowy"
+},
+{
+"en": "brown",
+"pl": "brązowy"
+},
+{
+"en": "grey",
+"pl": "szary"
+},
+{
+"en": "violet",
+"pl": "fioletowy"
+},
+{
+"en": "to shop for food",
+"pl": "robić zakupy spożywcze"
+},
+{
+"en": "to shop for clothes",
+"pl": "robić zakupy ubraniowe"
+},
+{
+"en": "to do the shopping",
+"pl": "robić zakupy"
+},
+{
+"en": "to buy",
+"pl": "kupować"
+},
+{
+"en": "to sell",
+"pl": "sprzedawać"
+},
+{
+"en": "to pay",
+"pl": "płacić"
+},
+{
+"en": "to try on",
+"pl": "przymierzać"
+},
+{
+"en": "fitting room",
+"pl": "przymierzalnia"
+},
+{
+"en": "shop assistant",
+"pl": "sprzedawca"
+},
+{
+"en": "customer",
+"pl": "klient"
+},
+{
+"en": "size",
+"pl": "rozmiar"
+},
+{
+"en": "shoe size",
+"pl": "numer buta"
+},
+{
+"en": "price",
+"pl": "cena"
+},
+{
+"en": "cheap",
+"pl": "tani"
+},
+{
+"en": "expensive",
+"pl": "drogi"
+},
+{
+"en": "open",
+"pl": "otwarte"
+},
+{
+"en": "closed",
+"pl": "zamknięte"
+},
+{
+"en": "to pay in cash",
+"pl": "płacić gotówką"
+},
+{
+"en": "on the right/left",
+"pl": "po prawej/lewej stronie"
+},
+{
+"en": "Can I pay with a credit card?",
+"pl": "Czy mogę zapłacić kartą kredytową?"
+},
+{
+"en": "Keep the change.",
+"pl": "Reszty nie trzeba."
+},
+{
+"en": "Can I have a plastic bag, please?",
+"pl": "Poproszę o reklamówkę."
+},
+{
+"en": "a kilo of",
+"pl": "kilogram czegoś"
+},
+{
+"en": "a litre of",
+"pl": "litr czegoś"
+},
+{
+"en": "10 decagram of",
+"pl": "10 deko czegoś"
+},
+{
+"en": "a can of",
+"pl": "puszka czegoś"
+},
+{
+"en": "a bottle of",
+"pl": "butelka czegoś"
+},
+{
+"en": "leather",
+"pl": "skórzany"
+}
+]
+},
+{
+"deck": "Rozdz. 8 – Szkoła",
+"items": [
+{
+"en": "school",
+"pl": "szkoła"
+},
+{
+"en": "kindergarten",
+"pl": "przedszkole"
+},
+{
+"en": "primary school",
+"pl": "szkoła podstawowa"
+},
+{
+"en": "junior high",
+"pl": "gimnazjum"
+},
+{
+"en": "secondary school",
+"pl": "szkoła średnia"
+},
+{
+"en": "university / polytechnic",
+"pl": "uniwersytet / politechnika"
+},
+{
+"en": "student, pupil",
+"pl": "uczeń"
+},
+{
+"en": "teacher",
+"pl": "nauczyciel"
+},
+{
+"en": "schoolmate",
+"pl": "kolega ze szkoły"
+},
+{
+"en": "swot",
+"pl": "kujon"
+},
+{
+"en": "classroom",
+"pl": "klasa (jako pomieszczenie)"
+},
+{
+"en": "class",
+"pl": "klasa (jako osoby z klasy)"
+},
+{
+"en": "lesson",
+"pl": "lekcja"
+},
+{
+"en": "break",
+"pl": "przerwa"
+},
+{
+"en": "school subject",
+"pl": "przedmiot szkolny"
+},
+{
+"en": "language course",
+"pl": "kurs językowy"
+},
+{
+"en": "Maths",
+"pl": "matematyka"
+},
+{
+"en": "History",
+"pl": "historia"
+},
+{
+"en": "Biology",
+"pl": "biologia"
+},
+{
+"en": "Geography",
+"pl": "geografia"
+},
+{
+"en": "Chemistry",
+"pl": "chemia"
+},
+{
+"en": "Physics",
+"pl": "fizyka"
+},
+{
+"en": "English",
+"pl": "angielski"
+},
+{
+"en": "foreign language",
+"pl": "język obcy"
+},
+{
+"en": "grade",
+"pl": "ocena"
+},
+{
+"en": "homework",
+"pl": "praca domowa"
+},
+{
+"en": "test",
+"pl": "klasówka"
+},
+{
+"en": "essay",
+"pl": "wypracowanie"
+},
+{
+"en": "school leavers exam",
+"pl": "matura"
+},
+{
+"en": "oral / written exam",
+"pl": "egzamin ustny / pisemny"
+},
+{
+"en": "to study",
+"pl": "studiować"
+},
+{
+"en": "to learn",
+"pl": "uczyć się"
+},
+{
+"en": "to teach",
+"pl": "uczyć kogoś"
+},
+{
+"en": "to repeat",
+"pl": "powtarzać (za kimś)"
+},
+{
+"en": "to write on the blackboard / whiteboard",
+"pl": "pisać na tablicy"
+},
+{
+"en": "to read a text",
+"pl": "czytać tekst"
+},
+{
+"en": "to draw",
+"pl": "rysować"
+},
+{
+"en": "to count / to do sums",
+"pl": "liczyć"
+},
+{
+"en": "to pass an exam",
+"pl": "zdawać egzamin"
+},
+{
+"en": "to fail an exam",
+"pl": "oblać egzamin"
+},
+{
+"en": "to cheat",
+"pl": "ściągać"
+},
+{
+"en": "to go to a Maths lesson",
+"pl": "chodzić na lekcję matematyki"
+},
+{
+"en": "to start a lesson / to finish a lesson",
+"pl": "zaczynać / kończyć lekcję"
+},
+{
+"en": "to be late for class",
+"pl": "spóźniać się na lekcję"
+},
+{
+"en": "to play hooky",
+"pl": "chodzić na wagary"
+},
+{
+"en": "I am a second grade student.",
+"pl": "Jestem w drugiej klasie."
+},
+{
+"en": "I study History of Art at the University of Manchester.",
+"pl": "Studiuję historię sztuki na Uniwersytecie w Manchesterze."
+},
+{
+"en": "I go to my Italian language course twice a week.",
+"pl": "Chodzę na kurs języka włoskiego dwa razy w tygodniu."
+},
+{
+"en": "backpack",
+"pl": "plecak"
+},
+{
+"en": "notepad",
+"pl": "zeszyt"
+},
+{
+"en": "course book",
+"pl": "podręcznik"
+},
+{
+"en": "pencil case",
+"pl": "piórnik"
+},
+{
+"en": "pen",
+"pl": "długopis"
+},
+{
+"en": "pencil",
+"pl": "ołówek"
+},
+{
+"en": "crayon",
+"pl": "kredka"
+},
+{
+"en": "ruler",
+"pl": "linijka"
+},
+{
+"en": "scissors",
+"pl": "nożyczki"
+},
+{
+"en": "rubber / eraser",
+"pl": "gumka do ścierania"
+},
+{
+"en": "pencil sharpener",
+"pl": "temperówka"
+},
+{
+"en": "marker",
+"pl": "flamaster"
+},
+{
+"en": "a piece of paper",
+"pl": "kartka papieru"
+},
+{
+"en": "sponge",
+"pl": "gąbka do ścierania"
+},
+{
+"en": "chalk",
+"pl": "kreda"
+},
+{
+"en": "blackboard / whiteboard",
+"pl": "tablica"
+},
+{
+"en": "desk",
+"pl": "ławka"
+},
+{
+"en": "chair",
+"pl": "krzesło"
+},
+{
+"en": "voice",
+"pl": "głos"
+},
+{
+"en": "terrible",
+"pl": "okropny"
+},
+{
+"en": "stay up",
+"pl": "długo siedzieć"
+}
+]
+},
+{
+"deck": "Rozdz. 9 – Praca",
+"items": [
+{
+"en": "profession",
+"pl": "zawód"
+},
+{
+"en": "doctor",
+"pl": "lekarz"
+},
+{
+"en": "nurse",
+"pl": "pielęgniarka"
+},
+{
+"en": "lawyer",
+"pl": "prawnik"
+},
+{
+"en": "policeman / police officer",
+"pl": "policjant"
+},
+{
+"en": "shop assistant",
+"pl": "sprzedawca"
+},
+{
+"en": "engineer",
+"pl": "inżynier"
+},
+{
+"en": "teacher",
+"pl": "nauczyciel"
+},
+{
+"en": "clerk",
+"pl": "urzędnik"
+},
+{
+"en": "accountant",
+"pl": "księgowa"
+},
+{
+"en": "manager / team leader",
+"pl": "kierownik"
+},
+{
+"en": "manager / CEO",
+"pl": "dyrektor"
+},
+{
+"en": "secretary",
+"pl": "sekretarka"
+},
+{
+"en": "cook",
+"pl": "kucharz"
+},
+{
+"en": "pilot",
+"pl": "pilot"
+},
+{
+"en": "fireman",
+"pl": "strażak"
+},
+{
+"en": "actor",
+"pl": "aktor"
+},
+{
+"en": "singer",
+"pl": "piosenkarz"
+},
+{
+"en": "journalist",
+"pl": "dziennikarz"
+},
+{
+"en": "blue collar worker",
+"pl": "pracownik fizyczny"
+},
+{
+"en": "white collar worker",
+"pl": "pracownik umysłowy"
+},
+{
+"en": "hospital",
+"pl": "szpital"
+},
+{
+"en": "school",
+"pl": "szkoła"
+},
+{
+"en": "factory",
+"pl": "fabryka"
+},
+{
+"en": "shop",
+"pl": "sklep"
+},
+{
+"en": "bank",
+"pl": "bank"
+},
+{
+"en": "work / job",
+"pl": "praca"
+},
+{
+"en": "to work",
+"pl": "pracować"
+},
+{
+"en": "to go to work",
+"pl": "chodzić do pracy"
+},
+{
+"en": "employer",
+"pl": "pracodawca"
+},
+{
+"en": "boss",
+"pl": "szef"
+},
+{
+"en": "employee / worker",
+"pl": "pracownik"
+},
+{
+"en": "company",
+"pl": "firma, przedsiębiorstwo"
+},
+{
+"en": "department",
+"pl": "dział"
+},
+{
+"en": "office",
+"pl": "biuro"
+},
+{
+"en": "to work in the office",
+"pl": "pracować w biurze"
+},
+{
+"en": "to work as a doctor / lawyer / waiter",
+"pl": "pracować jako lekarz / prawnik / kelner"
+},
+{
+"en": "duties at work",
+"pl": "obowiązki w pracy"
+},
+{
+"en": "work colleague",
+"pl": "kolega z pracy"
+},
+{
+"en": "to look for a job",
+"pl": "szukać pracy"
+},
+{
+"en": "to find a job",
+"pl": "znaleźć pracę"
+},
+{
+"en": "to employ somebody",
+"pl": "zatrudnić kogoś"
+},
+{
+"en": "to fire somebody",
+"pl": "zwolnić kogoś"
+},
+{
+"en": "cover letter",
+"pl": "list motywacyjny"
+},
+{
+"en": "work experience",
+"pl": "doświadczenie zawodowe"
+},
+{
+"en": "job interview",
+"pl": "rozmowa kwalifikacyjna"
+},
+{
+"en": "to earn money",
+"pl": "zarabiać pieniądze"
+},
+{
+"en": "salary",
+"pl": "pensja"
+},
+{
+"en": "to get a raise",
+"pl": "dostać podwyżkę"
+},
+{
+"en": "to get promotion / to be promoted to",
+"pl": "dostać awans"
+},
+{
+"en": "to work overtime",
+"pl": "pracować w nadgodzinach"
+},
+{
+"en": "holiday",
+"pl": "urlop"
+},
+{
+"en": "sick leave",
+"pl": "zwolnienie lekarskie"
+},
+{
+"en": "tax",
+"pl": "podatek"
+},
+{
+"en": "insurance",
+"pl": "ubezpieczenie"
+},
+{
+"en": "unemployed",
+"pl": "bezrobotny"
+},
+{
+"en": "pensioner",
+"pl": "emeryt"
+},
+{
+"en": "to retire",
+"pl": "przejść na emeryturę"
+},
+{
+"en": "Where do you work?",
+"pl": "Gdzie pracujesz?"
+},
+{
+"en": "I work at school / in a bank / in a factory / in a shop.",
+"pl": "Pracuję w szkole / banku / fabryce / sklepie."
+},
+{
+"en": "Can I have a day off?",
+"pl": "Czy mogę wziąć dzień urlopu?"
+},
+{
+"en": "I work as an accountant in an international company.",
+"pl": "Pracuję jako księgowa w dużej międzynarodowej firmie."
+},
+{
+"en": "I'm the manager of the sales department.",
+"pl": "Jestem kierownikiem działu handlowego."
+},
+{
+"en": "I'm changing jobs next year.",
+"pl": "W przyszłym roku zmieniam pracę."
+},
+{
+"en": "responsibility",
+"pl": "odpowiedzialność, zadanie"
+},
+{
+"en": "requirement",
+"pl": "wymaganie"
+},
+{
+"en": "computer literate",
+"pl": "znajomość obsługi komputera"
+}
+]
+},
+{
+"deck": "Rozdz. 10 – Podróże",
+"items": [
+{
+"en": "car",
+"pl": "samochód"
+},
+{
+"en": "bus",
+"pl": "autobus"
+},
+{
+"en": "to go by car / bus",
+"pl": "jechać samochodem / autobusem"
+},
+{
+"en": "motorway",
+"pl": "autostrada"
+},
+{
+"en": "petrol station",
+"pl": "stacja benzynowa"
+},
+{
+"en": "petrol",
+"pl": "benzyna"
+},
+{
+"en": "ship / boat",
+"pl": "statek"
+},
+{
+"en": "to sail (by ship)",
+"pl": "płynąć statkiem"
+},
+{
+"en": "plane",
+"pl": "samolot"
+},
+{
+"en": "airport",
+"pl": "lotnisko"
+},
+{
+"en": "to fly",
+"pl": "latać"
+},
+{
+"en": "to book a flight",
+"pl": "zarezerwować lot"
+},
+{
+"en": "window seat",
+"pl": "miejsce przy oknie"
+},
+{
+"en": "aisle seat",
+"pl": "miejsce przy korytarzu"
+},
+{
+"en": "check-in",
+"pl": "stanowisko odpraw"
+},
+{
+"en": "gate",
+"pl": "bramka na lotnisku"
+},
+{
+"en": "train",
+"pl": "pociąg"
+},
+{
+"en": "railway station",
+"pl": "dworzec kolejowy"
+},
+{
+"en": "carriage",
+"pl": "wagon"
+},
+{
+"en": "one way ticket / return",
+"pl": "bilet w jedną stronę / w dwie strony"
+},
+{
+"en": "platform",
+"pl": "peron"
+},
+{
+"en": "I'd like to buy a ticket to Florence.",
+"pl": "Chciałbym kupić bilet do Florencji."
+},
+{
+"en": "What platform does the train to London leave from?",
+"pl": "Z którego peronu odjeżdża pociąg do Londynu?"
+},
+{
+"en": "journey",
+"pl": "podróż"
+},
+{
+"en": "trip",
+"pl": "wycieczka"
+},
+{
+"en": "to get in a car",
+"pl": "wsiadać do samochodu"
+},
+{
+"en": "to get on a bus",
+"pl": "wsiadać do autobusu"
+},
+{
+"en": "to board a plane",
+"pl": "wsiadać do samolotu"
+},
+{
+"en": "to get out of the car",
+"pl": "wysiadać z samochodu"
+},
+{
+"en": "to get off the bus / plane",
+"pl": "wysiadać z autobusu / samolotu"
+},
+{
+"en": "delay",
+"pl": "opóźnienie"
+},
+{
+"en": "to be delayed",
+"pl": "spóźniać się"
+},
+{
+"en": "departures / arrivals",
+"pl": "odjazdy / przyjazdy"
+},
+{
+"en": "to depart / to arrive",
+"pl": "odlecieć / przylecieć"
+},
+{
+"en": "to leave for holidays",
+"pl": "wyjeżdżać na wakacje"
+},
+{
+"en": "to spend holidays",
+"pl": "spędzać wakacje"
+},
+{
+"en": "timetable",
+"pl": "rozkład jazdy"
+},
+{
+"en": "passenger",
+"pl": "pasażer"
+},
+{
+"en": "passport",
+"pl": "paszport"
+},
+{
+"en": "luggage / baggage",
+"pl": "bagaż"
+},
+{
+"en": "excess baggage",
+"pl": "nadbagaż"
+},
+{
+"en": "hotel",
+"pl": "hotel"
+},
+{
+"en": "booking",
+"pl": "rezerwacja"
+},
+{
+"en": "room",
+"pl": "pokój"
+},
+{
+"en": "bed and breakfast accommodation",
+"pl": "nocleg ze śniadaniem"
+},
+{
+"en": "bathroom",
+"pl": "łazienka"
+},
+{
+"en": "shower",
+"pl": "prysznic"
+},
+{
+"en": "key",
+"pl": "klucz"
+},
+{
+"en": "twin room / double room",
+"pl": "pokój dwuosobowy"
+},
+{
+"en": "single room",
+"pl": "pokój jednoosobowy"
+},
+{
+"en": "hostel",
+"pl": "hostel"
+},
+{
+"en": "I booked a hotel in Rome.",
+"pl": "Zarezerwowałam hotel w Rzymie."
+},
+{
+"en": "Is breakfast included in the price?",
+"pl": "Czy śniadanie jest wliczone w cenę?"
+},
+{
+"en": "museum",
+"pl": "muzeum"
+},
+{
+"en": "monument",
+"pl": "zabytek"
+},
+{
+"en": "to sightsee",
+"pl": "zwiedzać miasto"
+},
+{
+"en": "to take a picture",
+"pl": "robić zdjęcia"
+},
+{
+"en": "free entrance",
+"pl": "wstęp wolny"
+},
+{
+"en": "student discount",
+"pl": "zniżka dla studentów"
+},
+{
+"en": "beach",
+"pl": "plaża"
+},
+{
+"en": "to sunbathe",
+"pl": "opalać się"
+},
+{
+"en": "to swim",
+"pl": "pływać w morzu"
+},
+{
+"en": "to sail (a boat)",
+"pl": "żeglować"
+},
+{
+"en": "to ask for directions",
+"pl": "pytać o drogę"
+},
+{
+"en": "to turn left / right",
+"pl": "skręcać w lewo / prawo"
+},
+{
+"en": "to go straight",
+"pl": "iść prosto"
+},
+{
+"en": "to cross the street",
+"pl": "przejść przez ulicę"
+},
+{
+"en": "behind / in front of the building",
+"pl": "za / przed tym budynkiem"
+},
+{
+"en": "How can I get to the Saint Peter Square?",
+"pl": "Jak mogę dojść do Placu Św. Piotra?"
+},
+{
+"en": "exciting",
+"pl": "ekscytujące"
+},
+{
+"en": "sense of freedom",
+"pl": "poczucie wolności"
+},
+{
+"en": "to rent",
+"pl": "wynajmować, wypożyczać"
+}
+]
+},
+{
+"deck": "Rozdz. 11 – Sport i czas wolny",
+"items": [
+{
+"en": "sport",
+"pl": "sport"
+},
+{
+"en": "to practise sport",
+"pl": "uprawiać sport"
+},
+{
+"en": "football",
+"pl": "piłka nożna"
+},
+{
+"en": "to swim / swimming",
+"pl": "pływać / pływanie"
+},
+{
+"en": "to go swimming",
+"pl": "iść na basen"
+},
+{
+"en": "basketball",
+"pl": "koszykówka"
+},
+{
+"en": "volleyball",
+"pl": "siatkówka"
+},
+{
+"en": "tennis",
+"pl": "tenis"
+},
+{
+"en": "gymnastics",
+"pl": "gimnastyka"
+},
+{
+"en": "aerobics",
+"pl": "aerobik"
+},
+{
+"en": "to go to the gym",
+"pl": "iść na siłownię"
+},
+{
+"en": "climbing",
+"pl": "wspinaczka"
+},
+{
+"en": "to ride a bike",
+"pl": "jeździć na rowerze"
+},
+{
+"en": "to ski / to skate",
+"pl": "jeździć na nartach / łyżwach"
+},
+{
+"en": "to walk / to stroll",
+"pl": "spacerować"
+},
+{
+"en": "to jog",
+"pl": "biegać"
+},
+{
+"en": "to sail",
+"pl": "żeglować"
+},
+{
+"en": "to ride a horse",
+"pl": "jeździć konno"
+},
+{
+"en": "field",
+"pl": "boisko"
+},
+{
+"en": "skating / ice rink",
+"pl": "lodowisko"
+},
+{
+"en": "slope",
+"pl": "stok narciarski"
+},
+{
+"en": "fitness club",
+"pl": "klub fitness"
+},
+{
+"en": "football match",
+"pl": "mecz piłki nożnej"
+},
+{
+"en": "team",
+"pl": "drużyna"
+},
+{
+"en": "to lose",
+"pl": "przegrać"
+},
+{
+"en": "to win",
+"pl": "wygrać"
+},
+{
+"en": "to defeat",
+"pl": "pokonać"
+},
+{
+"en": "to draw",
+"pl": "zremisować"
+},
+{
+"en": "to train",
+"pl": "trenować"
+},
+{
+"en": "contestant",
+"pl": "zawodnik"
+},
+{
+"en": "competition / tournament",
+"pl": "konkurs, zawody"
+},
+{
+"en": "player / sportsman",
+"pl": "sportowiec"
+},
+{
+"en": "football player",
+"pl": "piłkarz"
+},
+{
+"en": "stadium",
+"pl": "stadion"
+},
+{
+"en": "trainer / coach",
+"pl": "trener"
+},
+{
+"en": "opponent",
+"pl": "przeciwnik"
+},
+{
+"en": "winner",
+"pl": "zwycięzca"
+},
+{
+"en": "goal",
+"pl": "bramka, gol"
+},
+{
+"en": "score",
+"pl": "wynik"
+},
+{
+"en": "fan",
+"pl": "kibic"
+},
+{
+"en": "to work out",
+"pl": "ćwiczyć"
+},
+{
+"en": "to practise / to train",
+"pl": "trenować"
+},
+{
+"en": "to jump",
+"pl": "skakać"
+},
+{
+"en": "to take part in a championship",
+"pl": "brać udział w zawodach"
+},
+{
+"en": "to be a fan / to support",
+"pl": "kibicować"
+},
+{
+"en": "to be in good / poor shape",
+"pl": "być w dobrej / złej formie"
+},
+{
+"en": "ball",
+"pl": "piłka"
+},
+{
+"en": "bicycle",
+"pl": "rower"
+},
+{
+"en": "tennis racket",
+"pl": "rakieta tenisowa"
+},
+{
+"en": "basket",
+"pl": "kosz"
+},
+{
+"en": "net",
+"pl": "siatka"
+},
+{
+"en": "sledge",
+"pl": "sanki"
+},
+{
+"en": "skate",
+"pl": "łyżwa"
+},
+{
+"en": "ski",
+"pl": "narta"
+},
+{
+"en": "to watch TV",
+"pl": "oglądać telewizję"
+},
+{
+"en": "to read books",
+"pl": "czytać książki"
+},
+{
+"en": "to play cards",
+"pl": "grać w karty"
+},
+{
+"en": "to play the guitar",
+"pl": "grać na gitarze"
+},
+{
+"en": "to rest",
+"pl": "odpoczywać"
+},
+{
+"en": "to listen to music",
+"pl": "słuchać muzyki"
+},
+{
+"en": "to play on the computer",
+"pl": "grać na komputerze"
+},
+{
+"en": "to meet friends",
+"pl": "spotykać się z przyjaciółmi"
+},
+{
+"en": "How do you spend your spare time?",
+"pl": "Jak spędzasz swój czas wolny?"
+},
+{
+"en": "active",
+"pl": "aktywny"
+},
+{
+"en": "static",
+"pl": "statyczny"
+},
+{
+"en": "competitive",
+"pl": "lubiący rywalizację"
+},
+{
+"en": "to have in common",
+"pl": "mieć coś wspólnego"
+}
+]
+},
+{
+"deck": "Rozdz. 12 – Przyroda",
+"items": [
+{
+"en": "dog",
+"pl": "pies"
+},
+{
+"en": "to walk a dog",
+"pl": "wyprowadzać psa na spacer"
+},
+{
+"en": "to feed a dog",
+"pl": "karmić psa"
+},
+{
+"en": "to take care of an animal",
+"pl": "opiekować się zwierzęciem"
+},
+{
+"en": "cat",
+"pl": "kot"
+},
+{
+"en": "hamster",
+"pl": "chomik"
+},
+{
+"en": "rabbit",
+"pl": "królik"
+},
+{
+"en": "fish",
+"pl": "rybki"
+},
+{
+"en": "tortoise",
+"pl": "żółw"
+},
+{
+"en": "bird",
+"pl": "ptak"
+},
+{
+"en": "parrot",
+"pl": "papuga"
+},
+{
+"en": "hen / chicken",
+"pl": "kura"
+},
+{
+"en": "duck",
+"pl": "kaczka"
+},
+{
+"en": "goat",
+"pl": "koza"
+},
+{
+"en": "sheep",
+"pl": "owca"
+},
+{
+"en": "cow",
+"pl": "krowa"
+},
+{
+"en": "horse",
+"pl": "koń"
+},
+{
+"en": "pig",
+"pl": "świnia"
+},
+{
+"en": "bear",
+"pl": "niedźwiedź"
+},
+{
+"en": "wolf",
+"pl": "wilk"
+},
+{
+"en": "fox",
+"pl": "lis"
+},
+{
+"en": "hare",
+"pl": "zając"
+},
+{
+"en": "frog",
+"pl": "żaba"
+},
+{
+"en": "spider",
+"pl": "pająk"
+},
+{
+"en": "snail",
+"pl": "ślimak"
+},
+{
+"en": "elephant",
+"pl": "słoń"
+},
+{
+"en": "giraffe",
+"pl": "żyrafa"
+},
+{
+"en": "monkey",
+"pl": "małpa"
+},
+{
+"en": "camel",
+"pl": "wielbłąd"
+},
+{
+"en": "lion",
+"pl": "lew"
+},
+{
+"en": "tiger",
+"pl": "tygrys"
+},
+{
+"en": "insects",
+"pl": "owady"
+},
+{
+"en": "fly",
+"pl": "mucha"
+},
+{
+"en": "ant",
+"pl": "mrówka"
+},
+{
+"en": "wasp",
+"pl": "osa"
+},
+{
+"en": "bee",
+"pl": "pszczoła"
+},
+{
+"en": "mosquito",
+"pl": "komar"
+},
+{
+"en": "butterfly",
+"pl": "motyl"
+},
+{
+"en": "tree",
+"pl": "drzewo"
+},
+{
+"en": "bush",
+"pl": "krzak"
+},
+{
+"en": "plant",
+"pl": "roślina"
+},
+{
+"en": "palm",
+"pl": "palma"
+},
+{
+"en": "rose",
+"pl": "róża"
+},
+{
+"en": "tulip",
+"pl": "tulipan"
+},
+{
+"en": "sky",
+"pl": "niebo"
+},
+{
+"en": "sun",
+"pl": "słońce"
+},
+{
+"en": "moon",
+"pl": "księżyc"
+},
+{
+"en": "stars",
+"pl": "gwiazdy"
+},
+{
+"en": "mountains",
+"pl": "góry"
+},
+{
+"en": "sea",
+"pl": "morze"
+},
+{
+"en": "ocean",
+"pl": "ocean"
+},
+{
+"en": "lake",
+"pl": "jezioro"
+},
+{
+"en": "river",
+"pl": "rzeka"
+},
+{
+"en": "rock",
+"pl": "skała"
+},
+{
+"en": "waterfall",
+"pl": "wodospad"
+},
+{
+"en": "forest",
+"pl": "las"
+},
+{
+"en": "desert",
+"pl": "pustynia"
+},
+{
+"en": "coast",
+"pl": "wybrzeże"
+},
+{
+"en": "beach",
+"pl": "plaża"
+},
+{
+"en": "sand",
+"pl": "piasek"
+},
+{
+"en": "wave",
+"pl": "fala"
+},
+{
+"en": "island",
+"pl": "wyspa"
+},
+{
+"en": "meadow",
+"pl": "łąka"
+},
+{
+"en": "grass",
+"pl": "trawa"
+},
+{
+"en": "flower",
+"pl": "kwiat"
+},
+{
+"en": "seasons",
+"pl": "pory roku"
+},
+{
+"en": "spring / in the spring",
+"pl": "wiosna / wiosną"
+},
+{
+"en": "summer / in the summer",
+"pl": "lato / latem"
+},
+{
+"en": "autumn / in the autumn",
+"pl": "jesień / jesienią"
+},
+{
+"en": "winter / in the winter",
+"pl": "zima / zimą"
+},
+{
+"en": "January",
+"pl": "styczeń"
+},
+{
+"en": "February",
+"pl": "luty"
+},
+{
+"en": "March",
+"pl": "marzec"
+},
+{
+"en": "April",
+"pl": "kwiecień"
+},
+{
+"en": "May",
+"pl": "maj"
+},
+{
+"en": "June",
+"pl": "czerwiec"
+},
+{
+"en": "July",
+"pl": "lipiec"
+},
+{
+"en": "August",
+"pl": "sierpień"
+},
+{
+"en": "September",
+"pl": "wrzesień"
+},
+{
+"en": "October",
+"pl": "październik"
+},
+{
+"en": "November",
+"pl": "listopad"
+},
+{
+"en": "December",
+"pl": "grudzień"
+},
+{
+"en": "the weather is nice / bad",
+"pl": "jest ładna / brzydka pogoda"
+},
+{
+"en": "it's warm / cold",
+"pl": "jest ciepło / zimno"
+},
+{
+"en": "the sun is shining",
+"pl": "świeci słońce"
+},
+{
+"en": "the wind is blowing",
+"pl": "wieje wiatr"
+},
+{
+"en": "cloud",
+"pl": "chmura"
+},
+{
+"en": "rain",
+"pl": "deszcz"
+},
+{
+"en": "it's raining",
+"pl": "pada deszcz"
+},
+{
+"en": "storm",
+"pl": "burza"
+},
+{
+"en": "fog / mist",
+"pl": "mgła"
+},
+{
+"en": "snow",
+"pl": "śnieg"
+},
+{
+"en": "it's snowing",
+"pl": "pada śnieg"
+},
+{
+"en": "frost / it's freezing",
+"pl": "mróz / jest mróz"
+},
+{
+"en": "spectacular view",
+"pl": "piękny widok"
+},
+{
+"en": "to bloom",
+"pl": "rozkwitać"
+},
+{
+"en": "amount of",
+"pl": "ilość"
+}
+]
+},
+{
+"deck": "Rozdz. 13 – Zdrowie",
+"items": [
+{
+"en": "health",
+"pl": "zdrowie"
+},
+{
+"en": "healthy / unhealthy lifestyle",
+"pl": "zdrowy / niezdrowy tryb życia"
+},
+{
+"en": "illness",
+"pl": "choroba"
+},
+{
+"en": "pain",
+"pl": "ból"
+},
+{
+"en": "stomach ache",
+"pl": "ból brzucha"
+},
+{
+"en": "headache",
+"pl": "ból głowy"
+},
+{
+"en": "sore throat",
+"pl": "ból gardła"
+},
+{
+"en": "toothache",
+"pl": "ból zęba"
+},
+{
+"en": "cough",
+"pl": "kaszel"
+},
+{
+"en": "cold / running nose",
+"pl": "katar"
+},
+{
+"en": "fever",
+"pl": "gorączka"
+},
+{
+"en": "flu",
+"pl": "grypa"
+},
+{
+"en": "cold (przeziębienie)",
+"pl": "przeziębienie"
+},
+{
+"en": "indigestion",
+"pl": "niestrawność"
+},
+{
+"en": "overweight",
+"pl": "nadwaga"
+},
+{
+"en": "underweight",
+"pl": "niedowaga"
+},
+{
+"en": "doctor / GP",
+"pl": "lekarz"
+},
+{
+"en": "dentist",
+"pl": "dentysta"
+},
+{
+"en": "optician",
+"pl": "okulista"
+},
+{
+"en": "nurse",
+"pl": "pielęgniarka"
+},
+{
+"en": "patient",
+"pl": "pacjent, chory"
+},
+{
+"en": "healthy",
+"pl": "zdrowy"
+},
+{
+"en": "hospital",
+"pl": "szpital"
+},
+{
+"en": "ambulance",
+"pl": "karetka pogotowia"
+},
+{
+"en": "injection",
+"pl": "zastrzyk"
+},
+{
+"en": "surgery",
+"pl": "operacja"
+},
+{
+"en": "filling",
+"pl": "plomba"
+},
+{
+"en": "bandage",
+"pl": "bandaż"
+},
+{
+"en": "cast",
+"pl": "gips"
+},
+{
+"en": "plaster",
+"pl": "plaster"
+},
+{
+"en": "doctor's appointment",
+"pl": "wizyta u lekarza"
+},
+{
+"en": "to go to a doctor",
+"pl": "iść do lekarza"
+},
+{
+"en": "to run some tests",
+"pl": "zrobić badania"
+},
+{
+"en": "to catch a cold",
+"pl": "przeziębić się"
+},
+{
+"en": "to come down with something",
+"pl": "zachorować"
+},
+{
+"en": "to hurt",
+"pl": "boleć"
+},
+{
+"en": "to cough",
+"pl": "kaszleć"
+},
+{
+"en": "to suffer from",
+"pl": "cierpieć na coś"
+},
+{
+"en": "to feel sick / good",
+"pl": "czuć się źle / dobrze"
+},
+{
+"en": "to take medications",
+"pl": "przyjmować lekarstwa"
+},
+{
+"en": "to stay in bed",
+"pl": "leżeć w łóżku"
+},
+{
+"en": "to write a prescription",
+"pl": "wypisać receptę"
+},
+{
+"en": "sick leave",
+"pl": "zwolnienie lekarskie"
+},
+{
+"en": "to examine somebody",
+"pl": "badać kogoś"
+},
+{
+"en": "to take temperature",
+"pl": "mierzyć temperaturę"
+},
+{
+"en": "to prescribe some tablets",
+"pl": "przepisać lekarstwo"
+},
+{
+"en": "to treat somebody",
+"pl": "leczyć kogoś"
+},
+{
+"en": "to get well",
+"pl": "wyzdrowieć"
+},
+{
+"en": "to gain weight",
+"pl": "przytyć"
+},
+{
+"en": "to lose weight",
+"pl": "schudnąć"
+},
+{
+"en": "to follow a healthy diet",
+"pl": "prawidłowo się odżywiać"
+},
+{
+"en": "to be on a diet",
+"pl": "być na diecie"
+},
+{
+"en": "What's the problem?",
+"pl": "Co pani / panu dolega?"
+},
+{
+"en": "I feel sick / ill.",
+"pl": "Niedobrze mi."
+},
+{
+"en": "I have a stomach ache.",
+"pl": "Boli mnie brzuch."
+},
+{
+"en": "I have a cold.",
+"pl": "Mam katar."
+},
+{
+"en": "chemist's",
+"pl": "apteka"
+},
+{
+"en": "chemist, pharmacist",
+"pl": "aptekarz, farmaceuta"
+},
+{
+"en": "medication / tablets",
+"pl": "lekarstwo"
+},
+{
+"en": "painkiller",
+"pl": "lek przeciwbólowy"
+},
+{
+"en": "tablet",
+"pl": "tabletka"
+},
+{
+"en": "antibiotic",
+"pl": "antybiotyk"
+},
+{
+"en": "nasal drops",
+"pl": "krople do nosa"
+},
+{
+"en": "medicated syrup",
+"pl": "syrop na kaszel"
+},
+{
+"en": "to have an accident",
+"pl": "mieć wypadek"
+},
+{
+"en": "to call for help / to call an ambulance",
+"pl": "wezwać pomoc"
+},
+{
+"en": "first aid",
+"pl": "pierwsza pomoc"
+},
+{
+"en": "injury",
+"pl": "rana / ranny"
+},
+{
+"en": "to injure",
+"pl": "zranić się"
+},
+{
+"en": "to break one's leg / arm",
+"pl": "złamać nogę / rękę"
+},
+{
+"en": "needles",
+"pl": "igły, zastrzyki"
+}
+]
+}
+]
+}

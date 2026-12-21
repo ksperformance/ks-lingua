@@ -1,0 +1,15 @@
+{
+  "name": "KS Lingua",
+  "short_name": "KS Lingua",
+  "description": "Nauka angielskiego: słówka, zwroty, kartkówki i biblioteka wpadek.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7ee",
+  "theme_color": "#ff6b4a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
