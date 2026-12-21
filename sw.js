@@ -1,4 +1,4 @@
-const C = 'ks-lingua-v4';
+const C = 'ks-lingua-v5';
 const FILES = ['./', './index.html', './manifest.webmanifest', './kurs-angielski-nie-gryzie.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

@@ -139,6 +139,7 @@ label{display:block;font-weight:600;margin:14px 0 6px}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @keyframes bounce{0%{transform:scale(.3)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.tk-bad{color:var(--bad);text-decoration:line-through}.tk-miss{color:var(--bad);font-weight:800;text-decoration:underline}.tk-typo{color:#e08a00;font-weight:700}.df{font-size:19px;line-height:1.5;margin-top:2px}.t6{background:var(--t5)}
 </style>
 </head>
 <body>
@@ -252,6 +253,19 @@ function lev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;cons
 function judge(inp,answers){const a=norm(inp);if(!a)return'bad';let typo=false;
  for(const v of answers){const b=norm(v);if(!b)continue;if(a===b)return'ok';const L=Math.max(a.length,b.length),d=lev(a,b);if((L>=5&&d<=1)||(L>=11&&d<=2))typo=true}
  return typo?'typo':'bad'}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function ntok(s){return String(s).toLowerCase().replace(/[’`]/g,"'").replace(/\([^)]*\)/g,' ').replace(/[.,!?;:"“”]/g,' ').split(/\s+/).filter(Boolean)}
+function teq(a,b){return a===b||(Math.min(a.length,b.length)>=5&&lev(a,b)<=1)}
+function diffTalk(val,refs){let best=null;const A=ntok(val);
+ for(const r of refs){const B=ntok(r),m=A.length,n=B.length,D=Array.from({length:m+1},()=>new Array(n+1).fill(0));
+  for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)D[i][j]=teq(A[i],B[j])?D[i+1][j+1]+1:Math.max(D[i+1][j],D[i][j+1]);
+  const l=D[0][0],ratio=m+n?2*l/(m+n):0;
+  if(!best||ratio>best.ratio){let i=0,j=0;const you=[],ref=[];let exact=true;
+   while(i<m||j<n){if(i<m&&j<n&&teq(A[i],B[j])){if(A[i]===B[j]){you.push(esc(A[i]));ref.push(esc(B[j]))}else{exact=false;you.push('<span class="tk-typo">'+esc(A[i])+'</span>');ref.push('<b>'+esc(B[j])+'</b>')}i++;j++}
+    else if(j>=n||(i<m&&D[i+1][j]>=D[i][j+1])){exact=false;you.push('<span class="tk-bad">'+esc(A[i])+'</span>');i++}
+    else{exact=false;ref.push('<span class="tk-miss">'+esc(B[j])+'</span>');j++}}
+   best={ratio,exact,you:you.join(' '),ref:ref.join(' ')}}}
+ return best}
 function reEsc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
 function blankify(ex,en){if(!ex)return null;
  const mk=m=>{const st=m.index+m[1].length,surf=m[2];return{text:ex.slice(0,st)+'_____'+ex.slice(st+surf.length),answers:[surf,...ansList(en)]}};
@@ -286,7 +300,8 @@ function focusDecks(){const sd=selDecks();if(sd.length)return sd;
  if(left===0||(ri.length&&shaky/ri.length<.15&&left/ri.length<.2)){const bk=S.decks[R].book,nx=keys.slice(keys.indexOf(R)+1).find(k=>S.decks[k].book===bk&&its.some(i=>i.deck===k&&i.st==='new'));if(nx)out.push(nx)}
  if(out.length<2&&rec[1])out.push(rec[1]);
  return out}
-function pickItems(scope,n){const sd=selDecks(),all=Object.values(S.items).filter(i=>!sd.length||sd.includes(i.deck)),now=Date.now(),N=n||S.set.len;
+let TF=null;const isPhr=i=>/\s/.test(String(i.en).trim())||i.type==='sentence'||i.type==='phrase';
+function pickItems(scope,n){const sd=selDecks(),all=Object.values(S.items).filter(i=>!sd.length||sd.includes(i.deck)).filter(i=>!TF||(TF==='phrases')===isPhr(i)),now=Date.now(),N=n||S.set.len;
  if(scope==='lib')return shuffle(all.filter(i=>i.st==='lib')).slice(0,N);
  if(scope==='all')return shuffle(all).slice(0,N);
  const pool=scope.startsWith('deck:')?all.filter(i=>i.deck===scope.slice(5)):all;
@@ -386,7 +401,7 @@ function vHome(){const c=counts();
  '<button class="tile t2" data-act="start" data-mode="choice"><div class="e">👆</div><b>Wybierz</b><span>Szybkie, bez pisania</span></button>'+
  '<button class="tile t3" data-act="start" data-mode="cloze"><div class="e">🧩</div><b>Luka</b><span>Uzupełnij zdanie</span></button>'+
  '<button class="tile t4" data-act="start" data-mode="cards"><div class="e">🃏</div><b>Fiszki</b><span>Odwróć i oceń</span></button>'+
- '<button class="tile t5 wide" data-act="start" data-mode="match"><div class="e">🔗</div><div><b>Dopasuj pary</b><br><span>Połącz słówko z tłumaczeniem</span></div></button></div>'}
+ '<button class="tile t5 wide" data-act="start" data-mode="match"><div class="e">🔗</div><div><b>Dopasuj pary</b><br><span>Połącz słówko z tłumaczeniem</span></div></button><button class="tile t6 wide" data-act="start" data-mode="talk"><div class="e">🎤</div><div><b>Rozmowy</b><br><span>Powiedz lub napisz zdanie po angielsku</span></div></button></div>'}
 function vLib(){const all=Object.values(S.items),c=counts();
  const tabs=[['lib','Wpadki',c.lib],['learn','Uczę się',c.learn],['done','Opanowane',c.done],['new','Nowe',c.neu]];
  let list=all.filter(i=>i.st===libTab);const q=libQ.trim().toLowerCase();
@@ -404,8 +419,8 @@ function vDecks(){const keys=Object.keys(S.decks).filter(k=>S.decks[k].book!==MI
  if(curBook&&books.includes(curBook)){const ds=keys.filter(k=>(S.decks[k].book||'Moje talie')===curBook);let tn=0,td=0;ds.forEach(d=>{const x=deckStats(d);tn+=x.n;td+=x.done});
   const fd=focusDecks();
   return header()+''+(books.length>1?'<button class="btn ghost" data-act="closebook" style="padding:6px 0">← Wszystkie kursy</button>':'')+'<h2 style="margin-top:4px">'+esc(curBook)+'</h2><p class="small mute" style="margin:2px 0 12px">'+ds.length+' rozdz. · '+tn+' '+plw(tn)+' · opanowane '+td+'</p>'+
-  '<button class="btn block" data-act="studybook" data-b="'+esc(curBook)+'">Ćwicz cały kurs (dopasuję do Ciebie)</button><h2>Rozdziały</h2>'+
-  ds.map(d=>{const x=deckStats(d),cur=fd.includes(d);return '<div class="card"><b style="font-size:17px">'+esc(d)+'</b>'+(cur?' <span class="ex-tag">teraz</span>':'')+'<div class="small mute" style="margin:2px 0 10px">'+x.n+' '+plw(x.n)+' · poznane '+x.seen+' · opanowane '+x.done+(x.lib?' · wpadki '+x.lib:'')+'</div><div class="bar" style="height:10px"><i style="width:'+(x.n?Math.round(x.done/x.n*100):0)+'%"></i></div><div class="row" style="margin-top:12px"><button class="btn small" data-act="studydeck" data-d="'+esc(d)+'">Ćwicz ten rozdział</button><button class="btn sec small" data-act="deldeck" data-d="'+esc(d)+'">Usuń</button></div></div>'}).join('')+
+  '<button class="btn block" data-act="studybook" data-b="'+esc(curBook)+'">Ćwicz cały kurs (dopasuję do Ciebie)</button><div class="chips" style="margin-top:10px"><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="words">🔤 Słówka</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="phrases">💬 Zwroty</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-mode="talk">🎤 Rozmowy</button></div><h2>Rozdziały</h2>'+
+  ds.map(d=>{const x=deckStats(d),cur=fd.includes(d);return '<div class="card"><b style="font-size:17px">'+esc(d)+'</b>'+(cur?' <span class="ex-tag">teraz</span>':'')+'<div class="small mute" style="margin:2px 0 10px">'+x.n+' '+plw(x.n)+' · poznane '+x.seen+' · opanowane '+x.done+(x.lib?' · wpadki '+x.lib:'')+'</div><div class="bar" style="height:10px"><i style="width:'+(x.n?Math.round(x.done/x.n*100):0)+'%"></i></div><div class="row" style="margin-top:12px"><button class="btn small" data-act="studydeck" data-d="'+esc(d)+'">Ćwicz ten rozdział</button><button class="btn sec small" data-act="deldeck" data-d="'+esc(d)+'">Usuń</button></div><div class="chips" style="margin-top:10px"><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-tf="words">🔤 Słówka</button><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-tf="phrases">💬 Zwroty</button><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-mode="talk">🎤 Rozmowy</button></div></div>'}).join('')+
   '<div class="card" style="margin-top:12px"><button class="btn ghost" data-act="delbook" data-b="'+esc(curBook)+'" style="color:var(--bad)">Usuń cały kurs</button></div>'}
  const rows=books.map(b=>{const ds=keys.filter(k=>(S.decks[k].book||'Moje talie')===b);let tn=0,td=0;ds.forEach(d=>{const x=deckStats(d);tn+=x.n;td+=x.done});
   return '<button class="card" style="display:block;width:100%;text-align:left;margin-bottom:12px" data-act="openbook" data-b="'+esc(b)+'"><div style="display:flex;align-items:center;gap:12px"><div style="font-size:34px">📘</div><div style="flex:1"><b style="font-size:18px">'+esc(b)+'</b><div class="small mute" style="margin:2px 0 8px">'+ds.length+' rozdz. · '+tn+' '+plw(tn)+' · opanowane '+td+'</div><div class="bar" style="height:10px"><i style="width:'+(tn?Math.round(td/tn*100):0)+'%"></i></div></div><div style="font-size:22px">›</div></div></button>'}).join('');
@@ -472,10 +487,10 @@ function vSet(){const s=S.set;const IC=installCard()+syncCard();
  '<div class="card" style="margin-top:12px"><button class="btn ghost" data-act="reset" style="color:var(--bad)">Usuń wszystkie dane</button></div>'}
 
 /* ---------- sesja ---------- */
-function startSession(scope,mode){
- let items=pickItems(scope);
- if(!items.length&&scope==='today'){items=pickItems('all');if(items.length)toast('Na dziś nic nie czeka – ćwiczymy dowolne słówka')}
- if(!items.length){toast(scope==='lib'?'Biblioteka wpadek jest pusta – super!':'Brak słówek do ćwiczenia');return}
+function startSession(scope,mode,tf){
+ TF=mode==='talk'?'phrases':(tf||null);let items=pickItems(scope);const tfx=TF;TF=null;
+ if(!items.length&&scope==='today'&&!tfx){items=pickItems('all');if(items.length)toast('Na dziś nic nie czeka – ćwiczymy dowolne słówka')}
+ if(!items.length){toast(scope==='lib'?'Biblioteka wpadek jest pusta – super!':tfx==='phrases'?'W tym rozdziale nie ma zwrotów do ćwiczenia':tfx==='words'?'W tym rozdziale nie ma pojedynczych słówek':'Brak słówek do ćwiczenia');return}
  SES={id:Date.now().toString(36),scope,mode,total:items.length,done:0,ok:0,xp:0,grads:0,first:new Set(),missed:new Set(),retries:{},queue:[],q:null};
  const neu=items.filter(i=>i.st==='new');
  SES.queue=neu.map(i=>({id:i.id,intro:true}));
@@ -483,6 +498,7 @@ function startSession(scope,mode){
  else shuffle(items).forEach(i=>SES.queue.push({id:i.id}));
  view='session';next()}
 function kindFor(it){let k=SES.mode;const N=Object.keys(S.items).length,dir=S.set.dir;
+ if(k==='talk')return{k:'talk',rev:false};
  if(k==='match')k='type';
  if(k==='mix'){const r=Math.random(),cl=!!blankify(it.ex,it.en),tot=(it.ok||0)+(it.bad||0),acc=tot?(it.ok||0)/tot:0;
   let w;
@@ -523,9 +539,13 @@ function vSession(){const q=SES.q,pct=Math.round(SES.done/SES.total*100);
  const it=q.id?S.items[q.id]:null;
  if(q.k==='intro')return head+'<div class="q"><div class="lab">Nowe słówko <span class="ex-tag">zapamiętaj</span></div><div class="big">'+esc(it.en)+' '+sayBtn(it.en)+'</div><p style="font-size:20px;margin-top:8px;font-weight:600">'+esc(it.pl)+'</p>'+(it.ex?'<div class="ex">'+esc(it.ex)+(it.exPl?'<i>'+esc(it.exPl)+'</i>':'')+'</div>':'')+'</div><div class="foot">'+((SES.ih&&SES.ih.length)?'<button class="btn sec" data-act="introback" style="margin-bottom:10px;width:100%">← Poprzednie słówko</button>':'')+'<button class="btn block" data-act="introok">Zapamiętane, dalej</button></div>';
  if(q.k==='match'){return head+'<div class="q"><div class="lab">Dopasuj pary</div><div class="big" style="font-size:20px">Stuknij polskie słówko, potem jego angielski odpowiednik</div><div class="mt"><div style="display:grid;gap:10px">'+q.L.map(id=>'<button data-act="ml" data-id="'+id+'" class="'+(q.done.has(id)?'done':q.sel===id?'sel':'')+'">'+esc(S.items[id].pl.split(/[,;]/)[0])+'</button>').join('')+'</div><div style="display:grid;gap:10px">'+q.R.map(id=>'<button data-act="mr" data-id="'+id+'" class="'+(q.done.has(id)?'done':q.wrong===id?'wrong':'')+'">'+esc(S.items[id].en)+'</button>').join('')+'</div></div></div>'}
- const lab={type:'Przetłumacz na angielski',cloze:'Uzupełnij lukę',choice:q.rev?'Wybierz polskie znaczenie':'Wybierz angielskie słówko',cards:'Czy pamiętasz?'}[q.k]+(q.retry?' <span class="ex-tag">jeszcze raz</span>':'');
+ const lab={type:'Przetłumacz na angielski',cloze:'Uzupełnij lukę',choice:q.rev?'Wybierz polskie znaczenie':'Wybierz angielskie słówko',cards:'Czy pamiętasz?',talk:'Rozmowa – odpowiedz po angielsku'}[q.k]+(q.retry?' <span class="ex-tag">jeszcze raz</span>':'');
  let body='',foot='';
  const answerBlock=()=>'<div class="ans">'+esc(it.en)+' '+sayBtn(it.en)+'</div>'+(it.ex?'<div class="small mute" style="margin-top:8px">'+esc(it.ex)+(it.exPl?'<br>'+esc(it.exPl):'')+'</div>':'');
+ if(q.k==='talk'){const prompt='<div class="big">'+esc(it.pl)+'</div><p class="small mute" style="margin-top:6px">Jak to powiedzieć po angielsku?</p>';
+  if(q.st==='ask'){body=prompt+'<div class="row" style="margin-top:14px;gap:8px"><input class="inp" id="ans" style="flex:1;margin:0" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Wpisz albo powiedz…">'+(SR?'<button class="btn" id="mic" data-act="mic" style="padding:0 16px;font-size:22px" aria-label="Mów">🎤</button>':'')+'</div>';
+   foot='<button class="btn block" data-act="submit">Sprawdź</button><div class="row" style="margin-top:10px"><button class="btn ghost" style="flex:1" data-act="idk">Nie wiem</button></div>'}
+  else{body=prompt+'<div class="fb '+q.verdict+'"><b>'+(q.verdict==='ok'?q.msg:q.verdict==='typo'?'Prawie! Drobne poprawki':'Do poprawy')+'</b>'+(q.df?'<div class="small mute" style="margin-top:8px">Twoja odpowiedź:</div><div class="df">'+q.df.you+'</div>':'')+'<div class="small mute" style="margin-top:8px">Poprawnie:</div><div class="df">'+(q.df?q.df.ref:esc(it.en))+' '+sayBtn(it.en)+'</div></div>';foot='<button class="btn block '+(q.ok?'green':'')+'" data-act="next">Dalej</button>'}}
  if(q.k==='type'||q.k==='cloze'){
   const prompt=q.k==='cloze'?'<div class="big" style="font-size:23px">'+esc(q.cl.text)+'</div>'+((q.tr||q.st==='fb')?'<p class="mute" style="margin-top:8px">'+esc(it.exPl||it.pl)+'</p><p class="small mute" style="margin-top:4px">Podpowiedź: '+esc(it.pl)+'</p>':'<button class="chip" style="margin-top:12px" data-act="showtr">👁 Pokaż tłumaczenie</button>'):'<div class="big">'+esc(it.pl)+'</div>'+(it.type==='phrase'?'<p class="small mute" style="margin-top:6px">zwrot</p>':'');
   if(q.st==='ask'){body=prompt+(q.hintTxt?'<p style="margin-top:12px;font-size:18px;letter-spacing:2px;font-weight:700">'+esc(q.hintTxt)+'</p>':'')+'<input class="inp" id="ans" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Wpisz odpowiedź…">';
@@ -612,8 +632,8 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'builtin':{b.disabled=true;try{const r=await fetch('kurs-angielski-nie-gryzie.json',{cache:'no-cache'});if(!r.ok)throw 0;await doImport(await r.text(),'','')}catch(e){toast('Nie udało się pobrać kursu – sprawdź internet');draw()}break}
  case'openbook':curBook=d.b;draw();break;
  case'closebook':curBook=null;draw();break;
- case'studydeck':S.sel=[d.d];save();startSession('today',d.mode||'mix');break;
- case'studybook':S.sel=Object.keys(S.decks).filter(k=>S.decks[k].book===d.b);save();startSession('today','mix');break;
+ case'studydeck':S.sel=[d.d];save();startSession('today',d.mode||'mix',d.tf);break;
+ case'studybook':S.sel=Object.keys(S.decks).filter(k=>S.decks[k].book===d.b);save();startSession('today',d.mode||'mix',d.tf);break;
  case'delbook':if(await ask('Usunąć cały kurs „'+d.b+'” razem z postępami?','Usuń')){Object.keys(S.decks).filter(k=>S.decks[k].book===d.b).forEach(k=>{Object.keys(S.items).forEach(x=>{if(S.items[x].deck===k)delete S.items[x]});delete S.decks[k]});S.sel=selDecks();curBook=null;save();draw()}break;
  case'scope':homeScope=d.v;draw();break;
  case'dall':S.sel=[];save();draw();break;
@@ -633,7 +653,15 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'hint':{const it=S.items[q.id],w=(q.k==='cloze'?q.cl.answers[0]:variants(it.en)[0]);q.hint=true;q.hintTxt=w.split(' ').map(x=>x[0]+'_'.repeat(Math.max(0,x.length-1))).join('  ');const v=$('#ans').value;draw();$('#ans').value=v;break}
  case'showtr':{const v=$('#ans')?$('#ans').value:'';q.tr=true;draw();if($('#ans'))$('#ans').value=v;break}
  case'idk':resolve(false,'bad');break;
- case'submit':{const it=S.items[q.id],val=$('#ans').value;if(!val.trim()){toast('Wpisz odpowiedź albo stuknij „Nie pamiętam”');break}
+ case'mic':{if(!SR){toast('Ta przeglądarka nie obsługuje mikrofonu – wpisz odpowiedź');break}
+  if(window.__rec){try{__rec.stop()}catch(e){}break}
+  const r=new SR();window.__rec=r;r.lang='en-US';r.interimResults=false;r.maxAlternatives=1;const mb=$('#mic');if(mb)mb.textContent='⏹';
+  r.onresult=e=>{const t=e.results[0][0].transcript;const a=$('#ans');if(a)a.value=t};
+  r.onerror=e=>{toast(e.error==='not-allowed'?'Zezwól na mikrofon w przeglądarce':'Nie udało się usłyszeć – spróbuj jeszcze raz')};
+  r.onend=()=>{window.__rec=null;const b=$('#mic');if(b)b.textContent='🎤'};
+  try{r.start()}catch(e){window.__rec=null}break}
+ case'submit':{const it=S.items[q.id],val=$('#ans').value;if(!val.trim()){toast('Wpisz odpowiedź albo stuknij „Nie wiem”');break}
+  if(q.k==='talk'){const df=diffTalk(val,ansList(it.en)),v=df.exact?'ok':df.ratio>=.85?'typo':'bad';q.df=df;resolve(v!=='bad',v);break}
   const ans=q.k==='cloze'?q.cl.answers:ansList(it.en);let v=judge(val,ans);
   if(v==='ok'&&q.hint){resolve(false,'typo');q.msg='Z podpowiedzią – słówko jeszcze wróci';break}
   resolve(v!=='bad',v);break}
