@@ -140,6 +140,7 @@ label{display:block;font-weight:600;margin:14px 0 6px}
 @keyframes bounce{0%{transform:scale(.3)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .tk-bad{color:var(--bad);text-decoration:line-through}.tk-miss{color:var(--bad);font-weight:800;text-decoration:underline}.tk-typo{color:#e08a00;font-weight:700}.df{font-size:19px;line-height:1.5;margin-top:2px}.t6{background:var(--t5)}
+.cw{min-height:76vh;display:flex;flex-direction:column;justify-content:center}.q.cd{min-height:46vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.q.cd .big{font-size:32px}.q.cd .fb{width:100%;text-align:center}
 </style>
 </head>
 <body>
@@ -555,12 +556,12 @@ function vSession(){const q=SES.q,pct=Math.round(SES.done/SES.total*100);
   body=prompt+'<div class="opts">'+q.opts.map((o,i)=>{let c='';if(q.st==='fb'){if(o===q.correct)c='ok';else if(o===q.picked)c='bad'}return '<button class="opt '+c+'" data-act="pick" data-i="'+i+'" '+(q.st==='fb'?'disabled':'')+'>'+esc(o)+'</button>'}).join('')+'</div>';
   if(q.st==='fb'){body+='<div class="fb '+(q.ok?'ok':'bad')+'"><b>'+q.msg+'</b>'+(it.ex?'<div class="small mute">'+esc(it.ex)+'</div>':'')+'</div>';foot='<button class="btn block '+(q.ok?'green':'')+'" data-act="next">Dalej</button>'}}
  if(q.k==='cards'){const front=q.rev?it.en:it.pl,back=q.rev?it.pl:it.en;
-  body='<div class="big'+(q.st==='ask'?' tapw':'')+'" '+(q.st==='ask'?'data-act="reveal" style="cursor:pointer"':'')+'>'+esc(front)+(q.rev?' '+sayBtn(it.en):'')+'</div>'+(q.st==='ask'?'<p class="small mute" style="margin-top:10px">Stuknij słowo, żeby zobaczyć tłumaczenie</p>':'');
-  if(q.st==='ask')foot='<button class="btn block" data-act="reveal">Pokaż odpowiedź</button>';
+  body='<div class="big'+(q.st==='ask'?' tapw':'')+'" '+(q.st==='ask'?'data-act="reveal" style="cursor:pointer"':'')+'>'+esc(front)+(q.rev?' '+sayBtn(it.en):'')+'</div>'+(q.st==='ask'?'<p class="small mute" style="margin-top:14px">stuknij, żeby zobaczyć tłumaczenie</p>':'');
+  if(q.st==='ask')foot='';
   else{body+='<div class="fb typo"><span class="small">Odpowiedź:</span><div class="ans">'+esc(back)+(q.rev?'':' '+sayBtn(it.en))+'</div>'+(it.ex?'<div class="small mute" style="margin-top:8px">'+esc(it.ex)+(it.exPl?'<br>'+esc(it.exPl):'')+'</div>':'')+'</div>';
-   body='<div class="swh l">← PAMIĘTAM</div><div class="swh r">NIE PAMIĘTAM →</div>'+body+'<p class="small mute center" style="margin-top:12px">Przesuń kartę: w lewo – pamiętam, w prawo – nie pamiętam</p>';
-   foot='<div class="row"><button class="btn green" style="flex:1" data-act="grade" data-v="1">← Pamiętam</button><button class="btn sec" style="flex:1" data-act="grade" data-v="0">Nie pamiętam →</button></div>'}}
- return head+'<div class="q'+(q.k==='cards'&&q.st!=='ask'?' swipe':'')+'"><div class="lab">'+lab+'</div>'+body+'</div><div class="foot">'+foot+'</div>'}
+   body='<div class="swh l">← PAMIĘTAM</div><div class="swh r">NIE PAMIĘTAM →</div>'+body;foot=''}}
+ if(q.k==='cards')return head+'<div class="cw"><div class="q cd'+(q.st!=='ask'?' swipe':'')+'" '+(q.st==='ask'?'data-act="reveal" style="cursor:pointer"':'')+'><div class="lab">'+lab+'</div>'+body+'</div></div>';
+ return head+'<div class="q"><div class="lab">'+lab+'</div>'+body+'</div><div class="foot">'+foot+'</div>'}
 /* przesuwanie fiszek */
 (function(){let sx=0,sy=0,el=null,dx=0,on=false;
  document.addEventListener('pointerdown',e=>{const c=e.target.closest('.q.swipe');if(!c||e.target.closest('button'))return;el=c;sx=e.clientX;sy=e.clientY;dx=0;on=true;el.classList.add('drag');try{el.setPointerCapture(e.pointerId)}catch(_){}});
