@@ -305,17 +305,18 @@ let TF=null;const isPhr=i=>/\s/.test(String(i.en).trim())||i.type==='sentence'||
 function pickItems(scope,n){const sd=selDecks(),all=Object.values(S.items).filter(i=>!sd.length||sd.includes(i.deck)).filter(i=>!TF||(TF==='phrases')===isPhr(i)),now=Date.now(),N=n||S.set.len;
  if(scope==='lib')return shuffle(all.filter(i=>i.st==='lib')).slice(0,N);
  if(scope==='all')return shuffle(all).slice(0,N);
- const pool=scope.startsWith('deck:')?all.filter(i=>i.deck===scope.slice(5)):all;
+ const pool0=scope.startsWith('deck:')?all.filter(i=>i.deck===scope.slice(5)):all,recent=i=>i.last&&now-i.last<3*3600e3,pool=pool0.filter(i=>!recent(i));
  const fd=scope.startsWith('deck:')?[]:focusDecks(),inF=i=>!fd.length||fd.includes(i.deck);
  const lib=shuffle(pool.filter(i=>i.st==='lib'&&i.due<=now)).sort((a,b)=>(inF(b)-inF(a)));
  const cap=Math.ceil(N/2);
  const due=pool.filter(i=>(i.st==='learn'||i.st==='done')&&i.due<=now).sort((a,b)=>(inF(b)-inF(a))||a.due-b.due);
  let out=[...lib.slice(0,cap),...due,...lib.slice(cap)].slice(0,N);
  const neu=pool.filter(i=>i.st==='new'&&inF(i)).sort((a,b)=>(a.added-b.added));
- const nneu=Math.min(S.set.nw,Math.max(0,N-out.length));
+ const nneu=Math.min(sd.length?N:S.set.nw,Math.max(0,N-out.length));
  out=out.concat(neu.slice(0,nneu));
  if(out.length<N){const rest=shuffle(pool.filter(i=>!out.includes(i)&&i.st!=='new')).sort((a,b)=>(inF(b)-inF(a)));out=out.concat(rest.slice(0,N-out.length))}
  if(out.length<N){const more=shuffle(pool.filter(i=>!out.includes(i)&&i.st==='new'&&inF(i)));out=out.concat(more.slice(0,N-out.length))}
+ if(out.length<N){const back=shuffle(pool0.filter(i=>!out.includes(i)&&recent(i)));out=out.concat(back.slice(0,N-out.length))}
  return out}
 
 /* ---------- import ---------- */
@@ -392,7 +393,7 @@ function vHome(){const c=counts();
  const bkOf=d=>(S.decks[d]&&S.decks[d].book)||'';
  const picker=Object.keys(S.decks).length?(sd.length?'<div class="card" style="margin-top:10px;padding:12px 14px;display:flex;align-items:center;gap:10px"><div style="flex:1"><div class="small mute">Ćwiczysz teraz</div><b>'+esc(sd.length===1?sd[0]:bkOf(sd[0])+' ('+sd.length+' rozdz.)')+'</b></div><button class="chip" data-act="dall">✕ Wróć do auto</button></div><button class="btn sec block" style="margin-top:10px" data-act="tab" data-v="decks">📖 Zmień rozdział</button>':'<div class="card" style="margin-top:10px;padding:12px 14px"><div class="small mute">🎯 Dopasowane do tego, czego ostatnio się uczysz</div><b>'+esc(fd.join(' + '))+'</b></div><button class="btn sec block" style="margin-top:10px" data-act="tab" data-v="decks">📖 Wybierz rozdział z kursu</button>'):'';
  return header()+
- '<section class="hero"><h2>Gotowa na '+n+' '+plw(n)+'?</h2><p>To zajmie ok. '+Math.max(1,Math.round(n*.4))+' min. Możesz skończyć w każdej chwili – każde słówko się liczy.</p><button class="go" data-act="start" data-mode="mix">Start <span>→</span></button></section>'+
+ '<section class="hero"><h2>Gotowa na '+n+' '+plw(n)+'?</h2><p>To zajmie ok. '+Math.max(1,Math.round(n*.4))+' min. Możesz skończyć w każdej chwili – każde słówko się liczy.</p><button class="go" data-act="start" data-mode="mix">Start <span>→</span></button></section>'+lenSel()+
  '<div class="chips">'+sc.map(s=>'<button class="chip '+(homeScope===s[0]?'on':'')+'" data-act="scope" data-v="'+s[0]+'">'+s[1]+'</button>').join('')+'</div>'+
  picker+installCard()+'<p class="small mute" style="margin:8px 4px 0">'+esc(line)+(homeScope==='all'?' · losowe słówka z wybranych rozdziałów':'')+'</p>'+
  '<div class="goal"><svg width="62" height="62" viewBox="0 0 62 62"><circle cx="31" cy="31" r="'+R+'" fill="none" stroke="var(--line)" stroke-width="7"/><circle class="ring" cx="31" cy="31" r="'+R+'" fill="none" stroke="'+(pr>=1?'var(--ok)':'var(--coral)')+'" stroke-width="7" stroke-linecap="round" stroke-dasharray="'+CI.toFixed(1)+'" stroke-dashoffset="'+(CI*(1-pr)).toFixed(1)+'" transform="rotate(-90 31 31)"/><text x="31" y="36" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">'+(pr>=1?'✓':today.a)+'</text></svg><div><b>'+(pr>=1?'Cel na dziś osiągnięty!':'Mały cel na dziś: '+goal+' odpowiedzi')+'</b><div class="small mute">'+(pr>=1?'Wszystko ponad to to premia.':'Wystarczy jedna krótka sesja.')+'</div></div></div>'+
@@ -414,13 +415,14 @@ function vLib(){const all=Object.values(S.items),c=counts();
  '<div class="seg" style="margin-top:12px">'+tabs.map(t=>'<button class="chip '+(libTab===t[0]&&!q?'on':'')+'" data-act="libtab" data-v="'+t[0]+'">'+t[1]+' '+t[2]+'</button>').join('')+'</div>'+
  '<div class="card" style="padding:6px 16px">'+(list.length?list.slice(0,200).map(i=>'<div class="item"><div class="t"><b>'+esc(i.en)+'</b><span class="pl">'+esc(i.pl)+'</span></div>'+(i.st==='lib'?dots(i.streak||0)+'<span class="small mute">'+(i.bad||0)+'×</span>':'')+sayBtn(i.en)+'</div>').join(''):'<p class="mute center" style="padding:20px">Nic tu nie ma.</p>')+'</div>'}
 function deckStats(d){const it=Object.values(S.items).filter(i=>i.deck===d),done=it.filter(i=>i.st==='done').length;return{n:it.length,done,lib:it.filter(i=>i.st==='lib').length,seen:it.filter(i=>i.st!=='new').length}}
+function lenSel(){return '<label class="small mute" style="display:flex;align-items:center;gap:8px;margin:10px 0 0">Ile słówek na raz: <select class="lensel" id="s-len2" style="padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:inherit;font-weight:700;font-size:15px">'+[5,10,15,20,30].map(n=>'<option value="'+n+'"'+(S.set.len===n?' selected':'')+'>'+n+'</option>').join('')+'</select></label>'}
 function importCard(){const has=Object.values(S.decks).some(d=>d.book==='Angielski nie gryzie');return '<h2>Dodaj kurs lub rozdział</h2>'+(has?'':'<div class="card" style="margin-bottom:12px"><b>📘 Angielski nie gryzie</b><div class="small mute" style="margin:2px 0 10px">Gotowy kurs: 13 rozdziałów, 1064 słówka i zwroty.</div><button class="btn block" data-act="builtin">Dodaj ten kurs</button></div>')+'<div class="card"><p class="small mute" style="margin-bottom:10px">Wrzuć książkę do czatu z Claude – dostaniesz gotowy plik kursu. Wybierz go tutaj albo wklej tekst.</p><input type="file" id="fl" style="width:100%"><textarea id="imp" style="margin-top:10px" placeholder="…albo wklej JSON, albo linie: angielski ; polski ; zdanie ; tłumaczenie zdania"></textarea><label for="bk" class="small">Nazwa kursu / książki (dla zwykłych linii)</label><input class="txt" id="bk" placeholder="np. Angielski nie gryzie"><label for="dn" class="small">Nazwa rozdziału (dla zwykłych linii)</label><input class="txt" id="dn" placeholder="np. Rozdz. 1 – Powitania"><button class="btn block" style="margin-top:14px" data-act="import">Dodaj do aplikacji</button><button class="btn sec block" style="margin-top:10px" data-act="sample">Wczytaj przykładowy kurs</button></div>'}
 function vDecks(){const keys=Object.keys(S.decks).filter(k=>S.decks[k].book!==MINE).sort((a,b)=>a.localeCompare(b,'pl',{numeric:true})),books=[];keys.forEach(k=>{const b=S.decks[k].book||'Moje talie';if(!books.includes(b))books.push(b)});
  if(!curBook&&books.length===1)curBook=books[0];
  if(curBook&&books.includes(curBook)){const ds=keys.filter(k=>(S.decks[k].book||'Moje talie')===curBook);let tn=0,td=0;ds.forEach(d=>{const x=deckStats(d);tn+=x.n;td+=x.done});
   const fd=focusDecks();
   return header()+''+(books.length>1?'<button class="btn ghost" data-act="closebook" style="padding:6px 0">← Wszystkie kursy</button>':'')+'<h2 style="margin-top:4px">'+esc(curBook)+'</h2><p class="small mute" style="margin:2px 0 12px">'+ds.length+' rozdz. · '+tn+' '+plw(tn)+' · opanowane '+td+'</p>'+
-  '<button class="btn block" data-act="studybook" data-b="'+esc(curBook)+'">Ćwicz cały kurs (dopasuję do Ciebie)</button><div class="chips" style="margin-top:10px"><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="words">🔤 Słówka</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="phrases">💬 Zwroty</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-mode="talk">🎤 Rozmowy</button></div><h2>Rozdziały</h2>'+
+  '<button class="btn block" data-act="studybook" data-b="'+esc(curBook)+'">Ćwicz cały kurs (dopasuję do Ciebie)</button>'+lenSel()+'<div class="chips" style="margin-top:10px"><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="words">🔤 Słówka</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-tf="phrases">💬 Zwroty</button><button class="chip" data-act="studybook" data-b="'+esc(curBook)+'" data-mode="talk">🎤 Rozmowy</button></div><h2>Rozdziały</h2>'+
   ds.map(d=>{const x=deckStats(d),cur=fd.includes(d);return '<div class="card"><b style="font-size:17px">'+esc(d)+'</b>'+(cur?' <span class="ex-tag">teraz</span>':'')+'<div class="small mute" style="margin:2px 0 10px">'+x.n+' '+plw(x.n)+' · poznane '+x.seen+' · opanowane '+x.done+(x.lib?' · wpadki '+x.lib:'')+'</div><div class="bar" style="height:10px"><i style="width:'+(x.n?Math.round(x.done/x.n*100):0)+'%"></i></div><div class="row" style="margin-top:12px"><button class="btn small" data-act="studydeck" data-d="'+esc(d)+'">Ćwicz ten rozdział</button><button class="btn sec small" data-act="deldeck" data-d="'+esc(d)+'">Usuń</button></div><div class="chips" style="margin-top:10px"><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-tf="words">🔤 Słówka</button><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-tf="phrases">💬 Zwroty</button><button class="chip" data-act="studydeck" data-d="'+esc(d)+'" data-mode="talk">🎤 Rozmowy</button></div></div>'}).join('')+
   '<div class="card" style="margin-top:12px"><button class="btn ghost" data-act="delbook" data-b="'+esc(curBook)+'" style="color:var(--bad)">Usuń cały kurs</button></div>'}
  const rows=books.map(b=>{const ds=keys.filter(k=>(S.decks[k].book||'Moje talie')===b);let tn=0,td=0;ds.forEach(d=>{const x=deckStats(d);tn+=x.n;td+=x.done});
@@ -481,7 +483,7 @@ function syncCard(){
  (fbMsg?'<p class="small" style="margin-top:10px;color:var(--bad)">'+esc(fbMsg)+'</p>':'')+'</div>'}
 function vSet(){const s=S.set;const IC=installCard()+syncCard();
  return header()+IC+'<h2 style="margin-top:6px">Ustawienia</h2><div class="card">'+
- '<label for="s-len" style="margin-top:0">Słówek w jednej sesji</label><select id="s-len">'+[3,5,10,15].map(v=>'<option '+(s.len==v?'selected':'')+'>'+v+'</option>').join('')+'</select><div class="small mute" style="margin-top:4px">Mniej = łatwiej zacząć. Zawsze możesz dołożyć kolejną sesję.</div>'+
+ '<label for="s-len" style="margin-top:0">Słówek w jednej sesji</label><select id="s-len">'+[3,5,10,15,20,30].map(v=>'<option '+(s.len==v?'selected':'')+'>'+v+'</option>').join('')+'</select><div class="small mute" style="margin-top:4px">Mniej = łatwiej zacząć. Zawsze możesz dołożyć kolejną sesję.</div>'+
  '<label for="s-nw">Nowych słówek w sesji (maks.)</label><select id="s-nw">'+[1,2,3,5,8].map(v=>'<option '+(s.nw==v?'selected':'')+'>'+v+'</option>').join('')+'</select>'+
  '<label for="s-dir">Kierunek ćwiczeń</label><select id="s-dir"><option value="pl-en" '+(s.dir==='pl-en'?'selected':'')+'>Polski → angielski (aktywne przypominanie)</option><option value="en-pl" '+(s.dir==='en-pl'?'selected':'')+'>Angielski → polski</option><option value="mix" '+(s.dir==='mix'?'selected':'')+'>Mieszany</option></select></div>'+
  '<h2>Kopia zapasowa</h2><div class="card"><p class="small mute" style="margin-bottom:12px">Postępy zapisują się w tej przeglądarce. Kopia pozwala je przenieść na inny telefon.</p><button class="btn block" data-act="exp">Skopiuj kopię zapasową</button><button class="btn sec block" style="margin-top:10px" data-act="dl">Pobierz plik</button><p class="small mute" style="margin-top:12px">Aby przywrócić kopię, wklej ją w zakładce Talie.</p></div>'+
@@ -604,7 +606,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='mn'&&ocr){ocr.name=t.value;return}
  if(t.id==='fb-mail'){fbMail=t.value;return}
  if(t.id==='q'){libQ=t.value;const p=t.selectionStart;draw();const n=$('#q');if(n){n.focus();n.setSelectionRange(p,p)}}
- else if(t.id==='s-len'){S.set.len=+t.value;save()}else if(t.id==='s-nw'){S.set.nw=+t.value;save()}else if(t.id==='s-dir'){S.set.dir=t.value;save()}});
+ else if(t.id==='s-len'||t.id==='s-len2'){S.set.len=+t.value;save();if(t.id==='s-len2')draw()}else if(t.id==='s-nw'){S.set.nw=+t.value;save()}else if(t.id==='s-dir'){S.set.dir=t.value;save()}});
 document.addEventListener('change',e=>{if(e.target.id==='ph'&&e.target.files&&e.target.files.length){readPhotos(e.target.files);return}if(e.target.id==='fl'&&e.target.files[0]){const r=new FileReader();r.onload=()=>{$('#imp').value=String(r.result)};r.readAsText(e.target.files[0])}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b)act(b.dataset.act,b)});
 async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
@@ -680,7 +682,7 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'reset':if(await ask('Usunąć wszystkie talie i postępy? Tego nie da się cofnąć.','Usuń wszystko')){S=DEF();save();view='home';draw()}break;
  }}
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.__ks={parseNotes,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
+window.__ks={parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
 draw();initSync();initDesktop();
 })();
 </script>
