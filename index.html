@@ -403,9 +403,8 @@ function vHome(){const c=counts();
  '<div class="row" style="margin-top:12px"><div class="stat"><b>'+c.done+'</b><span>opanowane</span></div><div class="stat"><b>'+c.lib+'</b><span>w bibliotece</span></div><div class="stat"><b>'+sdy+'</b><span>dni z rzędu</span></div></div>'+
  '<h2>Wybierz ćwiczenie</h2><div class="tiles">'+
  '<button class="tile t1" data-act="start" data-mode="type"><div class="e">✍️</div><b>Kartkówka</b><span>Wpisz po angielsku</span></button>'+
- '<button class="tile t2" data-act="start" data-mode="choice"><div class="e">👆</div><b>Wybierz</b><span>Szybkie, bez pisania</span></button>'+
  '<button class="tile t3" data-act="start" data-mode="cloze"><div class="e">🧩</div><b>Luka</b><span>Uzupełnij zdanie</span></button>'+
- '<button class="tile t4" data-act="start" data-mode="cards"><div class="e">🃏</div><b>Fiszki</b><span>Odwróć i oceń</span></button>'+
+ '<button class="tile t4 wide" data-act="start" data-mode="cards"><div class="e">🃏</div><b>Fiszki</b><span>Odwróć i oceń</span></button>'+
  '<button class="tile t5 wide" data-act="start" data-mode="match"><div class="e">🔗</div><div><b>Dopasuj pary</b><br><span>Połącz słówko z tłumaczeniem</span></div></button><button class="tile t6 wide" data-act="start" data-mode="talk"><div class="e">🎤</div><div><b>Rozmowy</b><br><span>Powiedz lub napisz zdanie po angielsku</span></div></button></div>'}
 function vLib(){const all=Object.values(S.items),c=counts();
  const tabs=[['lib','Wpadki',c.lib],['learn','Uczę się',c.learn],['done','Opanowane',c.done],['new','Nowe',c.neu]];
@@ -505,6 +504,7 @@ function startTalk(){const pool=talkPool();if(!pool.length){toast('Dla tego zest
  SES={id:Date.now().toString(36),scope:'today',mode:'talk',total:pick.length,done:0,ok:0,xp:0,grads:0,first:new Set(),missed:new Set(),retries:{},queue:pick.map(t=>({talk:t})),q:null};view='session';next()}
 function startSession(scope,mode,tf){
  if(mode==='talk')return startTalk();
+ if(mode==='choice')mode='cards';
  TF=mode==='talk'?'phrases':(tf||null);let items=pickItems(scope);const tfx=TF;TF=null;
  if(!items.length&&scope==='today'&&!tfx){items=pickItems('all');if(items.length)toast('Na dziś nic nie czeka – ćwiczymy dowolne słówka')}
  if(!items.length){toast(scope==='lib'?'Biblioteka wpadek jest pusta – super!':tfx==='phrases'?'W tym rozdziale nie ma zwrotów do ćwiczenia':tfx==='words'?'W tym rozdziale nie ma pojedynczych słówek':'Brak słówek do ćwiczenia');return}
