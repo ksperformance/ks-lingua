@@ -1,0 +1,2292 @@
+{
+ "book": "Rosyjski dla początkujących (Czyrko, Spirydowicz) – lekcje 11–25",
+ "lang": "ru",
+ "t": 1,
+ "decks": [
+  {
+   "deck": "Lekcja 11 – W kinie",
+   "items": [
+    {
+     "en": "в кинотеа́тре",
+     "pl": "w kinie",
+     "type": "word"
+    },
+    {
+     "en": "собира́юсь",
+     "pl": "wybieram się",
+     "type": "word"
+    },
+    {
+     "en": "сего́дня",
+     "pl": "dziś",
+     "type": "word"
+    },
+    {
+     "en": "на карти́ну (карти́на)",
+     "pl": "na film (obraz)",
+     "type": "word"
+    },
+    {
+     "en": "судьба́",
+     "pl": "los",
+     "type": "word"
+    },
+    {
+     "en": "охо́тно",
+     "pl": "chętnie",
+     "type": "word"
+    },
+    {
+     "en": "ничего́",
+     "pl": "nic nie szkodzi",
+     "type": "word"
+    },
+    {
+     "en": "наве́рно",
+     "pl": "na pewno",
+     "type": "word"
+    },
+    {
+     "en": "вме́сте",
+     "pl": "razem",
+     "type": "word"
+    },
+    {
+     "en": "его́ (он)",
+     "pl": "go",
+     "type": "word"
+    },
+    {
+     "en": "большо́й",
+     "pl": "wielki",
+     "type": "word"
+    },
+    {
+     "en": "у вхо́да",
+     "pl": "przy wejściu",
+     "type": "word"
+    },
+    {
+     "en": "интере́сный",
+     "pl": "ciekawy",
+     "type": "word"
+    },
+    {
+     "en": "касси́рша",
+     "pl": "kasjerka",
+     "type": "word"
+    },
+    {
+     "en": "на э́тот сеа́нс",
+     "pl": "na ten seans",
+     "type": "word"
+    },
+    {
+     "en": "на за́втра",
+     "pl": "na jutro",
+     "type": "word"
+    },
+    {
+     "en": "на э́то же вре́мя",
+     "pl": "na tę samą godzinę",
+     "type": "word"
+    },
+    {
+     "en": "идёт друга́я карти́на",
+     "pl": "wyświetla się inny film",
+     "type": "word"
+    },
+    {
+     "en": "в тако́м слу́чае",
+     "pl": "wobec tego, w takim razie",
+     "type": "word"
+    },
+    {
+     "en": "после́дний ряд",
+     "pl": "ostatni rząd",
+     "type": "word"
+    },
+    {
+     "en": "крайнее ме́сто",
+     "pl": "boczne miejsce",
+     "type": "word"
+    },
+    {
+     "en": "слёзы",
+     "pl": "łzy",
+     "type": "word"
+    },
+    {
+     "en": "кинозри́тель",
+     "pl": "widz",
+     "type": "word"
+    },
+    {
+     "en": "кинокарти́на",
+     "pl": "film",
+     "type": "word"
+    },
+    {
+     "en": "спра́шивают (спра́шивать)",
+     "pl": "pytają",
+     "type": "word"
+    },
+    {
+     "en": "геро́й жа́лко",
+     "pl": "żal bohatera",
+     "type": "word"
+    },
+    {
+     "en": "геро́иню",
+     "pl": "bohaterkę",
+     "type": "word"
+    },
+    {
+     "en": "почему́",
+     "pl": "dlaczego",
+     "type": "word"
+    },
+    {
+     "en": "пла́чете",
+     "pl": "płaczecie",
+     "type": "word"
+    },
+    {
+     "en": "киноплёнку жа́лко",
+     "pl": "szkoda taśmy filmowej",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 12 – W gościach",
+   "items": [
+    {
+     "en": "хочу́ (хоте́ть)",
+     "pl": "chcę",
+     "type": "word"
+    },
+    {
+     "en": "знать",
+     "pl": "znać, wiedzieć",
+     "type": "word"
+    },
+    {
+     "en": "навести́ть",
+     "pl": "odwiedzić",
+     "type": "word"
+    },
+    {
+     "en": "но́мер",
+     "pl": "numer",
+     "type": "word"
+    },
+    {
+     "en": "открыва́ю (открыва́ть)",
+     "pl": "otwieram",
+     "type": "word"
+    },
+    {
+     "en": "разгова́ривают (разгова́ривать)",
+     "pl": "rozmawiają",
+     "type": "word"
+    },
+    {
+     "en": "прошу́ (проси́ть)",
+     "pl": "proszę",
+     "type": "word"
+    },
+    {
+     "en": "сади́ться",
+     "pl": "siadać",
+     "type": "word"
+    },
+    {
+     "en": "ря́дом",
+     "pl": "obok",
+     "type": "word"
+    },
+    {
+     "en": "на дива́не (дива́н)",
+     "pl": "na kanapie",
+     "type": "word"
+    },
+    {
+     "en": "люблю́ (люби́ть)",
+     "pl": "lubię",
+     "type": "word"
+    },
+    {
+     "en": "вдруг",
+     "pl": "nagle, wtem",
+     "type": "word"
+    },
+    {
+     "en": "пиро́жные",
+     "pl": "ciastka",
+     "type": "word"
+    },
+    {
+     "en": "угости́ть",
+     "pl": "poczęstować",
+     "type": "word"
+    },
+    {
+     "en": "говори́т (говори́ть)",
+     "pl": "mówi",
+     "type": "word"
+    },
+    {
+     "en": "продавца́ (продаве́ц)",
+     "pl": "sprzedawcę",
+     "type": "word"
+    },
+    {
+     "en": "отвеча́ет (отвеча́ть)",
+     "pl": "odpowiada",
+     "type": "word"
+    },
+    {
+     "en": "плати́т (плати́ть)",
+     "pl": "płaci",
+     "type": "word"
+    },
+    {
+     "en": "получа́ет (получа́ть)",
+     "pl": "otrzymuje",
+     "type": "word"
+    },
+    {
+     "en": "сно́ва",
+     "pl": "znowu",
+     "type": "word"
+    },
+    {
+     "en": "налива́ет (налива́ть)",
+     "pl": "nalewa",
+     "type": "word"
+    },
+    {
+     "en": "до́лго",
+     "pl": "długo",
+     "type": "word"
+    },
+    {
+     "en": "начала́сь (нача́ться)",
+     "pl": "zaczęła się",
+     "type": "word"
+    },
+    {
+     "en": "гроза́",
+     "pl": "burza",
+     "type": "word"
+    },
+    {
+     "en": "предложи́л (предложи́ть)",
+     "pl": "zaproponował",
+     "type": "word"
+    },
+    {
+     "en": "оста́ться",
+     "pl": "pozostać",
+     "type": "word"
+    },
+    {
+     "en": "ночева́ть",
+     "pl": "nocować",
+     "type": "word"
+    },
+    {
+     "en": "че́рез час",
+     "pl": "po godzinie",
+     "type": "word"
+    },
+    {
+     "en": "хозя́ин",
+     "pl": "gospodarz",
+     "type": "word"
+    },
+    {
+     "en": "зашёл (зайти́)",
+     "pl": "zaszedł",
+     "type": "word"
+    },
+    {
+     "en": "раздался (разда́ться)",
+     "pl": "rozległ się",
+     "type": "word"
+    },
+    {
+     "en": "звоно́к",
+     "pl": "dzwonek",
+     "type": "word"
+    },
+    {
+     "en": "вошёл (войти́)",
+     "pl": "wszedł",
+     "type": "word"
+    },
+    {
+     "en": "в мо́кром (мо́крый)",
+     "pl": "w mokrym",
+     "type": "word"
+    },
+    {
+     "en": "пальто́",
+     "pl": "palto",
+     "type": "word"
+    },
+    {
+     "en": "хо́дил (ходи́ть)",
+     "pl": "chodziłem, tu: poszedłem",
+     "type": "word"
+    },
+    {
+     "en": "домо́й",
+     "pl": "do domu",
+     "type": "word"
+    },
+    {
+     "en": "за пижа́мой",
+     "pl": "po piżamę",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 13 – Na letnisku",
+   "items": [
+    {
+     "en": "на да́че (да́ча)",
+     "pl": "na letnisku",
+     "type": "word"
+    },
+    {
+     "en": "ле́то",
+     "pl": "lato",
+     "type": "word"
+    },
+    {
+     "en": "стои́т ию́ль",
+     "pl": "lipiec w pełni",
+     "type": "word"
+    },
+    {
+     "en": "за го́родом (го́род)",
+     "pl": "za miastem",
+     "type": "word"
+    },
+    {
+     "en": "на це́лый ме́сяц",
+     "pl": "na cały miesiąc",
+     "type": "word"
+    },
+    {
+     "en": "роди́тели",
+     "pl": "rodzice",
+     "type": "word"
+    },
+    {
+     "en": "река́",
+     "pl": "rzeka",
+     "type": "word"
+    },
+    {
+     "en": "мы ви́дим (ви́деть)",
+     "pl": "widzimy",
+     "type": "word"
+    },
+    {
+     "en": "семья́",
+     "pl": "rodzina",
+     "type": "word"
+    },
+    {
+     "en": "ве́село",
+     "pl": "wesoło",
+     "type": "word"
+    },
+    {
+     "en": "прово́дит (проводи́ть)",
+     "pl": "tu: spędza",
+     "type": "word"
+    },
+    {
+     "en": "жа́ркий",
+     "pl": "gorący",
+     "type": "word"
+    },
+    {
+     "en": "купа́ться",
+     "pl": "kąpać się",
+     "type": "word"
+    },
+    {
+     "en": "в пруду́",
+     "pl": "w stawie",
+     "type": "word"
+    },
+    {
+     "en": "позавтракали",
+     "pl": "zjedli śniadanie",
+     "type": "word"
+    },
+    {
+     "en": "жа́рко",
+     "pl": "gorąco",
+     "type": "word"
+    },
+    {
+     "en": "кре́пко",
+     "pl": "mocno",
+     "type": "word"
+    },
+    {
+     "en": "хоте́л",
+     "pl": "chciał",
+     "type": "word"
+    },
+    {
+     "en": "чу́дный",
+     "pl": "cudowny",
+     "type": "word"
+    },
+    {
+     "en": "туда́",
+     "pl": "tam",
+     "type": "word"
+    },
+    {
+     "en": "дежу́рный",
+     "pl": "dyżurny",
+     "type": "word"
+    },
+    {
+     "en": "по ло́дочной ста́нции",
+     "pl": "z przystani",
+     "type": "word"
+    },
+    {
+     "en": "то́лько утонете (утону́ть)",
+     "pl": "jedynie utopicie się",
+     "type": "word"
+    },
+    {
+     "en": "с меня́ спро́сят",
+     "pl": "mnie pociągną do odpowiedzialności",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 14 – Na dworcu",
+   "items": [
+    {
+     "en": "на вокза́ле (вокза́л)",
+     "pl": "na dworcu",
+     "type": "word"
+    },
+    {
+     "en": "уезжа́ет (уе́хать)",
+     "pl": "wyjeżdża",
+     "type": "word"
+    },
+    {
+     "en": "начнёт (нача́ть)",
+     "pl": "zacznie",
+     "type": "word"
+    },
+    {
+     "en": "стро́ить",
+     "pl": "budować",
+     "type": "word"
+    },
+    {
+     "en": "расписа́ние движе́ния поездо́в",
+     "pl": "rozkład jazdy pociągów",
+     "type": "word"
+    },
+    {
+     "en": "посмо́трим (посмотре́ть)",
+     "pl": "zobaczymy",
+     "type": "word"
+    },
+    {
+     "en": "наде́ну (наде́ть)",
+     "pl": "włożę",
+     "type": "word"
+    },
+    {
+     "en": "очки́",
+     "pl": "okulary",
+     "type": "word"
+    },
+    {
+     "en": "сли́шком",
+     "pl": "zbyt, nazbyt",
+     "type": "word"
+    },
+    {
+     "en": "интере́сно знать",
+     "pl": "ciekawe jest",
+     "type": "word"
+    },
+    {
+     "en": "ско́рый по́езд",
+     "pl": "pociąg pośpieszny",
+     "type": "word"
+    },
+    {
+     "en": "мя́гкий вагон",
+     "pl": "1 klasa",
+     "type": "word"
+    },
+    {
+     "en": "жёсткий вагон",
+     "pl": "2 klasa",
+     "type": "word"
+    },
+    {
+     "en": "молодёжь",
+     "pl": "młodzież",
+     "type": "word"
+    },
+    {
+     "en": "знако́мые (знако́мый)",
+     "pl": "znajomi",
+     "type": "word"
+    },
+    {
+     "en": "друго́е бы́ло вре́мя",
+     "pl": "inne były czasy",
+     "type": "word"
+    },
+    {
+     "en": "уважа́ла (уважа́ть)",
+     "pl": "szanowała",
+     "type": "word"
+    },
+    {
+     "en": "уступи́ли (уступи́ть)",
+     "pl": "ustąpili",
+     "type": "word"
+    },
+    {
+     "en": "це́лый час",
+     "pl": "całą godzinę",
+     "type": "word"
+    },
+    {
+     "en": "пойти́",
+     "pl": "pójść",
+     "type": "word"
+    },
+    {
+     "en": "узна́ть",
+     "pl": "dowiedzieć się, poznać",
+     "type": "word"
+    },
+    {
+     "en": "купи́ть",
+     "pl": "kupić",
+     "type": "word"
+    },
+    {
+     "en": "нача́ть",
+     "pl": "zacząć",
+     "type": "word"
+    },
+    {
+     "en": "наде́ть",
+     "pl": "nałożyć, włożyć",
+     "type": "word"
+    },
+    {
+     "en": "идти́",
+     "pl": "iść",
+     "type": "word"
+    },
+    {
+     "en": "знать",
+     "pl": "wiedzieć, znać",
+     "type": "word"
+    },
+    {
+     "en": "покупа́ть",
+     "pl": "kupować",
+     "type": "word"
+    },
+    {
+     "en": "начина́ть",
+     "pl": "zaczynać",
+     "type": "word"
+    },
+    {
+     "en": "надева́ть",
+     "pl": "nakładać",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 15 – W parku",
+   "items": [
+    {
+     "en": "реша́ю (реша́ть)",
+     "pl": "rozwiązuję",
+     "type": "word"
+    },
+    {
+     "en": "зада́чи (зада́ча)",
+     "pl": "zadania",
+     "type": "word"
+    },
+    {
+     "en": "по фи́зике (фи́зика)",
+     "pl": "z fizyki",
+     "type": "word"
+    },
+    {
+     "en": "гото́влюсь (гото́виться)",
+     "pl": "przygotowuję się",
+     "type": "word"
+    },
+    {
+     "en": "к экза́мену (экза́мен)",
+     "pl": "do egzaminu",
+     "type": "word"
+    },
+    {
+     "en": "кро́ме того́",
+     "pl": "oprócz tego",
+     "type": "word"
+    },
+    {
+     "en": "на́до",
+     "pl": "trzeba, należy",
+     "type": "word"
+    },
+    {
+     "en": "учи́ться англи́йскому языку́",
+     "pl": "uczyć się języka angielskiego",
+     "type": "word"
+    },
+    {
+     "en": "погуля́ть",
+     "pl": "pospacerować",
+     "type": "word"
+    },
+    {
+     "en": "прекра́сный, -ая, -ое",
+     "pl": "piękny, świetny",
+     "type": "word"
+    },
+    {
+     "en": "голубо́й, -ая, -ое",
+     "pl": "niebieski",
+     "type": "word"
+    },
+    {
+     "en": "уста́л (уста́ть)",
+     "pl": "zmęczyłem się",
+     "type": "word"
+    },
+    {
+     "en": "отдохну́ (отдохну́ть)",
+     "pl": "odpocznę",
+     "type": "word"
+    },
+    {
+     "en": "ла́дно",
+     "pl": "dobrze",
+     "type": "word"
+    },
+    {
+     "en": "зайдём (зайти́)",
+     "pl": "wstąpimy",
+     "type": "word"
+    },
+    {
+     "en": "пло́щадь",
+     "pl": "plac",
+     "type": "word"
+    },
+    {
+     "en": "фонта́н",
+     "pl": "wodotrysk",
+     "type": "word"
+    },
+    {
+     "en": "вокру́г",
+     "pl": "dookoła",
+     "type": "word"
+    },
+    {
+     "en": "ката́ться",
+     "pl": "jeździć, pływać",
+     "type": "word"
+    },
+    {
+     "en": "на велосипе́де (велосипе́д)",
+     "pl": "na rowerze",
+     "type": "word"
+    },
+    {
+     "en": "игра́ют (игра́ть)",
+     "pl": "tu: bawią się",
+     "type": "word"
+    },
+    {
+     "en": "мяч",
+     "pl": "piłka",
+     "type": "word"
+    },
+    {
+     "en": "на скаме́йках (скаме́йка)",
+     "pl": "na ławkach",
+     "type": "word"
+    },
+    {
+     "en": "гре́ет (греть)",
+     "pl": "grzeje",
+     "type": "word"
+    },
+    {
+     "en": "пруд",
+     "pl": "staw",
+     "type": "word"
+    },
+    {
+     "en": "с го́рдостью",
+     "pl": "z dumą",
+     "type": "word"
+    },
+    {
+     "en": "исто́рия",
+     "pl": "historia",
+     "type": "word"
+    },
+    {
+     "en": "пока́зывает",
+     "pl": "pokazuje",
+     "type": "word"
+    },
+    {
+     "en": "отме́тки",
+     "pl": "stopnie",
+     "type": "word"
+    },
+    {
+     "en": "пятёрка",
+     "pl": "piątka",
+     "type": "word"
+    },
+    {
+     "en": "четвёрка",
+     "pl": "czwórka",
+     "type": "word"
+    },
+    {
+     "en": "то́лько",
+     "pl": "tu: zaledwie",
+     "type": "word"
+    },
+    {
+     "en": "не понима́ешь",
+     "pl": "nie rozumiesz",
+     "type": "word"
+    },
+    {
+     "en": "значи́тельно",
+     "pl": "znacznie",
+     "type": "word"
+    },
+    {
+     "en": "коро́че",
+     "pl": "krótsza",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 16 – Teatr i rozmowa telefoniczna",
+   "items": [
+    {
+     "en": "разгово́р",
+     "pl": "rozmowa",
+     "type": "word"
+    },
+    {
+     "en": "по телефо́ну (телефо́н)",
+     "pl": "przez telefon",
+     "type": "word"
+    },
+    {
+     "en": "узна́ла (узна́ть)",
+     "pl": "tu: poznała",
+     "type": "word"
+    },
+    {
+     "en": "звони́л (звони́ть)",
+     "pl": "tu: telefonowałem",
+     "type": "word"
+    },
+    {
+     "en": "приехала (прие́хать)",
+     "pl": "przyjechała",
+     "type": "word"
+    },
+    {
+     "en": "подру́га",
+     "pl": "przyjaciółka",
+     "type": "word"
+    },
+    {
+     "en": "це́лый, -ая, -ое",
+     "pl": "cały, całkowity",
+     "type": "word"
+    },
+    {
+     "en": "по музе́ям (музе́й)",
+     "pl": "po muzeach",
+     "type": "word"
+    },
+    {
+     "en": "надоело (надоесть)",
+     "pl": "sprzykrzyło się, dokuczyło",
+     "type": "word"
+    },
+    {
+     "en": "за́втра",
+     "pl": "jutro",
+     "type": "word"
+    },
+    {
+     "en": "с удово́льствием (удово́льствие)",
+     "pl": "z przyjemnością",
+     "type": "word"
+    },
+    {
+     "en": "приглаша́ешь (приглаша́ть)",
+     "pl": "zapraszasz",
+     "type": "word"
+    },
+    {
+     "en": "исполня́ть",
+     "pl": "wykonywać, grać",
+     "type": "word"
+    },
+    {
+     "en": "гла́вный, -ая, -ое",
+     "pl": "główny",
+     "type": "word"
+    },
+    {
+     "en": "роль",
+     "pl": "rola",
+     "type": "word"
+    },
+    {
+     "en": "бино́кль",
+     "pl": "lornetka",
+     "type": "word"
+    },
+    {
+     "en": "в ряду́ (ряд)",
+     "pl": "w rzędzie",
+     "type": "word"
+    },
+    {
+     "en": "встре́тимся (встре́титься)",
+     "pl": "spotkamy się",
+     "type": "word"
+    },
+    {
+     "en": "ждать",
+     "pl": "czekać",
+     "type": "word"
+    },
+    {
+     "en": "месть",
+     "pl": "zemsta",
+     "type": "word"
+    },
+    {
+     "en": "в кварти́ре",
+     "pl": "w mieszkaniu",
+     "type": "word"
+    },
+    {
+     "en": "но́чью",
+     "pl": "w nocy",
+     "type": "word"
+    },
+    {
+     "en": "же́нский го́лос",
+     "pl": "głos kobiecy",
+     "type": "word"
+    },
+    {
+     "en": "соба́ка",
+     "pl": "pies",
+     "type": "word"
+    },
+    {
+     "en": "ла́ет",
+     "pl": "szczeka",
+     "type": "word"
+    },
+    {
+     "en": "сле́дующий, -ая, -ее",
+     "pl": "następny",
+     "type": "word"
+    },
+    {
+     "en": "в тот же час",
+     "pl": "o tej samej godzinie",
+     "type": "word"
+    },
+    {
+     "en": "разда́лся",
+     "pl": "rozległ się",
+     "type": "word"
+    },
+    {
+     "en": "звоно́к",
+     "pl": "dzwonek",
+     "type": "word"
+    },
+    {
+     "en": "для того́, что́бы",
+     "pl": "po to, żeby",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 17 – U krawca",
+   "items": [
+    {
+     "en": "в пошивочном ателье (пошивочное ателье)",
+     "pl": "w pracowni krawieckiej",
+     "type": "word"
+    },
+    {
+     "en": "уходишь (уходи́ть)",
+     "pl": "wychodzisz",
+     "type": "word"
+    },
+    {
+     "en": "заказа́ть",
+     "pl": "zamówić",
+     "type": "word"
+    },
+    {
+     "en": "коне́чно",
+     "pl": "oczywiście",
+     "type": "word"
+    },
+    {
+     "en": "шьют (шить)",
+     "pl": "szyją",
+     "type": "word"
+    },
+    {
+     "en": "мо́дно",
+     "pl": "modnie",
+     "type": "word"
+    },
+    {
+     "en": "бы́стро",
+     "pl": "szybko, prędko",
+     "type": "word"
+    },
+    {
+     "en": "такси́",
+     "pl": "taksówka",
+     "type": "word"
+    },
+    {
+     "en": "на метро́",
+     "pl": "metrem",
+     "type": "word"
+    },
+    {
+     "en": "сши́ть",
+     "pl": "uszyć, poszyć",
+     "type": "word"
+    },
+    {
+     "en": "портно́му (портно́й)",
+     "pl": "krawcowi",
+     "type": "word"
+    },
+    {
+     "en": "покажу́ (показа́ть)",
+     "pl": "pokażę",
+     "type": "word"
+    },
+    {
+     "en": "просма́тривает (просма́тривать)",
+     "pl": "przegląda",
+     "type": "word"
+    },
+    {
+     "en": "нашли́ (найти́)",
+     "pl": "tu: znaleźliście",
+     "type": "word"
+    },
+    {
+     "en": "что́-нибудь",
+     "pl": "coś, cokolwiek",
+     "type": "word"
+    },
+    {
+     "en": "нра́вится (нра́виться)",
+     "pl": "podoba się",
+     "type": "word"
+    },
+    {
+     "en": "краси́вый, -ая, -ое",
+     "pl": "ładny, piękny",
+     "type": "word"
+    },
+    {
+     "en": "успе́ете (успе́ть)",
+     "pl": "zdążycie",
+     "type": "word"
+    },
+    {
+     "en": "пото́м",
+     "pl": "potem, później",
+     "type": "word"
+    },
+    {
+     "en": "пойдёт (пойти́)",
+     "pl": "pójdzie",
+     "type": "word"
+    },
+    {
+     "en": "уда́ча",
+     "pl": "sukces, powodzenie",
+     "type": "word"
+    },
+    {
+     "en": "зака́зчик",
+     "pl": "tu: klient",
+     "type": "word"
+    },
+    {
+     "en": "серди́то",
+     "pl": "gniewnie",
+     "type": "word"
+    },
+    {
+     "en": "косту́м",
+     "pl": "tu: garnitur",
+     "type": "word"
+    },
+    {
+     "en": "смею́тся",
+     "pl": "śmieją się",
+     "type": "word"
+    },
+    {
+     "en": "ра́ньше",
+     "pl": "tu: przedtem, dawniej",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 18 – W pracy i na urlopie",
+   "items": [
+    {
+     "en": "ви́жу",
+     "pl": "widzę",
+     "type": "word"
+    },
+    {
+     "en": "прия́тно",
+     "pl": "przyjemnie",
+     "type": "word"
+    },
+    {
+     "en": "заходи́ (заходи́ть)",
+     "pl": "wstąp",
+     "type": "word"
+    },
+    {
+     "en": "снима́й (снима́ть)",
+     "pl": "zdejmij",
+     "type": "word"
+    },
+    {
+     "en": "ве́шалка",
+     "pl": "wieszak",
+     "type": "word"
+    },
+    {
+     "en": "попре́жнему",
+     "pl": "jak dawniej, po dawnemu",
+     "type": "word"
+    },
+    {
+     "en": "по́мните",
+     "pl": "pamiętacie",
+     "type": "word"
+    },
+    {
+     "en": "электри́чкой, электри́чка",
+     "pl": "pociągiem elektrycznym",
+     "type": "word"
+    },
+    {
+     "en": "ча́сто",
+     "pl": "często",
+     "type": "word"
+    },
+    {
+     "en": "на автомаши́не (автомаши́на)",
+     "pl": "tu: samochodem",
+     "type": "word"
+    },
+    {
+     "en": "со́бственный, -ая, -ое",
+     "pl": "własny",
+     "type": "word"
+    },
+    {
+     "en": "собира́юсь (собира́ться)",
+     "pl": "wybieram się",
+     "type": "word"
+    },
+    {
+     "en": "о́тпуск",
+     "pl": "urlop",
+     "type": "word"
+    },
+    {
+     "en": "путёвку (путёвка)",
+     "pl": "skierowanie",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 19 – Młodzież na ugorach",
+   "items": [
+    {
+     "en": "целина́",
+     "pl": "ziemie nie zagospodarowane",
+     "type": "word"
+    },
+    {
+     "en": "заводской, -ая, -ое",
+     "pl": "fabryczny",
+     "type": "word"
+    },
+    {
+     "en": "пои́грать",
+     "pl": "pograć",
+     "type": "word"
+    },
+    {
+     "en": "в ша́шки (ша́шки)",
+     "pl": "w warcaby",
+     "type": "word"
+    },
+    {
+     "en": "верну́лся (верну́ться)",
+     "pl": "wrócił",
+     "type": "word"
+    },
+    {
+     "en": "вы́глядишь (выгля́деть)",
+     "pl": "wyglądasz",
+     "type": "word"
+    },
+    {
+     "en": "загоре́ть",
+     "pl": "opalić się",
+     "type": "word"
+    },
+    {
+     "en": "на со́лнце (со́лнце)",
+     "pl": "w słońcu",
+     "type": "word"
+    },
+    {
+     "en": "расскажи́ (рассказа́ть)",
+     "pl": "opowiedz",
+     "type": "word"
+    },
+    {
+     "en": "ла́дно",
+     "pl": "dobrze",
+     "type": "word"
+    },
+    {
+     "en": "круго́м",
+     "pl": "dookoła",
+     "type": "word"
+    },
+    {
+     "en": "ди́кий, -ая, -ое",
+     "pl": "dziki",
+     "type": "word"
+    },
+    {
+     "en": "степь",
+     "pl": "step",
+     "type": "word"
+    },
+    {
+     "en": "ни огонька́ (огонёк)",
+     "pl": "tu: ani światła",
+     "type": "word"
+    },
+    {
+     "en": "раски́нули (раски́нуть)",
+     "pl": "tu: rozbili",
+     "type": "word"
+    },
+    {
+     "en": "пала́тку (пала́тка)",
+     "pl": "namiot",
+     "type": "word"
+    },
+    {
+     "en": "сложи́ли (сложи́ть)",
+     "pl": "złożyli",
+     "type": "word"
+    },
+    {
+     "en": "взяли́сь (взя́ться)",
+     "pl": "wzięli się, zabrali się",
+     "type": "word"
+    },
+    {
+     "en": "загуде́ли (загуде́ть)",
+     "pl": "zawarczały",
+     "type": "word"
+    },
+    {
+     "en": "воображаю (вообража́ть)",
+     "pl": "wyobrażam (sobie)",
+     "type": "word"
+    },
+    {
+     "en": "вско́ре",
+     "pl": "wkrótce",
+     "type": "word"
+    },
+    {
+     "en": "посёлок",
+     "pl": "osiedle, osada",
+     "type": "word"
+    },
+    {
+     "en": "на́чали (нача́ть)",
+     "pl": "zaczęli",
+     "type": "word"
+    },
+    {
+     "en": "стро́йка",
+     "pl": "budowa",
+     "type": "word"
+    },
+    {
+     "en": "в убо́рке хле́ба (убо́рка хле́ба)",
+     "pl": "w sprzęcie zbóż",
+     "type": "word"
+    },
+    {
+     "en": "дава́й пое́дем",
+     "pl": "jedźmy",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 20 – W drodze",
+   "items": [
+    {
+     "en": "в доро́ге (доро́га)",
+     "pl": "w drodze",
+     "type": "word"
+    },
+    {
+     "en": "за руль (руль)",
+     "pl": "za kierownicą",
+     "type": "word"
+    },
+    {
+     "en": "на крыльце́ (крыльцо́)",
+     "pl": "na ganku",
+     "type": "word"
+    },
+    {
+     "en": "чемода́н",
+     "pl": "walizka",
+     "type": "word"
+    },
+    {
+     "en": "поста́вь (поста́вить)",
+     "pl": "postaw",
+     "type": "word"
+    },
+    {
+     "en": "трога́ется (трога́ться)",
+     "pl": "rusza",
+     "type": "word"
+    },
+    {
+     "en": "с ме́ста (ме́сто)",
+     "pl": "z miejsca",
+     "type": "word"
+    },
+    {
+     "en": "пообе́даем (пообе́дать)",
+     "pl": "zjemy obiad",
+     "type": "word"
+    },
+    {
+     "en": "затормози́л (затормози́ть)",
+     "pl": "zahamował",
+     "type": "word"
+    },
+    {
+     "en": "случи́лось (случи́ться)",
+     "pl": "stało się",
+     "type": "word"
+    },
+    {
+     "en": "каже́тся (каза́ться)",
+     "pl": "wydaje się",
+     "type": "word"
+    },
+    {
+     "en": "проко́л",
+     "pl": "przebicie",
+     "type": "word"
+    },
+    {
+     "en": "смени́ть",
+     "pl": "zmienić",
+     "type": "word"
+    },
+    {
+     "en": "колесо́",
+     "pl": "koło",
+     "type": "word"
+    },
+    {
+     "en": "ста́нция обслу́живания",
+     "pl": "stacja obsługi samochodów",
+     "type": "word"
+    },
+    {
+     "en": "доро́жный указа́тель",
+     "pl": "drogowskaz",
+     "type": "word"
+    },
+    {
+     "en": "к столбу́ (столб)",
+     "pl": "do słupa",
+     "type": "word"
+    },
+    {
+     "en": "ме́стность",
+     "pl": "miejscowość",
+     "type": "word"
+    },
+    {
+     "en": "в дере́вню (дере́вня)",
+     "pl": "do wsi",
+     "type": "word"
+    },
+    {
+     "en": "помо́чь",
+     "pl": "pomóc",
+     "type": "word"
+    },
+    {
+     "en": "прове́рь (прове́рить)",
+     "pl": "sprawdź",
+     "type": "word"
+    },
+    {
+     "en": "покры́шку (покры́шка)",
+     "pl": "oponę",
+     "type": "word"
+    },
+    {
+     "en": "горя́чий, -ая, -ее",
+     "pl": "gorący",
+     "type": "word"
+    },
+    {
+     "en": "сверне́м (сверну́ть)",
+     "pl": "skręcimy",
+     "type": "word"
+    },
+    {
+     "en": "в тени́ (тень)",
+     "pl": "w cieniu",
+     "type": "word"
+    },
+    {
+     "en": "под де́рево (де́рево)",
+     "pl": "pod drzewo",
+     "type": "word"
+    },
+    {
+     "en": "приведёт (привести́)",
+     "pl": "przyprowadzi",
+     "type": "word"
+    },
+    {
+     "en": "то́чка зре́ния",
+     "pl": "punkt widzenia",
+     "type": "word"
+    },
+    {
+     "en": "серди́лся",
+     "pl": "gniewał się",
+     "type": "word"
+    },
+    {
+     "en": "мчат",
+     "pl": "pędzą, mkną",
+     "type": "word"
+    },
+    {
+     "en": "куда́",
+     "pl": "dokąd",
+     "type": "word"
+    },
+    {
+     "en": "не́когда",
+     "pl": "nie ma czasu",
+     "type": "word"
+    },
+    {
+     "en": "пройти́",
+     "pl": "przejść",
+     "type": "word"
+    },
+    {
+     "en": "окли́кнул",
+     "pl": "zawołał",
+     "type": "word"
+    },
+    {
+     "en": "прохо́жих",
+     "pl": "przechodniów",
+     "type": "word"
+    },
+    {
+     "en": "переходя́щих",
+     "pl": "przechodzących",
+     "type": "word"
+    },
+    {
+     "en": "свобо́дно",
+     "pl": "swobodnie",
+     "type": "word"
+    },
+    {
+     "en": "прое́хать",
+     "pl": "przejechać",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 21 – Nowe mieszkanie",
+   "items": [
+    {
+     "en": "дово́лен",
+     "pl": "zadowolony",
+     "type": "word"
+    },
+    {
+     "en": "радиоприёмник",
+     "pl": "radioodbiornik",
+     "type": "word"
+    },
+    {
+     "en": "дочь",
+     "pl": "córka",
+     "type": "word"
+    },
+    {
+     "en": "автомоби́льный, -ая, -ое",
+     "pl": "samochodowy",
+     "type": "word"
+    },
+    {
+     "en": "нача́льная шко́ла",
+     "pl": "szkoła podstawowa",
+     "type": "word"
+    },
+    {
+     "en": "строи́тельный те́хник",
+     "pl": "technik budowlany",
+     "type": "word"
+    },
+    {
+     "en": "проспе́кт",
+     "pl": "aleja",
+     "type": "word"
+    },
+    {
+     "en": "староже́л",
+     "pl": "dawny mieszkaniec",
+     "type": "word"
+    },
+    {
+     "en": "день рожде́ния",
+     "pl": "urodziny",
+     "type": "word"
+    },
+    {
+     "en": "хими́ческий факульте́т",
+     "pl": "wydział chemiczny",
+     "type": "word"
+    },
+    {
+     "en": "гото́виться",
+     "pl": "przygotowywać się",
+     "type": "word"
+    },
+    {
+     "en": "зна́чит",
+     "pl": "a więc",
+     "type": "word"
+    },
+    {
+     "en": "новосе́лье",
+     "pl": "parapetówka (uroczystość z okazji nowego mieszkania)",
+     "type": "word"
+    },
+    {
+     "en": "сказа́ть",
+     "pl": "rzec, powiedzieć",
+     "type": "word"
+    },
+    {
+     "en": "ска́зка",
+     "pl": "baśń, bajka",
+     "type": "word"
+    },
+    {
+     "en": "исти́нный",
+     "pl": "rzeczywisty, prawdziwy",
+     "type": "word"
+    },
+    {
+     "en": "бу́дет пир на весь мир",
+     "pl": "będzie huczna uczta na cały świat",
+     "type": "word"
+    },
+    {
+     "en": "знако́мый",
+     "pl": "znajomy",
+     "type": "word"
+    },
+    {
+     "en": "худо́жник",
+     "pl": "artysta malarz",
+     "type": "word"
+    },
+    {
+     "en": "писа́ть карти́ны",
+     "pl": "malować obrazy",
+     "type": "word"
+    },
+    {
+     "en": "сове́товать",
+     "pl": "radzić",
+     "type": "word"
+    },
+    {
+     "en": "стать",
+     "pl": "zostać",
+     "type": "word"
+    },
+    {
+     "en": "литера́тор",
+     "pl": "literat",
+     "type": "word"
+    },
+    {
+     "en": "потому́ что",
+     "pl": "dlatego że",
+     "type": "word"
+    },
+    {
+     "en": "по́рча",
+     "pl": "psucie",
+     "type": "word"
+    },
+    {
+     "en": "бума́га",
+     "pl": "papier",
+     "type": "word"
+    },
+    {
+     "en": "дешевле чем",
+     "pl": "taniej niż",
+     "type": "word"
+    },
+    {
+     "en": "полотно́",
+     "pl": "płótno",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 22 – Czeremuszki",
+   "items": [
+    {
+     "en": "цвет",
+     "pl": "kwiat",
+     "type": "word"
+    },
+    {
+     "en": "строи́тель",
+     "pl": "budowniczy",
+     "type": "word"
+    },
+    {
+     "en": "гид",
+     "pl": "przewodnik",
+     "type": "word"
+    },
+    {
+     "en": "хи́мик",
+     "pl": "chemik",
+     "type": "word"
+    },
+    {
+     "en": "прекра́сный",
+     "pl": "wspaniały, piękny",
+     "type": "word"
+    },
+    {
+     "en": "клу́мба",
+     "pl": "klomb",
+     "type": "word"
+    },
+    {
+     "en": "куста́рник",
+     "pl": "krzew, krzak",
+     "type": "word"
+    },
+    {
+     "en": "кварта́л",
+     "pl": "dzielnica",
+     "type": "word"
+    },
+    {
+     "en": "око́нчить",
+     "pl": "zakończyć",
+     "type": "word"
+    },
+    {
+     "en": "эта́ж",
+     "pl": "piętro",
+     "type": "word"
+    },
+    {
+     "en": "бассе́йн",
+     "pl": "basen",
+     "type": "word"
+    },
+    {
+     "en": "купа́ться",
+     "pl": "kąpać się",
+     "type": "word"
+    },
+    {
+     "en": "пло́щадка для гимна́стики",
+     "pl": "plac do gimnastyki",
+     "type": "word"
+    },
+    {
+     "en": "свет",
+     "pl": "światło",
+     "type": "word"
+    },
+    {
+     "en": "смея́ться",
+     "pl": "śmiać się",
+     "type": "word"
+    },
+    {
+     "en": "петь",
+     "pl": "śpiewać",
+     "type": "word"
+    },
+    {
+     "en": "угада́ть",
+     "pl": "odgadnąć, zgadnąć",
+     "type": "word"
+    },
+    {
+     "en": "рабо́тник",
+     "pl": "pracownik",
+     "type": "word"
+    },
+    {
+     "en": "лес",
+     "pl": "las",
+     "type": "word"
+    },
+    {
+     "en": "дрова́",
+     "pl": "drewno",
+     "type": "word"
+    },
+    {
+     "en": "руби́ть",
+     "pl": "rąbać",
+     "type": "word"
+    },
+    {
+     "en": "уста́ть",
+     "pl": "zmęczyć się",
+     "type": "word"
+    },
+    {
+     "en": "дово́льно",
+     "pl": "dość",
+     "type": "word"
+    },
+    {
+     "en": "ко́нчить",
+     "pl": "skończyć",
+     "type": "word"
+    },
+    {
+     "en": "сесть",
+     "pl": "usiąść",
+     "type": "word"
+    },
+    {
+     "en": "съесть",
+     "pl": "zjeść",
+     "type": "word"
+    },
+    {
+     "en": "пригото́вить",
+     "pl": "przygotować",
+     "type": "word"
+    },
+    {
+     "en": "лук",
+     "pl": "cebula",
+     "type": "word"
+    },
+    {
+     "en": "ско́лько",
+     "pl": "ile",
+     "type": "word"
+    },
+    {
+     "en": "мужчи́на",
+     "pl": "mężczyzna",
+     "type": "word"
+    },
+    {
+     "en": "отвеча́ть",
+     "pl": "odpowiadać",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 23 – Meble i przeprowadzka",
+   "items": [
+    {
+     "en": "о́рдер на кварти́ру",
+     "pl": "przydział na mieszkanie",
+     "type": "word"
+    },
+    {
+     "en": "возврати́ться",
+     "pl": "powrócić",
+     "type": "word"
+    },
+    {
+     "en": "бума́га",
+     "pl": "tu: dokument",
+     "type": "word"
+    },
+    {
+     "en": "сюрпри́з",
+     "pl": "niespodzianka",
+     "type": "word"
+    },
+    {
+     "en": "перее́хать",
+     "pl": "tu: przeprowadzić się",
+     "type": "word"
+    },
+    {
+     "en": "че́рез неде́лю",
+     "pl": "za tydzień",
+     "type": "word"
+    },
+    {
+     "en": "ведь",
+     "pl": "przecież",
+     "type": "word"
+    },
+    {
+     "en": "шути́ца",
+     "pl": "żartownisia",
+     "type": "word"
+    },
+    {
+     "en": "ну́жно",
+     "pl": "potrzeba, trzeba",
+     "type": "word"
+    },
+    {
+     "en": "серва́нт",
+     "pl": "serwantka",
+     "type": "word"
+    },
+    {
+     "en": "привезти́",
+     "pl": "przywieźć",
+     "type": "word"
+    },
+    {
+     "en": "спа́льня",
+     "pl": "sypialnia",
+     "type": "word"
+    },
+    {
+     "en": "зе́ркало",
+     "pl": "lustro",
+     "type": "word"
+    },
+    {
+     "en": "кабине́т",
+     "pl": "gabinet",
+     "type": "word"
+    },
+    {
+     "en": "пи́сьменный стол",
+     "pl": "biurko",
+     "type": "word"
+    },
+    {
+     "en": "кни́жный шкаф",
+     "pl": "szafa na książki",
+     "type": "word"
+    },
+    {
+     "en": "кре́сло",
+     "pl": "fotel",
+     "type": "word"
+    },
+    {
+     "en": "триста рубле́й",
+     "pl": "trzysta rubli",
+     "type": "word"
+    },
+    {
+     "en": "чек",
+     "pl": "tu: paragon",
+     "type": "word"
+    },
+    {
+     "en": "доста́вить",
+     "pl": "dostarczyć",
+     "type": "word"
+    },
+    {
+     "en": "по а́дресу",
+     "pl": "pod adresem",
+     "type": "word"
+    },
+    {
+     "en": "мебе́льный магази́н",
+     "pl": "sklep meblowy",
+     "type": "word"
+    },
+    {
+     "en": "покупа́тель",
+     "pl": "kupujący, klient",
+     "type": "word"
+    },
+    {
+     "en": "взгляни́те (взгляну́ть)",
+     "pl": "spójrzcie",
+     "type": "word"
+    },
+    {
+     "en": "весь",
+     "pl": "cały",
+     "type": "word"
+    },
+    {
+     "en": "разлете́ться",
+     "pl": "rozlecieć się, rozpaść się",
+     "type": "word"
+    },
+    {
+     "en": "волнова́ться",
+     "pl": "denerwować się",
+     "type": "word"
+    },
+    {
+     "en": "домо́й",
+     "pl": "do domu",
+     "type": "word"
+    },
+    {
+     "en": "да́льше",
+     "pl": "dalej",
+     "type": "word"
+    },
+    {
+     "en": "жа́ловаться",
+     "pl": "skarżyć się",
+     "type": "word"
+    },
+    {
+     "en": "дива́н",
+     "pl": "tapczan",
+     "type": "word"
+    },
+    {
+     "en": "ковёр",
+     "pl": "dywan",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 24 – Odnowa",
+   "items": [
+    {
+     "en": "обно́вка",
+     "pl": "coś nowego, nowa rzecz",
+     "type": "word"
+    },
+    {
+     "en": "здо́рово",
+     "pl": "dzień dobry, witaj",
+     "type": "word"
+    },
+    {
+     "en": "прекра́сно",
+     "pl": "wspaniale",
+     "type": "word"
+    },
+    {
+     "en": "рестора́н",
+     "pl": "restauracja",
+     "type": "word"
+    },
+    {
+     "en": "компа́ния",
+     "pl": "towarzystwo",
+     "type": "word"
+    },
+    {
+     "en": "официа́нт",
+     "pl": "kelner",
+     "type": "word"
+    },
+    {
+     "en": "обслу́живать",
+     "pl": "obsługiwać",
+     "type": "word"
+    },
+    {
+     "en": "слу́чай",
+     "pl": "zdarzenie, okoliczność",
+     "type": "word"
+    },
+    {
+     "en": "угоща́ть",
+     "pl": "częstować, ugaszczać",
+     "type": "word"
+    },
+    {
+     "en": "кажется",
+     "pl": "wydaje się",
+     "type": "word"
+    },
+    {
+     "en": "сомнева́ться",
+     "pl": "wątpić",
+     "type": "word"
+    },
+    {
+     "en": "спроси́ть",
+     "pl": "zapytać",
+     "type": "word"
+    },
+    {
+     "en": "де́ло",
+     "pl": "sprawa, rzecz",
+     "type": "word"
+    },
+    {
+     "en": "в чём де́ло",
+     "pl": "o co chodzi",
+     "type": "word"
+    },
+    {
+     "en": "понима́ть",
+     "pl": "rozumieć",
+     "type": "word"
+    },
+    {
+     "en": "насчёт обно́вки",
+     "pl": "z powodu nowej rzeczy",
+     "type": "word"
+    },
+    {
+     "en": "оживи́ться",
+     "pl": "ożywić się",
+     "type": "word"
+    },
+    {
+     "en": "паке́тик",
+     "pl": "paczka",
+     "type": "word"
+    },
+    {
+     "en": "та́почки",
+     "pl": "pantofle ranne",
+     "type": "word"
+    },
+    {
+     "en": "спаси́бо",
+     "pl": "dziękuję",
+     "type": "word"
+    },
+    {
+     "en": "к чему́",
+     "pl": "po co",
+     "type": "word"
+    },
+    {
+     "en": "за́просто",
+     "pl": "po prostu, bez ceremonii",
+     "type": "word"
+    },
+    {
+     "en": "по како́му слу́чаю",
+     "pl": "z jakiej okazji",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 25 – List i poczta",
+   "items": [
+    {
+     "en": "что́-то",
+     "pl": "coś",
+     "type": "word"
+    },
+    {
+     "en": "дать отве́т",
+     "pl": "tu: odpisać",
+     "type": "word"
+    },
+    {
+     "en": "забыва́ть",
+     "pl": "zapominać",
+     "type": "word"
+    },
+    {
+     "en": "родны́е",
+     "pl": "krewni",
+     "type": "word"
+    },
+    {
+     "en": "о́бласть",
+     "pl": "obwód (odpowiednik województwa)",
+     "type": "word"
+    },
+    {
+     "en": "отправи́тель",
+     "pl": "nadawca",
+     "type": "word"
+    },
+    {
+     "en": "ба́бушка",
+     "pl": "babcia",
+     "type": "word"
+    },
+    {
+     "en": "четы́ре неде́ли тому́ наза́д",
+     "pl": "cztery tygodnie temu",
+     "type": "word"
+    },
+    {
+     "en": "отве́тить",
+     "pl": "odpowiedzieć, tu: odpisać",
+     "type": "word"
+    },
+    {
+     "en": "прости́ть",
+     "pl": "wybaczyć",
+     "type": "word"
+    },
+    {
+     "en": "сра́зу",
+     "pl": "od razu",
+     "type": "word"
+    },
+    {
+     "en": "пра́здник Октября́",
+     "pl": "święto Rewolucji Październikowej",
+     "type": "word"
+    },
+    {
+     "en": "пригласи́ть",
+     "pl": "zaprosić",
+     "type": "word"
+    },
+    {
+     "en": "что слы́шно у вас?",
+     "pl": "co słychać u was?",
+     "type": "word"
+    },
+    {
+     "en": "скуча́ем по вас",
+     "pl": "tęsknimy za wami",
+     "type": "word"
+    },
+    {
+     "en": "конве́рт",
+     "pl": "koperta",
+     "type": "word"
+    },
+    {
+     "en": "до́лжен",
+     "pl": "muszę",
+     "type": "word"
+    },
+    {
+     "en": "отпра́вить",
+     "pl": "wysłać, nadać",
+     "type": "word"
+    },
+    {
+     "en": "поговори́ть по междугоро́дному телефо́ну",
+     "pl": "odbyć rozmowę zamiejscową",
+     "type": "word"
+    },
+    {
+     "en": "опусти́ть в почто́вый я́щик",
+     "pl": "wrzucić do skrzynki pocztowej",
+     "type": "word"
+    },
+    {
+     "en": "отпра́вить заказны́м",
+     "pl": "nadać jako polecony",
+     "type": "word"
+    },
+    {
+     "en": "авиапо́чта",
+     "pl": "poczta lotnicza",
+     "type": "word"
+    },
+    {
+     "en": "почто́вая ма́рка",
+     "pl": "znaczek pocztowy",
+     "type": "word"
+    },
+    {
+     "en": "любопы́тный",
+     "pl": "ciekawy, ciekawski",
+     "type": "word"
+    },
+    {
+     "en": "сосе́д",
+     "pl": "sąsiad",
+     "type": "word"
+    },
+    {
+     "en": "ря́дом",
+     "pl": "obok",
+     "type": "word"
+    },
+    {
+     "en": "загля́дывать",
+     "pl": "zaglądać",
+     "type": "word"
+    },
+    {
+     "en": "плечо́",
+     "pl": "ramię",
+     "type": "word"
+    },
+    {
+     "en": "надоесть",
+     "pl": "sprzykrzyć się",
+     "type": "word"
+    },
+    {
+     "en": "простить",
+     "pl": "wybaczyć",
+     "type": "word"
+    },
+    {
+     "en": "бо́льше",
+     "pl": "więcej",
+     "type": "word"
+    },
+    {
+     "en": "како́й-то",
+     "pl": "jakiś",
+     "type": "word"
+    },
+    {
+     "en": "неве́жа",
+     "pl": "gbur, arogant",
+     "type": "word"
+    },
+    {
+     "en": "никто́",
+     "pl": "nikt",
+     "type": "word"
+    },
+    {
+     "en": "подсма́тривать",
+     "pl": "podpatrywać, podglądać",
+     "type": "word"
+    },
+    {
+     "en": "скуча́ть (по ком?, по чём?)",
+     "pl": "tęsknić (za kim? do czego?)",
+     "type": "word"
+    },
+    {
+     "en": "забы́ть",
+     "pl": "zapomnieć",
+     "type": "word"
+    },
+    {
+     "en": "запо́мнить",
+     "pl": "zapamiętać",
+     "type": "word"
+    }
+   ]
+  }
+ ]
+}
