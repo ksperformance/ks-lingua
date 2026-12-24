@@ -1,5 +1,5 @@
-const C = 'ks-lingua-v14';
-const FILES = ['./', './index.html', './manifest.webmanifest', './kurs-angielski-nie-gryzie.json', './kurs-rosyjski-cyrylica.json', './icon-192.png', './icon-512.png'];
+const C = 'ks-lingua-v15';
+const FILES = ['./', './index.html', './manifest.webmanifest', './kurs-angielski-nie-gryzie.json', './kurs-rosyjski-cyrylica.json', './kurs-gruzinski-a1.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

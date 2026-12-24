@@ -1,0 +1,1772 @@
+{
+ "book": "Gruziński – od alfabetu (A1)",
+ "lang": "ka",
+ "t": 1,
+ "decks": [
+  {
+   "deck": "Etap 1 – Alfabet",
+   "items": [
+    {
+     "en": "ა",
+     "pl": "„a” – jak polskie a. Np. ავტობუსი – autobus",
+     "type": "letter"
+    },
+    {
+     "en": "ბ",
+     "pl": "„b” – jak b. Np. ბანკი – bank",
+     "type": "letter"
+    },
+    {
+     "en": "გ",
+     "pl": "„g” – jak g. Np. გიორგი – Giorgi (imię)",
+     "type": "letter"
+    },
+    {
+     "en": "დ",
+     "pl": "„d” – jak d. Np. დედა – mama",
+     "type": "letter"
+    },
+    {
+     "en": "ე",
+     "pl": "„e” – jak e. Np. ეს – to",
+     "type": "letter"
+    },
+    {
+     "en": "ვ",
+     "pl": "„w” – jak w (lub angielskie v). Np. ვაშლი – jabłko",
+     "type": "letter"
+    },
+    {
+     "en": "ზ",
+     "pl": "„z” – jak z. Np. ზღვა – morze",
+     "type": "letter"
+    },
+    {
+     "en": "თ",
+     "pl": "„t” – jak t, ale z przydechem (mocne „th”). Np. თეატრი – teatr",
+     "type": "letter"
+    },
+    {
+     "en": "ი",
+     "pl": "„i” – jak i. Np. ინტერნეტი – internet",
+     "type": "letter"
+    },
+    {
+     "en": "კ",
+     "pl": "„k” – jak k, ale „twarde”, bez przydechu, z uciskiem w gardle. Np. კაფე – kawiarnia",
+     "type": "letter"
+    },
+    {
+     "en": "ლ",
+     "pl": "„l” – jak l. Np. ლარი – lari (waluta)",
+     "type": "letter"
+    },
+    {
+     "en": "მ",
+     "pl": "„m” – jak m. Np. მამა – tata",
+     "type": "letter"
+    },
+    {
+     "en": "ნ",
+     "pl": "„n” – jak n. Np. ნომერი – numer",
+     "type": "letter"
+    },
+    {
+     "en": "ო",
+     "pl": "„o” – jak o. Np. ოფისი – biuro",
+     "type": "letter"
+    },
+    {
+     "en": "პ",
+     "pl": "„p” – jak p, ale „twarde”, bez przydechu, z uciskiem w gardle. Np. პასპორტი – paszport",
+     "type": "letter"
+    },
+    {
+     "en": "ჟ",
+     "pl": "„ż” – jak ż w „żaba”. Np. ჟურნალი – czasopismo",
+     "type": "letter"
+    },
+    {
+     "en": "რ",
+     "pl": "„r” – jak polskie r (przetaczane). Np. რძე – mleko",
+     "type": "letter"
+    },
+    {
+     "en": "ს",
+     "pl": "„s” – jak s. Np. სახლი – dom",
+     "type": "letter"
+    },
+    {
+     "en": "ტ",
+     "pl": "„t” – jak t, ale „twarde”, bez przydechu, z uciskiem w gardle. Np. ტაქსი – taksówka",
+     "type": "letter"
+    },
+    {
+     "en": "უ",
+     "pl": "„u” – jak u. Np. უნივერსიტეტი – uniwersytet",
+     "type": "letter"
+    },
+    {
+     "en": "ფ",
+     "pl": "„p” – jak p z przydechem (jak angielskie „p” w „pen”). Np. ფოტო – zdjęcie",
+     "type": "letter"
+    },
+    {
+     "en": "ქ",
+     "pl": "„k” – jak k z przydechem (jak angielskie „k” w „key”). Np. ქალაქი – miasto",
+     "type": "letter"
+    },
+    {
+     "en": "ღ",
+     "pl": "„gh” – dźwięczne gardłowe, jak ukraińskie г lub francuskie r. Np. ღვინო – wino",
+     "type": "letter"
+    },
+    {
+     "en": "ყ",
+     "pl": "„q” – k wymawiane głęboko w gardle, z uciskiem. Np. ყავა – kawa",
+     "type": "letter"
+    },
+    {
+     "en": "შ",
+     "pl": "„sz” – jak sz. Np. შავი – czarny",
+     "type": "letter"
+    },
+    {
+     "en": "ჩ",
+     "pl": "„cz” – jak cz (z przydechem). Np. ჩაი – herbata",
+     "type": "letter"
+    },
+    {
+     "en": "ც",
+     "pl": "„c” – jak c (z przydechem). Np. ცივი – zimny",
+     "type": "letter"
+    },
+    {
+     "en": "ძ",
+     "pl": "„dz” – jak dz. Np. ძმა – brat",
+     "type": "letter"
+    },
+    {
+     "en": "წ",
+     "pl": "„c” – jak c, ale „twarde”, z uciskiem w gardle. Np. წიგნი – książka",
+     "type": "letter"
+    },
+    {
+     "en": "ჭ",
+     "pl": "„cz” – jak cz, ale „twarde”, z uciskiem w gardle. Np. ჭიქა – szklanka",
+     "type": "letter"
+    },
+    {
+     "en": "ხ",
+     "pl": "„ch” – jak polskie ch. Np. ხაჭაპური – chaczapuri",
+     "type": "letter"
+    },
+    {
+     "en": "ჯ",
+     "pl": "„dż” – jak dż w „dżem”. Np. ჯგუფი – grupa",
+     "type": "letter"
+    },
+    {
+     "en": "ჰ",
+     "pl": "„h” – jak h. Np. ჰამბურგერი – hamburger",
+     "type": "letter"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 2 – Słowa, które już znasz",
+   "items": [
+    {
+     "en": "ფოტო",
+     "pl": "zdjęcie (czyt. foto)",
+     "type": "word"
+    },
+    {
+     "en": "ტელეფონი",
+     "pl": "telefon (czyt. telefoni)",
+     "type": "word"
+    },
+    {
+     "en": "კომპიუტერი",
+     "pl": "komputer (czyt. kompiuteri)",
+     "type": "word"
+    },
+    {
+     "en": "პასპორტი",
+     "pl": "paszport (czyt. pasporti)",
+     "type": "word"
+    },
+    {
+     "en": "კაფე",
+     "pl": "kawiarnia (czyt. kafe)",
+     "type": "word"
+    },
+    {
+     "en": "ოფისი",
+     "pl": "biuro (czyt. ofisi)",
+     "type": "word"
+    },
+    {
+     "en": "აეროპორტი",
+     "pl": "lotnisko (czyt. aeroporti)",
+     "type": "word"
+    },
+    {
+     "en": "ბანკი",
+     "pl": "bank (czyt. banki)",
+     "type": "word"
+    },
+    {
+     "en": "ტაქსი",
+     "pl": "taksówka (czyt. taksi)",
+     "type": "word"
+    },
+    {
+     "en": "ავტობუსი",
+     "pl": "autobus (czyt. awtobusi)",
+     "type": "word"
+    },
+    {
+     "en": "მეტრო",
+     "pl": "metro (czyt. metro)",
+     "type": "word"
+    },
+    {
+     "en": "თეატრი",
+     "pl": "teatr (czyt. teatri)",
+     "type": "word"
+    },
+    {
+     "en": "მუზეუმი",
+     "pl": "muzeum (czyt. muzeumi)",
+     "type": "word"
+    },
+    {
+     "en": "ოპერა",
+     "pl": "opera (czyt. opera)",
+     "type": "word"
+    },
+    {
+     "en": "სუპერმარკეტი",
+     "pl": "supermarket (czyt. supermarketi)",
+     "type": "word"
+    },
+    {
+     "en": "უნივერსიტეტი",
+     "pl": "uniwersytet (czyt. uniwersiteti)",
+     "type": "word"
+    },
+    {
+     "en": "ინტერნეტი",
+     "pl": "internet (czyt. interneti)",
+     "type": "word"
+    },
+    {
+     "en": "ჰამბურგერი",
+     "pl": "hamburger (czyt. hamburgeri)",
+     "type": "word"
+    },
+    {
+     "en": "პიცა",
+     "pl": "pizza (czyt. pica)",
+     "type": "word"
+    },
+    {
+     "en": "სალათა",
+     "pl": "sałatka (czyt. salata)",
+     "type": "word"
+    },
+    {
+     "en": "ჟურნალი",
+     "pl": "czasopismo (czyt. żurnali)",
+     "type": "word"
+    },
+    {
+     "en": "ბილეთი",
+     "pl": "bilet (czyt. bileti)",
+     "type": "word"
+    },
+    {
+     "en": "ვიზა",
+     "pl": "wiza (czyt. wiza)",
+     "type": "word"
+    },
+    {
+     "en": "კონცერტი",
+     "pl": "koncert (czyt. koncerti)",
+     "type": "word"
+    },
+    {
+     "en": "ლამპა",
+     "pl": "lampa (czyt. lampa)",
+     "type": "word"
+    },
+    {
+     "en": "სტუდენტი",
+     "pl": "student (czyt. studenti)",
+     "type": "word"
+    },
+    {
+     "en": "ტურისტი",
+     "pl": "turysta (czyt. turisti)",
+     "type": "word"
+    },
+    {
+     "en": "მენეჯერი",
+     "pl": "menedżer (czyt. menedżeri)",
+     "type": "word"
+    },
+    {
+     "en": "დირექტორი",
+     "pl": "dyrektor (czyt. direktori)",
+     "type": "word"
+    },
+    {
+     "en": "პროფესორი",
+     "pl": "profesor (czyt. profesori)",
+     "type": "word"
+    },
+    {
+     "en": "ჟურნალისტი",
+     "pl": "dziennikarz (czyt. żurnalisti)",
+     "type": "word"
+    },
+    {
+     "en": "სტომატოლოგი",
+     "pl": "dentysta (czyt. stomatologi)",
+     "type": "word"
+    },
+    {
+     "en": "გიდი",
+     "pl": "przewodnik (czyt. gidi)",
+     "type": "word"
+    },
+    {
+     "en": "პრინტერი",
+     "pl": "drukarka (czyt. printeri)",
+     "type": "word"
+    },
+    {
+     "en": "კრუასანი",
+     "pl": "croissant (czyt. kruasani)",
+     "type": "word"
+    },
+    {
+     "en": "ფილმი",
+     "pl": "film (czyt. filmi)",
+     "type": "word"
+    },
+    {
+     "en": "ფირმა",
+     "pl": "firma (czyt. firma)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 3 – Cześć i uprzejmość",
+   "items": [
+    {
+     "en": "გამარჯობა",
+     "pl": "cześć / dzień dobry (czyt. gamardżoba)",
+     "type": "word"
+    },
+    {
+     "en": "ნახვამდის",
+     "pl": "do widzenia (czyt. nachwamdis)",
+     "type": "word"
+    },
+    {
+     "en": "გმადლობთ",
+     "pl": "dziękuję (grzecznie) (czyt. gmadlobt)",
+     "type": "word"
+    },
+    {
+     "en": "მადლობა",
+     "pl": "dziękuję (czyt. madloba)",
+     "type": "word"
+    },
+    {
+     "en": "არაფრის",
+     "pl": "nie ma za co (czyt. arapris)",
+     "type": "word"
+    },
+    {
+     "en": "დიახ",
+     "pl": "tak (czyt. diach)",
+     "type": "word"
+    },
+    {
+     "en": "არა",
+     "pl": "nie (czyt. ara)",
+     "type": "word"
+    },
+    {
+     "en": "უკაცრავად",
+     "pl": "przepraszam (czyt. ukacrawad)",
+     "type": "word"
+    },
+    {
+     "en": "ინებეთ",
+     "pl": "proszę (gdy coś podajesz) (czyt. inebet)",
+     "type": "word"
+    },
+    {
+     "en": "ბატონო",
+     "pl": "proszę pana (czyt. batono)",
+     "type": "word"
+    },
+    {
+     "en": "ქალბატონო",
+     "pl": "proszę pani (czyt. kalbatono)",
+     "type": "word"
+    },
+    {
+     "en": "მიირთვით",
+     "pl": "smacznego / proszę, częstuj się (czyt. miirtwit)",
+     "type": "word"
+    },
+    {
+     "en": "კარგი",
+     "pl": "dobry (czyt. kargi)",
+     "type": "word"
+    },
+    {
+     "en": "კარგად",
+     "pl": "dobrze (czyt. kargad)",
+     "type": "word"
+    },
+    {
+     "en": "ძალიან",
+     "pl": "bardzo (czyt. dzalian)",
+     "type": "word"
+    },
+    {
+     "en": "და",
+     "pl": "i (czyt. da)",
+     "type": "word"
+    },
+    {
+     "en": "მაგრამ",
+     "pl": "ale (czyt. magram)",
+     "type": "word"
+    },
+    {
+     "en": "რომ",
+     "pl": "że (czyt. rom)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 4 – Ja, ty, on i czasownik „być”",
+   "items": [
+    {
+     "en": "მე",
+     "pl": "ja (czyt. me)",
+     "type": "word"
+    },
+    {
+     "en": "შენ",
+     "pl": "ty (czyt. szen)",
+     "type": "word"
+    },
+    {
+     "en": "ის",
+     "pl": "on / ona (czyt. is)",
+     "type": "word"
+    },
+    {
+     "en": "ჩვენ",
+     "pl": "my (czyt. czwen)",
+     "type": "word"
+    },
+    {
+     "en": "თქვენ",
+     "pl": "wy / Pan, Pani (czyt. tkwen)",
+     "type": "word"
+    },
+    {
+     "en": "ისინი",
+     "pl": "oni (czyt. isini)",
+     "type": "word"
+    },
+    {
+     "en": "ვარ",
+     "pl": "jestem (czyt. war)",
+     "type": "word"
+    },
+    {
+     "en": "ხარ",
+     "pl": "jesteś (czyt. char)",
+     "type": "word"
+    },
+    {
+     "en": "არის",
+     "pl": "jest (czyt. aris)",
+     "type": "word"
+    },
+    {
+     "en": "ვართ",
+     "pl": "jesteśmy (czyt. wart)",
+     "type": "word"
+    },
+    {
+     "en": "ხართ",
+     "pl": "jesteście (czyt. chart)",
+     "type": "word"
+    },
+    {
+     "en": "არიან",
+     "pl": "są (czyt. arian)",
+     "type": "word"
+    },
+    {
+     "en": "ჩემი",
+     "pl": "mój (czyt. czemi)",
+     "type": "word"
+    },
+    {
+     "en": "შენი",
+     "pl": "twój (czyt. szeni)",
+     "type": "word"
+    },
+    {
+     "en": "მისი",
+     "pl": "jego / jej (czyt. misi)",
+     "type": "word"
+    },
+    {
+     "en": "ჩვენი",
+     "pl": "nasz (czyt. czweni)",
+     "type": "word"
+    },
+    {
+     "en": "თქვენი",
+     "pl": "wasz / Pana (czyt. tkweni)",
+     "type": "word"
+    },
+    {
+     "en": "მაქვს",
+     "pl": "mam (czyt. makws)",
+     "type": "word"
+    },
+    {
+     "en": "გაქვს",
+     "pl": "masz (czyt. gakws)",
+     "type": "word"
+    },
+    {
+     "en": "აქვს",
+     "pl": "ma (czyt. akws)",
+     "type": "word"
+    },
+    {
+     "en": "მყავს",
+     "pl": "mam (osobę) (czyt. mqaws)",
+     "type": "word"
+    },
+    {
+     "en": "მინდა",
+     "pl": "chcę (czyt. minda)",
+     "type": "word"
+    },
+    {
+     "en": "გინდა",
+     "pl": "chcesz (czyt. ginda)",
+     "type": "word"
+    },
+    {
+     "en": "შემიძლია",
+     "pl": "mogę (czyt. szemidzlia)",
+     "type": "word"
+    },
+    {
+     "en": "ვიცი",
+     "pl": "wiem / umiem (czyt. wici)",
+     "type": "word"
+    },
+    {
+     "en": "ჰქვია",
+     "pl": "nazywa się (czyt. hkwia)",
+     "type": "word"
+    },
+    {
+     "en": "სახელი",
+     "pl": "imię (czyt. sacheli)",
+     "type": "word"
+    },
+    {
+     "en": "გვარი",
+     "pl": "nazwisko (czyt. gwari)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 5 – Pytania",
+   "items": [
+    {
+     "en": "ვინ",
+     "pl": "kto (czyt. win)",
+     "type": "word"
+    },
+    {
+     "en": "რა",
+     "pl": "co (czyt. ra)",
+     "type": "word"
+    },
+    {
+     "en": "სად",
+     "pl": "gdzie (czyt. sad)",
+     "type": "word"
+    },
+    {
+     "en": "საიდან",
+     "pl": "skąd (czyt. saidan)",
+     "type": "word"
+    },
+    {
+     "en": "როდის",
+     "pl": "kiedy (czyt. rodis)",
+     "type": "word"
+    },
+    {
+     "en": "რატომ",
+     "pl": "dlaczego (czyt. ratom)",
+     "type": "word"
+    },
+    {
+     "en": "როგორ",
+     "pl": "jak (czyt. rogor)",
+     "type": "word"
+    },
+    {
+     "en": "რამდენი",
+     "pl": "ile (czyt. ramdeni)",
+     "type": "word"
+    },
+    {
+     "en": "რომელი",
+     "pl": "który (czyt. romeli)",
+     "type": "word"
+    },
+    {
+     "en": "ღირს",
+     "pl": "kosztuje (czyt. ghirs)",
+     "type": "word"
+    },
+    {
+     "en": "ვისი",
+     "pl": "czyj (czyt. wisi)",
+     "type": "word"
+    },
+    {
+     "en": "დიდი",
+     "pl": "duży (czyt. didi)",
+     "type": "word"
+    },
+    {
+     "en": "პატარა",
+     "pl": "mały (czyt. patara)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 6 – Liczby",
+   "items": [
+    {
+     "en": "ერთი",
+     "pl": "1 (czyt. erti)",
+     "type": "word"
+    },
+    {
+     "en": "ორი",
+     "pl": "2 (czyt. ori)",
+     "type": "word"
+    },
+    {
+     "en": "სამი",
+     "pl": "3 (czyt. sami)",
+     "type": "word"
+    },
+    {
+     "en": "ოთხი",
+     "pl": "4 (czyt. otchi)",
+     "type": "word"
+    },
+    {
+     "en": "ხუთი",
+     "pl": "5 (czyt. chuti)",
+     "type": "word"
+    },
+    {
+     "en": "ექვსი",
+     "pl": "6 (czyt. ekwsi)",
+     "type": "word"
+    },
+    {
+     "en": "შვიდი",
+     "pl": "7 (czyt. szwidi)",
+     "type": "word"
+    },
+    {
+     "en": "რვა",
+     "pl": "8 (czyt. rwa)",
+     "type": "word"
+    },
+    {
+     "en": "ცხრა",
+     "pl": "9 (czyt. cchra)",
+     "type": "word"
+    },
+    {
+     "en": "ათი",
+     "pl": "10 (czyt. ati)",
+     "type": "word"
+    },
+    {
+     "en": "თერთმეტი",
+     "pl": "11 (czyt. tertmeti)",
+     "type": "word"
+    },
+    {
+     "en": "თორმეტი",
+     "pl": "12 (czyt. tormeti)",
+     "type": "word"
+    },
+    {
+     "en": "ცამეტი",
+     "pl": "13 (czyt. cameti)",
+     "type": "word"
+    },
+    {
+     "en": "თოთხმეტი",
+     "pl": "14 (czyt. totchmeti)",
+     "type": "word"
+    },
+    {
+     "en": "თხუთმეტი",
+     "pl": "15 (czyt. tchutmeti)",
+     "type": "word"
+    },
+    {
+     "en": "თექვსმეტი",
+     "pl": "16 (czyt. tekwsmeti)",
+     "type": "word"
+    },
+    {
+     "en": "ჩვიდმეტი",
+     "pl": "17 (czyt. czwidmeti)",
+     "type": "word"
+    },
+    {
+     "en": "თვრამეტი",
+     "pl": "18 (czyt. twrameti)",
+     "type": "word"
+    },
+    {
+     "en": "ცხრამეტი",
+     "pl": "19 (czyt. cchrameti)",
+     "type": "word"
+    },
+    {
+     "en": "ოცი",
+     "pl": "20 (czyt. oci)",
+     "type": "word"
+    },
+    {
+     "en": "ოცდაათი",
+     "pl": "30 (czyt. ocdaati)",
+     "type": "word"
+    },
+    {
+     "en": "ორმოცი",
+     "pl": "40 (czyt. ormoci)",
+     "type": "word"
+    },
+    {
+     "en": "ორმოცდაათი",
+     "pl": "50 (czyt. ormocdaati)",
+     "type": "word"
+    },
+    {
+     "en": "სამოცი",
+     "pl": "60 (czyt. samoci)",
+     "type": "word"
+    },
+    {
+     "en": "სამოცდაათი",
+     "pl": "70 (czyt. samocdaati)",
+     "type": "word"
+    },
+    {
+     "en": "ოთხმოცი",
+     "pl": "80 (czyt. otchmoci)",
+     "type": "word"
+    },
+    {
+     "en": "ოთხმოცდაათი",
+     "pl": "90 (czyt. otchmocdaati)",
+     "type": "word"
+    },
+    {
+     "en": "ასი",
+     "pl": "100 (czyt. asi)",
+     "type": "word"
+    },
+    {
+     "en": "ორასი",
+     "pl": "200 (czyt. orasi)",
+     "type": "word"
+    },
+    {
+     "en": "ათასი",
+     "pl": "1000 (czyt. atasi)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 7 – Czas",
+   "items": [
+    {
+     "en": "ორშაბათი",
+     "pl": "poniedziałek (czyt. orszabati)",
+     "type": "word"
+    },
+    {
+     "en": "სამშაბათი",
+     "pl": "wtorek (czyt. samszabati)",
+     "type": "word"
+    },
+    {
+     "en": "ოთხშაბათი",
+     "pl": "środa (czyt. otchszabati)",
+     "type": "word"
+    },
+    {
+     "en": "ხუთშაბათი",
+     "pl": "czwartek (czyt. chutszabati)",
+     "type": "word"
+    },
+    {
+     "en": "პარასკევი",
+     "pl": "piątek (czyt. paraskewi)",
+     "type": "word"
+    },
+    {
+     "en": "შაბათი",
+     "pl": "sobota (czyt. szabati)",
+     "type": "word"
+    },
+    {
+     "en": "კვირა",
+     "pl": "niedziela / tydzień (czyt. kwira)",
+     "type": "word"
+    },
+    {
+     "en": "იანვარი",
+     "pl": "styczeń (czyt. ianwari)",
+     "type": "word"
+    },
+    {
+     "en": "თებერვალი",
+     "pl": "luty (czyt. tebwerwali)",
+     "type": "word"
+    },
+    {
+     "en": "მარტი",
+     "pl": "marzec (czyt. marti)",
+     "type": "word"
+    },
+    {
+     "en": "აპრილი",
+     "pl": "kwiecień (czyt. aprili)",
+     "type": "word"
+    },
+    {
+     "en": "მაისი",
+     "pl": "maj (czyt. maisi)",
+     "type": "word"
+    },
+    {
+     "en": "ივნისი",
+     "pl": "czerwiec (czyt. iwnisi)",
+     "type": "word"
+    },
+    {
+     "en": "ივლისი",
+     "pl": "lipiec (czyt. iwlisi)",
+     "type": "word"
+    },
+    {
+     "en": "აგვისტო",
+     "pl": "sierpień (czyt. agwisto)",
+     "type": "word"
+    },
+    {
+     "en": "სექტემბერი",
+     "pl": "wrzesień (czyt. sektemberi)",
+     "type": "word"
+    },
+    {
+     "en": "ოქტომბერი",
+     "pl": "październik (czyt. oktomberi)",
+     "type": "word"
+    },
+    {
+     "en": "ნოემბერი",
+     "pl": "listopad (czyt. noemberi)",
+     "type": "word"
+    },
+    {
+     "en": "დეკემბერი",
+     "pl": "grudzień (czyt. dekemberi)",
+     "type": "word"
+    },
+    {
+     "en": "გაზაფხული",
+     "pl": "wiosna (czyt. gazapchuli)",
+     "type": "word"
+    },
+    {
+     "en": "ზაფხული",
+     "pl": "lato (czyt. zapchuli)",
+     "type": "word"
+    },
+    {
+     "en": "შემოდგომა",
+     "pl": "jesień (czyt. szemodgoma)",
+     "type": "word"
+    },
+    {
+     "en": "ზამთარი",
+     "pl": "zima (czyt. zamtari)",
+     "type": "word"
+    },
+    {
+     "en": "დღე",
+     "pl": "dzień (czyt. dghe)",
+     "type": "word"
+    },
+    {
+     "en": "თვე",
+     "pl": "miesiąc (czyt. twe)",
+     "type": "word"
+    },
+    {
+     "en": "წელი",
+     "pl": "rok (czyt. celi)",
+     "type": "word"
+    },
+    {
+     "en": "საათი",
+     "pl": "godzina (czyt. saati)",
+     "type": "word"
+    },
+    {
+     "en": "წუთი",
+     "pl": "minuta (czyt. cuti)",
+     "type": "word"
+    },
+    {
+     "en": "ნახევარი",
+     "pl": "pół (czyt. nachewari)",
+     "type": "word"
+    },
+    {
+     "en": "დღეს",
+     "pl": "dziś (czyt. dghes)",
+     "type": "word"
+    },
+    {
+     "en": "გუშინ",
+     "pl": "wczoraj (czyt. guszin)",
+     "type": "word"
+    },
+    {
+     "en": "ხვალ",
+     "pl": "jutro (czyt. chwal)",
+     "type": "word"
+    },
+    {
+     "en": "ახლა",
+     "pl": "teraz (czyt. achla)",
+     "type": "word"
+    },
+    {
+     "en": "ღამე",
+     "pl": "noc (czyt. ghame)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 8 – Rodzina i ludzie",
+   "items": [
+    {
+     "en": "დედა",
+     "pl": "mama (czyt. deda)",
+     "type": "word"
+    },
+    {
+     "en": "მამა",
+     "pl": "tata (czyt. mama)",
+     "type": "word"
+    },
+    {
+     "en": "ბებია",
+     "pl": "babcia (czyt. bebia)",
+     "type": "word"
+    },
+    {
+     "en": "პაპა",
+     "pl": "dziadek (czyt. papa)",
+     "type": "word"
+    },
+    {
+     "en": "ძმა",
+     "pl": "brat (czyt. dzma)",
+     "type": "word"
+    },
+    {
+     "en": "და",
+     "pl": "siostra (czyt. da)",
+     "type": "word"
+    },
+    {
+     "en": "შვილი",
+     "pl": "dziecko (czyt. szwili)",
+     "type": "word"
+    },
+    {
+     "en": "ქმარი",
+     "pl": "mąż (czyt. kmari)",
+     "type": "word"
+    },
+    {
+     "en": "ცოლი",
+     "pl": "żona (czyt. coli)",
+     "type": "word"
+    },
+    {
+     "en": "ოჯახი",
+     "pl": "rodzina (czyt. odżachi)",
+     "type": "word"
+    },
+    {
+     "en": "მშობლები",
+     "pl": "rodzice (czyt. mszoblebi)",
+     "type": "word"
+    },
+    {
+     "en": "მეგობარი",
+     "pl": "przyjaciel (czyt. megobari)",
+     "type": "word"
+    },
+    {
+     "en": "ბიჭი",
+     "pl": "chłopiec (czyt. biczi)",
+     "type": "word"
+    },
+    {
+     "en": "გოგო",
+     "pl": "dziewczyna (czyt. gogo)",
+     "type": "word"
+    },
+    {
+     "en": "კაცი",
+     "pl": "mężczyzna (czyt. kaci)",
+     "type": "word"
+    },
+    {
+     "en": "ქალი",
+     "pl": "kobieta (czyt. kali)",
+     "type": "word"
+    },
+    {
+     "en": "ქართველი",
+     "pl": "Gruzin (czyt. kartweli)",
+     "type": "word"
+    },
+    {
+     "en": "ქვეყანა",
+     "pl": "kraj (czyt. kweqana)",
+     "type": "word"
+    },
+    {
+     "en": "ქალაქი",
+     "pl": "miasto (czyt. kalaki)",
+     "type": "word"
+    },
+    {
+     "en": "საქართველო",
+     "pl": "Gruzja (czyt. sakartwelo)",
+     "type": "word"
+    },
+    {
+     "en": "თბილისი",
+     "pl": "Tbilisi (czyt. tbilisi)",
+     "type": "word"
+    },
+    {
+     "en": "ბათუმი",
+     "pl": "Batumi (czyt. batumi)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 9 – Wygląd i przymiotniki",
+   "items": [
+    {
+     "en": "შავი",
+     "pl": "czarny (czyt. szawi)",
+     "type": "word"
+    },
+    {
+     "en": "თეთრი",
+     "pl": "biały (czyt. tetri)",
+     "type": "word"
+    },
+    {
+     "en": "წითელი",
+     "pl": "czerwony (czyt. citeli)",
+     "type": "word"
+    },
+    {
+     "en": "ლურჯი",
+     "pl": "niebieski (czyt. lurdżi)",
+     "type": "word"
+    },
+    {
+     "en": "ყვითელი",
+     "pl": "żółty (czyt. kwiteli)",
+     "type": "word"
+    },
+    {
+     "en": "მწვანე",
+     "pl": "zielony (czyt. mcwane)",
+     "type": "word"
+    },
+    {
+     "en": "ყავისფერი",
+     "pl": "brązowy (czyt. kawisperi)",
+     "type": "word"
+    },
+    {
+     "en": "მაღალი",
+     "pl": "wysoki (czyt. maghali)",
+     "type": "word"
+    },
+    {
+     "en": "დაბალი",
+     "pl": "niski (czyt. dabali)",
+     "type": "word"
+    },
+    {
+     "en": "გამხდარი",
+     "pl": "chudy (czyt. gamchdari)",
+     "type": "word"
+    },
+    {
+     "en": "მსუქანი",
+     "pl": "gruby (czyt. msukani)",
+     "type": "word"
+    },
+    {
+     "en": "ახალი",
+     "pl": "nowy (czyt. achali)",
+     "type": "word"
+    },
+    {
+     "en": "ძველი",
+     "pl": "stary (czyt. dzweli)",
+     "type": "word"
+    },
+    {
+     "en": "ლამაზი",
+     "pl": "piękny (czyt. lamazi)",
+     "type": "word"
+    },
+    {
+     "en": "ცუდი",
+     "pl": "zły (czyt. cudi)",
+     "type": "word"
+    },
+    {
+     "en": "ცხელი",
+     "pl": "gorący (czyt. ccheli)",
+     "type": "word"
+    },
+    {
+     "en": "ცივი",
+     "pl": "zimny (czyt. ciwi)",
+     "type": "word"
+    },
+    {
+     "en": "იაფი",
+     "pl": "tani (czyt. iapi)",
+     "type": "word"
+    },
+    {
+     "en": "ძვირი",
+     "pl": "drogi (czyt. dzwiri)",
+     "type": "word"
+    },
+    {
+     "en": "მსუბუქი",
+     "pl": "lekki (czyt. msubuki)",
+     "type": "word"
+    },
+    {
+     "en": "მძიმე",
+     "pl": "ciężki (czyt. mdzime)",
+     "type": "word"
+    },
+    {
+     "en": "გრძელი",
+     "pl": "długi (czyt. grdzeli)",
+     "type": "word"
+    },
+    {
+     "en": "მოკლე",
+     "pl": "krótki (czyt. mokle)",
+     "type": "word"
+    },
+    {
+     "en": "ქერა",
+     "pl": "jasnowłosy / blond (czyt. kera)",
+     "type": "word"
+    },
+    {
+     "en": "თმა",
+     "pl": "włosy (czyt. tma)",
+     "type": "word"
+    },
+    {
+     "en": "თვალები",
+     "pl": "oczy (czyt. twalebi)",
+     "type": "word"
+    },
+    {
+     "en": "ცხვირი",
+     "pl": "nos (czyt. cchwiri)",
+     "type": "word"
+    },
+    {
+     "en": "პირი",
+     "pl": "usta (czyt. piri)",
+     "type": "word"
+    },
+    {
+     "en": "ხელები",
+     "pl": "ręce (czyt. chelebi)",
+     "type": "word"
+    },
+    {
+     "en": "ფეხი",
+     "pl": "noga (czyt. pechi)",
+     "type": "word"
+    },
+    {
+     "en": "თავი",
+     "pl": "głowa (czyt. tawi)",
+     "type": "word"
+    },
+    {
+     "en": "კისერი",
+     "pl": "szyja (czyt. kiseri)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 10 – Rzeczy, dom i miasto",
+   "items": [
+    {
+     "en": "კაბა",
+     "pl": "sukienka (czyt. kaba)",
+     "type": "word"
+    },
+    {
+     "en": "პიჯაკი",
+     "pl": "marynarka (czyt. pidżaki)",
+     "type": "word"
+    },
+    {
+     "en": "შარვალი",
+     "pl": "spodnie (czyt. szwarwali)",
+     "type": "word"
+    },
+    {
+     "en": "პერანგი",
+     "pl": "koszula (czyt. perangi)",
+     "type": "word"
+    },
+    {
+     "en": "ფეხსაცმელი",
+     "pl": "buty (czyt. pechsacmeli)",
+     "type": "word"
+    },
+    {
+     "en": "ჩანთა",
+     "pl": "torba (czyt. czanta)",
+     "type": "word"
+    },
+    {
+     "en": "წიგნი",
+     "pl": "książka (czyt. cigni)",
+     "type": "word"
+    },
+    {
+     "en": "რვეული",
+     "pl": "zeszyt (czyt. rweuli)",
+     "type": "word"
+    },
+    {
+     "en": "კალამი",
+     "pl": "długopis (czyt. kalami)",
+     "type": "word"
+    },
+    {
+     "en": "ფანქარი",
+     "pl": "ołówek (czyt. pankari)",
+     "type": "word"
+    },
+    {
+     "en": "მაგიდა",
+     "pl": "stół (czyt. magida)",
+     "type": "word"
+    },
+    {
+     "en": "სკამი",
+     "pl": "krzesło (czyt. skami)",
+     "type": "word"
+    },
+    {
+     "en": "სახლი",
+     "pl": "dom (czyt. sachli)",
+     "type": "word"
+    },
+    {
+     "en": "ოთახი",
+     "pl": "pokój (czyt. otachi)",
+     "type": "word"
+    },
+    {
+     "en": "სამზარეულო",
+     "pl": "kuchnia (czyt. samzareulo)",
+     "type": "word"
+    },
+    {
+     "en": "საძინებელი",
+     "pl": "sypialnia (czyt. sadzinebeli)",
+     "type": "word"
+    },
+    {
+     "en": "კიბე",
+     "pl": "schody (czyt. kibe)",
+     "type": "word"
+    },
+    {
+     "en": "ტელევიზორი",
+     "pl": "telewizor (czyt. telewizori)",
+     "type": "word"
+    },
+    {
+     "en": "მანქანა",
+     "pl": "samochód (czyt. mankana)",
+     "type": "word"
+    },
+    {
+     "en": "ბაღი",
+     "pl": "ogród (czyt. baghi)",
+     "type": "word"
+    },
+    {
+     "en": "ქუჩა",
+     "pl": "ulica (czyt. kucza)",
+     "type": "word"
+    },
+    {
+     "en": "მისამართი",
+     "pl": "adres (czyt. misamarti)",
+     "type": "word"
+    },
+    {
+     "en": "ნომერი",
+     "pl": "numer (czyt. nomeri)",
+     "type": "word"
+    },
+    {
+     "en": "ელფოსტა",
+     "pl": "e-mail (czyt. elposta)",
+     "type": "word"
+    },
+    {
+     "en": "ფასი",
+     "pl": "cena (czyt. pasi)",
+     "type": "word"
+    },
+    {
+     "en": "თანხა",
+     "pl": "kwota (czyt. tancha)",
+     "type": "word"
+    },
+    {
+     "en": "ხურდა",
+     "pl": "drobne (czyt. churda)",
+     "type": "word"
+    },
+    {
+     "en": "ლარი",
+     "pl": "lari (gruzińska waluta) (czyt. lari)",
+     "type": "word"
+    },
+    {
+     "en": "კილო",
+     "pl": "kilogram (czyt. kilo)",
+     "type": "word"
+    },
+    {
+     "en": "გრამი",
+     "pl": "gram (czyt. grami)",
+     "type": "word"
+    },
+    {
+     "en": "მეტრი",
+     "pl": "metr (czyt. metri)",
+     "type": "word"
+    },
+    {
+     "en": "ზღვა",
+     "pl": "morze (czyt. zghwa)",
+     "type": "word"
+    },
+    {
+     "en": "მზე",
+     "pl": "słońce (czyt. mze)",
+     "type": "word"
+    },
+    {
+     "en": "ქარი",
+     "pl": "wiatr (czyt. kari)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 11 – Jedzenie i picie",
+   "items": [
+    {
+     "en": "ღვინო",
+     "pl": "wino (czyt. ghwino)",
+     "type": "word"
+    },
+    {
+     "en": "ჩაი",
+     "pl": "herbata (czyt. czai)",
+     "type": "word"
+    },
+    {
+     "en": "ყავა",
+     "pl": "kawa (czyt. kawa)",
+     "type": "word"
+    },
+    {
+     "en": "რძე",
+     "pl": "mleko (czyt. rdze)",
+     "type": "word"
+    },
+    {
+     "en": "წვენი",
+     "pl": "sok (czyt. cweni)",
+     "type": "word"
+    },
+    {
+     "en": "წყალი",
+     "pl": "woda (czyt. ckali)",
+     "type": "word"
+    },
+    {
+     "en": "პური",
+     "pl": "chleb (czyt. puri)",
+     "type": "word"
+    },
+    {
+     "en": "ხაჭაპური",
+     "pl": "chaczapuri (placek z serem) (czyt. chaczapuri)",
+     "type": "word"
+    },
+    {
+     "en": "ხინკალი",
+     "pl": "chinkali (pierogi z zupą w środku) (czyt. chinkali)",
+     "type": "word"
+    },
+    {
+     "en": "მწვადი",
+     "pl": "szaszłyk (czyt. mcwadi)",
+     "type": "word"
+    },
+    {
+     "en": "ვაშლი",
+     "pl": "jabłko (czyt. waszli)",
+     "type": "word"
+    },
+    {
+     "en": "ლიმონი",
+     "pl": "cytryna (czyt. limoni)",
+     "type": "word"
+    },
+    {
+     "en": "საუზმე",
+     "pl": "śniadanie (czyt. sauzme)",
+     "type": "word"
+    },
+    {
+     "en": "ჭიქა",
+     "pl": "szklanka / kubek (czyt. czika)",
+     "type": "word"
+    },
+    {
+     "en": "ჩურჩხელა",
+     "pl": "czurczchela (słodycz z orzechów) (czyt. czurczchela)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 12 – Czasowniki i codzienność",
+   "items": [
+    {
+     "en": "მივდივარ",
+     "pl": "idę (czyt. miwdiwar)",
+     "type": "word"
+    },
+    {
+     "en": "მიდიხარ",
+     "pl": "idziesz (czyt. midichar)",
+     "type": "word"
+    },
+    {
+     "en": "მიდის",
+     "pl": "idzie (czyt. midis)",
+     "type": "word"
+    },
+    {
+     "en": "მოდის",
+     "pl": "przychodzi (czyt. modis)",
+     "type": "word"
+    },
+    {
+     "en": "გადის",
+     "pl": "wychodzi (czyt. gadis)",
+     "type": "word"
+    },
+    {
+     "en": "შედის",
+     "pl": "wchodzi (czyt. szedis)",
+     "type": "word"
+    },
+    {
+     "en": "ვსწავლობ",
+     "pl": "uczę się (czyt. wscawlob)",
+     "type": "word"
+    },
+    {
+     "en": "სწავლობს",
+     "pl": "uczy się (czyt. scawlobs)",
+     "type": "word"
+    },
+    {
+     "en": "ვცხოვრობ",
+     "pl": "mieszkam (czyt. wcchowrob)",
+     "type": "word"
+    },
+    {
+     "en": "ცხოვრობს",
+     "pl": "mieszka (czyt. cchowrobs)",
+     "type": "word"
+    },
+    {
+     "en": "ვმუშაობ",
+     "pl": "pracuję (czyt. wmuszaob)",
+     "type": "word"
+    },
+    {
+     "en": "მუშაობს",
+     "pl": "pracuje (czyt. muszaobs)",
+     "type": "word"
+    },
+    {
+     "en": "ვჭამ",
+     "pl": "jem (czyt. wczam)",
+     "type": "word"
+    },
+    {
+     "en": "ვსვამ",
+     "pl": "piję (czyt. wswam)",
+     "type": "word"
+    },
+    {
+     "en": "იძინებს",
+     "pl": "śpi (czyt. idzinebs)",
+     "type": "word"
+    },
+    {
+     "en": "იღვიძებს",
+     "pl": "budzi się (czyt. ighwidzebs)",
+     "type": "word"
+    },
+    {
+     "en": "საუბრობს",
+     "pl": "rozmawia (czyt. saubrobs)",
+     "type": "word"
+    },
+    {
+     "en": "მომწონს",
+     "pl": "podoba mi się (czyt. momcons)",
+     "type": "word"
+    },
+    {
+     "en": "მიყვარს",
+     "pl": "kocham / lubię (czyt. miqwars)",
+     "type": "word"
+    },
+    {
+     "en": "იქნება",
+     "pl": "będzie (czyt. ikneba)",
+     "type": "word"
+    },
+    {
+     "en": "იყო",
+     "pl": "był (czyt. iqo)",
+     "type": "word"
+    },
+    {
+     "en": "დგას",
+     "pl": "stoi (czyt. dgas)",
+     "type": "word"
+    },
+    {
+     "en": "ზის",
+     "pl": "siedzi (czyt. zis)",
+     "type": "word"
+    },
+    {
+     "en": "წვიმს",
+     "pl": "pada deszcz (czyt. cwims)",
+     "type": "word"
+    },
+    {
+     "en": "თოვს",
+     "pl": "pada śnieg (czyt. tows)",
+     "type": "word"
+    },
+    {
+     "en": "ბევრი",
+     "pl": "dużo (czyt. bewri)",
+     "type": "word"
+    },
+    {
+     "en": "ცოტა",
+     "pl": "mało (czyt. cota)",
+     "type": "word"
+    },
+    {
+     "en": "უფრო",
+     "pl": "bardziej (czyt. upro)",
+     "type": "word"
+    },
+    {
+     "en": "ყველაზე",
+     "pl": "najbardziej (czyt. kwelaze)",
+     "type": "word"
+    },
+    {
+     "en": "ხშირად",
+     "pl": "często (czyt. chszirad)",
+     "type": "word"
+    },
+    {
+     "en": "ზოგჯერ",
+     "pl": "czasem (czyt. zogdżer)",
+     "type": "word"
+    },
+    {
+     "en": "ყოველთვის",
+     "pl": "zawsze (czyt. kowelwis)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 13 – Na wyjazd (zdania od Claude, spoza książki)",
+   "items": [
+    {
+     "en": "რამდენი ღირს?",
+     "pl": "Ile to kosztuje? (czyt. ramdeni ghirs)",
+     "type": "sentence"
+    },
+    {
+     "en": "ორი ბილეთი მინდა.",
+     "pl": "Chcę dwa bilety. (czyt. ori bileti minda)",
+     "type": "sentence"
+    },
+    {
+     "en": "მინდა ყავა.",
+     "pl": "Chcę kawę. (czyt. minda kawa)",
+     "type": "sentence"
+    },
+    {
+     "en": "ღვინო მინდა.",
+     "pl": "Chcę wino. (czyt. ghwino minda)",
+     "type": "sentence"
+    },
+    {
+     "en": "სად არის ტუალეტი?",
+     "pl": "Gdzie jest toaleta? (czyt. sad aris tualeti)",
+     "type": "sentence"
+    },
+    {
+     "en": "არ მესმის.",
+     "pl": "Nie rozumiem. (czyt. ar mesmis)",
+     "type": "sentence"
+    },
+    {
+     "en": "ინგლისურად ლაპარაკობთ?",
+     "pl": "Czy mówi Pan/Pani po angielsku? (czyt. inglisurad laparakobt)",
+     "type": "sentence"
+    },
+    {
+     "en": "მე პოლონეთიდან ვარ.",
+     "pl": "Jestem z Polski. (czyt. me polonetidan war)",
+     "type": "sentence"
+    },
+    {
+     "en": "ბოდიში.",
+     "pl": "Przepraszam. (czyt. bodiszi)",
+     "type": "sentence"
+    },
+    {
+     "en": "გაუმარჯოს!",
+     "pl": "Na zdrowie! (toast) (czyt. gaumardżos)",
+     "type": "sentence"
+    },
+    {
+     "en": "კარგია.",
+     "pl": "To dobre / w porządku. (czyt. kargia)",
+     "type": "sentence"
+    },
+    {
+     "en": "ეს რა არის?",
+     "pl": "Co to jest? (czyt. es ra aris)",
+     "type": "sentence"
+    }
+   ]
+  }
+ ]
+}
