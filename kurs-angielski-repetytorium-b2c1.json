@@ -1,0 +1,8500 @@
+{
+ "book": "Angielski – Repetytorium leksykalno-tematyczne B2–C1 (Edgard)",
+ "lang": "en",
+ "decks": [
+  {
+   "deck": "1.1 Appearance and personality",
+   "items": [
+    {
+     "en": "big-bellied",
+     "pl": "z brzuchem"
+    },
+    {
+     "en": "bony",
+     "pl": "kościsty"
+    },
+    {
+     "en": "broad-shouldered",
+     "pl": "barczysty"
+    },
+    {
+     "en": "obese",
+     "pl": "otyły"
+    },
+    {
+     "en": "obesity",
+     "pl": "otyłość"
+    },
+    {
+     "en": "of muscular build",
+     "pl": "muskularnej budowy"
+    },
+    {
+     "en": "overweight",
+     "pl": "z nadwagą"
+    },
+    {
+     "en": "plump",
+     "pl": "pulchny"
+    },
+    {
+     "en": "short-legged",
+     "pl": "z krótkimi nogami"
+    },
+    {
+     "en": "skinny",
+     "pl": "chudy"
+    },
+    {
+     "en": "slender",
+     "pl": "smukły"
+    },
+    {
+     "en": "stout",
+     "pl": "tęgi"
+    },
+    {
+     "en": "tiny",
+     "pl": "drobny"
+    },
+    {
+     "en": "bags under the eyes",
+     "pl": "wory od oczami"
+    },
+    {
+     "en": "balding",
+     "pl": "łysiejący"
+    },
+    {
+     "en": "bulbous nose",
+     "pl": "bulwiasty nos"
+    },
+    {
+     "en": "bun",
+     "pl": "kok"
+    },
+    {
+     "en": "bushy eyebrows",
+     "pl": "krzaczaste brwi"
+    },
+    {
+     "en": "clean-shaven",
+     "pl": "gładko ogolony"
+    },
+    {
+     "en": "contact lenses",
+     "pl": "szkła kontaktowe"
+    },
+    {
+     "en": "crew cut",
+     "pl": "na jeżyka"
+    },
+    {
+     "en": "Crow's feet",
+     "pl": "kurze łapki"
+    },
+    {
+     "en": "dimples",
+     "pl": "dołeczki"
+    },
+    {
+     "en": "double chin",
+     "pl": "podwójny podbródek"
+    },
+    {
+     "en": "dreadlocks",
+     "pl": "dredy"
+    },
+    {
+     "en": "facial hair",
+     "pl": "zarost"
+    },
+    {
+     "en": "flawless/spotty complexion",
+     "pl": "cera bez skazy/pryszczata"
+    },
+    {
+     "en": "freckled",
+     "pl": "piegowaty"
+    },
+    {
+     "en": "freckles",
+     "pl": "piegi"
+    },
+    {
+     "en": "fringe",
+     "pl": "grzywka"
+    },
+    {
+     "en": "goatee beard",
+     "pl": "bródka"
+    },
+    {
+     "en": "haircut",
+     "pl": "fryzura"
+    },
+    {
+     "en": "highlights",
+     "pl": "pasemka"
+    },
+    {
+     "en": "hooked nose",
+     "pl": "haczykowaty nos"
+    },
+    {
+     "en": "mole",
+     "pl": "brodawka"
+    },
+    {
+     "en": "parting",
+     "pl": "przedziałek"
+    },
+    {
+     "en": "perm",
+     "pl": "trwała"
+    },
+    {
+     "en": "pimples/spots",
+     "pl": "pryszcze"
+    },
+    {
+     "en": "pink-faced",
+     "pl": "czerwony na twarzy"
+    },
+    {
+     "en": "plaits",
+     "pl": "warkocze"
+    },
+    {
+     "en": "Ponytail",
+     "pl": "kucyk"
+    },
+    {
+     "en": "protruding ears",
+     "pl": "odstające uszy"
+    },
+    {
+     "en": "rosy cheeks",
+     "pl": "rumiane policzki"
+    },
+    {
+     "en": "short-sighted",
+     "pl": "krótkowzroczny"
+    },
+    {
+     "en": "sideburns",
+     "pl": "bokobrody"
+    },
+    {
+     "en": "slanting eyes",
+     "pl": "skośne oczy"
+    },
+    {
+     "en": "snub nose",
+     "pl": "zadarty nos"
+    },
+    {
+     "en": "stubble",
+     "pl": "kilkudniowy zarost"
+    },
+    {
+     "en": "suntanned",
+     "pl": "opalony"
+    },
+    {
+     "en": "wrinkles",
+     "pl": "zmarszczki"
+    },
+    {
+     "en": "anorak",
+     "pl": "kurtka z kapturem"
+    },
+    {
+     "en": "bra/brassiere",
+     "pl": "biustonosz"
+    },
+    {
+     "en": "braces",
+     "pl": "szelki"
+    },
+    {
+     "en": "buckle",
+     "pl": "sprzączka"
+    },
+    {
+     "en": "cardigan",
+     "pl": "kardigan"
+    },
+    {
+     "en": "clogs",
+     "pl": "drewniaki"
+    },
+    {
+     "en": "combat trousers",
+     "pl": "bojówki"
+    },
+    {
+     "en": "cuff",
+     "pl": "mankiet"
+    },
+    {
+     "en": "dungarees",
+     "pl": "ogrodniczki"
+    },
+    {
+     "en": "flared jeans",
+     "pl": "dzwony"
+    },
+    {
+     "en": "fleece",
+     "pl": "polar"
+    },
+    {
+     "en": "flip-flops",
+     "pl": "klapki"
+    },
+    {
+     "en": "fur coat",
+     "pl": "futro"
+    },
+    {
+     "en": "garment",
+     "pl": "część garderoby"
+    },
+    {
+     "en": "gown",
+     "pl": "suknia"
+    },
+    {
+     "en": "heel",
+     "pl": "obcas"
+    },
+    {
+     "en": "hiking boots",
+     "pl": "buty trapery"
+    },
+    {
+     "en": "jumper",
+     "pl": "sweter"
+    },
+    {
+     "en": "knee-length skirt",
+     "pl": "spódnica do kolan"
+    },
+    {
+     "en": "loafers",
+     "pl": "mokasyny"
+    },
+    {
+     "en": "long johns",
+     "pl": "kalesony"
+    },
+    {
+     "en": "long-sleeved",
+     "pl": "z długim rękawem"
+    },
+    {
+     "en": "mittens",
+     "pl": "rękawiczki z jednym palcem"
+    },
+    {
+     "en": "outfit",
+     "pl": "strój, ubiór"
+    },
+    {
+     "en": "overalls",
+     "pl": "kombinezon"
+    },
+    {
+     "en": "robe",
+     "pl": "suknia"
+    },
+    {
+     "en": "shawl",
+     "pl": "szal"
+    },
+    {
+     "en": "sheepskin",
+     "pl": "kożuch"
+    },
+    {
+     "en": "short-sleeved",
+     "pl": "z krótkim rękawem"
+    },
+    {
+     "en": "sleeve",
+     "pl": "rękaw"
+    },
+    {
+     "en": "sleeveless dress",
+     "pl": "sukienka bez rękawów"
+    },
+    {
+     "en": "slippers",
+     "pl": "kapcie"
+    },
+    {
+     "en": "stilettos",
+     "pl": "szpilki"
+    },
+    {
+     "en": "stockings",
+     "pl": "pończochy"
+    },
+    {
+     "en": "straw hat",
+     "pl": "kapelusz słomkowy"
+    },
+    {
+     "en": "tailcoat",
+     "pl": "frak"
+    },
+    {
+     "en": "tights",
+     "pl": "rajstopy"
+    },
+    {
+     "en": "top hat",
+     "pl": "cylinder"
+    },
+    {
+     "en": "tracksuit",
+     "pl": "dres"
+    },
+    {
+     "en": "trunks",
+     "pl": "kąpielówki"
+    },
+    {
+     "en": "underwear/lingerie",
+     "pl": "bielizna"
+    },
+    {
+     "en": "V-neck",
+     "pl": "w serek"
+    },
+    {
+     "en": "waistcoat",
+     "pl": "kamizelka"
+    },
+    {
+     "en": "wellington boots",
+     "pl": "kalosze"
+    },
+    {
+     "en": "zip",
+     "pl": "suwak"
+    },
+    {
+     "en": "baggy",
+     "pl": "workowaty"
+    },
+    {
+     "en": "be dressed in",
+     "pl": "być ubranym w"
+    },
+    {
+     "en": "bootcut jeans",
+     "pl": "dżinsy bootcut"
+    },
+    {
+     "en": "button up",
+     "pl": "pozapinać"
+    },
+    {
+     "en": "casual",
+     "pl": "codzienny"
+    },
+    {
+     "en": "checked",
+     "pl": "w kratkę"
+    },
+    {
+     "en": "corduroy",
+     "pl": "sztruksowy"
+    },
+    {
+     "en": "cotton",
+     "pl": "bawełniany"
+    },
+    {
+     "en": "designer (clothes)",
+     "pl": "ubrania od projektantów"
+    },
+    {
+     "en": "embroidered",
+     "pl": "haftowany"
+    },
+    {
+     "en": "eye-catching",
+     "pl": "przykuwający wzrok"
+    },
+    {
+     "en": "fasten (together with)",
+     "pl": "zapiąć (czymś)"
+    },
+    {
+     "en": "fit",
+     "pl": "pasować (rozmiarem)"
+    },
+    {
+     "en": "fitted around",
+     "pl": "dopasowany"
+    },
+    {
+     "en": "flannel",
+     "pl": "flanelowy"
+    },
+    {
+     "en": "flow (around)",
+     "pl": "spływać (np. dookoła ud)"
+    },
+    {
+     "en": "flowery",
+     "pl": "kwiecisty"
+    },
+    {
+     "en": "hang out of",
+     "pl": "wystawać z"
+    },
+    {
+     "en": "high-heeled",
+     "pl": "na wysokim obcasie"
+    },
+    {
+     "en": "hippie-style",
+     "pl": "w stylu hippisowskim"
+    },
+    {
+     "en": "knitted",
+     "pl": "zrobiony na drutach"
+    },
+    {
+     "en": "loose",
+     "pl": "luźny"
+    },
+    {
+     "en": "match",
+     "pl": "pasować do czegoś"
+    },
+    {
+     "en": "matching",
+     "pl": "pasujący"
+    },
+    {
+     "en": "overdressed",
+     "pl": "ubrany zbyt elegancko"
+    },
+    {
+     "en": "plain",
+     "pl": "zwyczajny"
+    },
+    {
+     "en": "pleated",
+     "pl": "plisowany"
+    },
+    {
+     "en": "silk",
+     "pl": "jedwabny"
+    },
+    {
+     "en": "smart",
+     "pl": "elegancki"
+    },
+    {
+     "en": "spotted",
+     "pl": "w kropki"
+    },
+    {
+     "en": "striped",
+     "pl": "w paski"
+    },
+    {
+     "en": "stylish",
+     "pl": "stylowy"
+    },
+    {
+     "en": "suede",
+     "pl": "zamszowy"
+    },
+    {
+     "en": "suit",
+     "pl": "pasować (komuś)"
+    },
+    {
+     "en": "tight",
+     "pl": "obcisły"
+    },
+    {
+     "en": "tweed",
+     "pl": "tweedowy"
+    },
+    {
+     "en": "underdressed",
+     "pl": "ubrany za mało elegancko"
+    },
+    {
+     "en": "velvet",
+     "pl": "aksamitny"
+    },
+    {
+     "en": "well-fitting",
+     "pl": "dopasowany"
+    },
+    {
+     "en": "worn-out",
+     "pl": "zużyty, przetarty"
+    },
+    {
+     "en": "woollen",
+     "pl": "wełniany"
+    },
+    {
+     "en": "zip up",
+     "pl": "zapinać na suwak"
+    },
+    {
+     "en": "absent-minded",
+     "pl": "roztargniony"
+    },
+    {
+     "en": "arrogant",
+     "pl": "arogancki"
+    },
+    {
+     "en": "authoritarian",
+     "pl": "apodyktyczny"
+    },
+    {
+     "en": "big-headed",
+     "pl": "zarozumiały"
+    },
+    {
+     "en": "boastful",
+     "pl": "chełpliwy"
+    },
+    {
+     "en": "bossy",
+     "pl": "apodyktyczny"
+    },
+    {
+     "en": "candid",
+     "pl": "szczery"
+    },
+    {
+     "en": "competitive",
+     "pl": "nastawiony na współzawodnictwo"
+    },
+    {
+     "en": "conceited",
+     "pl": "zarozumiały"
+    },
+    {
+     "en": "considerate",
+     "pl": "troskliwy"
+    },
+    {
+     "en": "courageous",
+     "pl": "odważny"
+    },
+    {
+     "en": "demanding",
+     "pl": "wymagający"
+    },
+    {
+     "en": "devoted",
+     "pl": "oddany"
+    },
+    {
+     "en": "easy-going",
+     "pl": "opanowany, spokojny"
+    },
+    {
+     "en": "extroverted",
+     "pl": "ekstrawertyczny"
+    },
+    {
+     "en": "forgetful",
+     "pl": "zapominalski"
+    },
+    {
+     "en": "frank",
+     "pl": "szczery"
+    },
+    {
+     "en": "fussy",
+     "pl": "wybredny, grymaśny"
+    },
+    {
+     "en": "grumpy",
+     "pl": "zrzędliwy"
+    },
+    {
+     "en": "honest/dishonest",
+     "pl": "uczciwy/nieuczciwy"
+    },
+    {
+     "en": "hostile",
+     "pl": "wrogi"
+    },
+    {
+     "en": "impudent",
+     "pl": "zuchwały"
+    },
+    {
+     "en": "indecisive",
+     "pl": "niezdecydowany"
+    },
+    {
+     "en": "insensitive",
+     "pl": "niedelikatny"
+    },
+    {
+     "en": "introverted",
+     "pl": "introwertyczny"
+    },
+    {
+     "en": "lively",
+     "pl": "pełen życia"
+    },
+    {
+     "en": "mean",
+     "pl": "skąpy"
+    },
+    {
+     "en": "modest",
+     "pl": "skromny"
+    },
+    {
+     "en": "moody",
+     "pl": "humorzasty"
+    },
+    {
+     "en": "narrow-minded",
+     "pl": "ograniczony"
+    },
+    {
+     "en": "nosy",
+     "pl": "wścibski"
+    },
+    {
+     "en": "obedient/disobedient",
+     "pl": "posłuszny/ nieposłuszny"
+    },
+    {
+     "en": "obstinate",
+     "pl": "uparty"
+    },
+    {
+     "en": "open-minded",
+     "pl": "o otwartym umyśle"
+    },
+    {
+     "en": "outgoing",
+     "pl": "otwarty"
+    },
+    {
+     "en": "passionate",
+     "pl": "namiętny"
+    },
+    {
+     "en": "quarrelsome",
+     "pl": "kłótliwy"
+    },
+    {
+     "en": "quick-tempered",
+     "pl": "porywczy"
+    },
+    {
+     "en": "reliable/unreliable",
+     "pl": "rzetelny/nierzetelny"
+    },
+    {
+     "en": "rude",
+     "pl": "nieuprzejmy"
+    },
+    {
+     "en": "self-confident",
+     "pl": "pewny siebie"
+    },
+    {
+     "en": "selfish",
+     "pl": "egoistyczny"
+    },
+    {
+     "en": "spiteful",
+     "pl": "złośliwy"
+    },
+    {
+     "en": "strong-willed",
+     "pl": "posiadający silną wolę"
+    },
+    {
+     "en": "taciturn",
+     "pl": "małomówny"
+    },
+    {
+     "en": "talkative",
+     "pl": "gadatliwy"
+    },
+    {
+     "en": "tender",
+     "pl": "czuły"
+    },
+    {
+     "en": "tetchy",
+     "pl": "drażliwy"
+    },
+    {
+     "en": "timid",
+     "pl": "bojaźliwy"
+    },
+    {
+     "en": "trustworthy",
+     "pl": "godny zaufania"
+    },
+    {
+     "en": "vain",
+     "pl": "próżny"
+    },
+    {
+     "en": "vindictive",
+     "pl": "mściwy"
+    },
+    {
+     "en": "vulnerable",
+     "pl": "taki, którego łatwo zranić"
+    }
+   ]
+  },
+  {
+   "deck": "1.2 Ethical problems",
+   "items": [
+    {
+     "en": "amazed",
+     "pl": "zdumiony"
+    },
+    {
+     "en": "amused",
+     "pl": "rozbawiony"
+    },
+    {
+     "en": "annoyed",
+     "pl": "zirytowany"
+    },
+    {
+     "en": "anxious",
+     "pl": "niespokojny"
+    },
+    {
+     "en": "ashamed",
+     "pl": "zawstydzony"
+    },
+    {
+     "en": "be fed up with",
+     "pl": "mieć czegoś dosyć"
+    },
+    {
+     "en": "be relieved",
+     "pl": "czuć ulgę"
+    },
+    {
+     "en": "blush",
+     "pl": "rumienić się"
+    },
+    {
+     "en": "calm down",
+     "pl": "uspokoić się"
+    },
+    {
+     "en": "come out of your shell",
+     "pl": "wychodzić ze skorupy"
+    },
+    {
+     "en": "confused",
+     "pl": "zmieszany"
+    },
+    {
+     "en": "depressed",
+     "pl": "przygnębiony"
+    },
+    {
+     "en": "disappointed",
+     "pl": "rozczarowany"
+    },
+    {
+     "en": "dissatisfied",
+     "pl": "niezadowolony"
+    },
+    {
+     "en": "embarrassed",
+     "pl": "zakłopotany"
+    },
+    {
+     "en": "excited",
+     "pl": "podekscytowany"
+    },
+    {
+     "en": "exhausted",
+     "pl": "wyczerpany"
+    },
+    {
+     "en": "exhilarated",
+     "pl": "rozradowany"
+    },
+    {
+     "en": "feel relieved",
+     "pl": "odczuwać ulgę"
+    },
+    {
+     "en": "feel sorry for",
+     "pl": "współczuć"
+    },
+    {
+     "en": "flatter",
+     "pl": "mówić komplementy"
+    },
+    {
+     "en": "frustrated",
+     "pl": "sfrustrowany"
+    },
+    {
+     "en": "furious",
+     "pl": "wściekły"
+    },
+    {
+     "en": "get on somebody’s nerves",
+     "pl": "denerwować kogoś"
+    },
+    {
+     "en": "grumble",
+     "pl": "zrzędzić"
+    },
+    {
+     "en": "have your head in the clouds",
+     "pl": "mieć głowę w chmurach"
+    },
+    {
+     "en": "impressed",
+     "pl": "pod wrażeniem"
+    },
+    {
+     "en": "in despair",
+     "pl": "w rozpaczy"
+    },
+    {
+     "en": "irritated",
+     "pl": "zirytowany"
+    },
+    {
+     "en": "keep promises",
+     "pl": "dotrzymywać obietnic"
+    },
+    {
+     "en": "let somebody down",
+     "pl": "zawieść kogoś"
+    },
+    {
+     "en": "lose your temper",
+     "pl": "stracić panowanie nad sobą"
+    },
+    {
+     "en": "regret",
+     "pl": "żałować"
+    },
+    {
+     "en": "respect",
+     "pl": "szanować"
+    },
+    {
+     "en": "show off",
+     "pl": "popisywać się"
+    },
+    {
+     "en": "socialize",
+     "pl": "udzielać się towarzysko"
+    },
+    {
+     "en": "sympathetic",
+     "pl": "współczujący"
+    },
+    {
+     "en": "thrilled",
+     "pl": "podekscytowany"
+    },
+    {
+     "en": "abortion",
+     "pl": "aborcja"
+    },
+    {
+     "en": "abortion law",
+     "pl": "prawo aborcyjne"
+    },
+    {
+     "en": "animal testing",
+     "pl": "eksperymenty na zwierzętach"
+    },
+    {
+     "en": "anti-abortion law",
+     "pl": "prawo antyaborcyjne"
+    },
+    {
+     "en": "assisted suicide",
+     "pl": "samobójstwo wspomagane"
+    },
+    {
+     "en": "brain dead",
+     "pl": "w stanie śmierci mózgowej"
+    },
+    {
+     "en": "conception",
+     "pl": "poczęcie"
+    },
+    {
+     "en": "conscience",
+     "pl": "sumienie"
+    },
+    {
+     "en": "consciousness",
+     "pl": "świadomość"
+    },
+    {
+     "en": "contraception",
+     "pl": "antykoncepcja"
+    },
+    {
+     "en": "contraceptives",
+     "pl": "środki antykoncepcyjne"
+    },
+    {
+     "en": "discriminate",
+     "pl": "dyskryminować"
+    },
+    {
+     "en": "DNR (Do Not Resuscitate) order",
+     "pl": "dokument prawny w którym pacjent wyraża prośbę o niereanimowanie go w przypadku zatrzymania pracy serca lub oddechu"
+    },
+    {
+     "en": "embryo",
+     "pl": "embrion"
+    },
+    {
+     "en": "eugenics",
+     "pl": "eugenika"
+    },
+    {
+     "en": "euthanasia",
+     "pl": "eutanazja"
+    },
+    {
+     "en": "feeding tube",
+     "pl": "rurka przez którą podawane są pokarmy"
+    },
+    {
+     "en": "foetus",
+     "pl": "płód"
+    },
+    {
+     "en": "gender selection",
+     "pl": "wybór płci dziecka"
+    },
+    {
+     "en": "GMO (genetically modified organism)",
+     "pl": "organizm modyfikowany genetycznie"
+    },
+    {
+     "en": "handicapped",
+     "pl": "upośledzony"
+    },
+    {
+     "en": "human dignity",
+     "pl": "ludzka godność"
+    },
+    {
+     "en": "illegal",
+     "pl": "nielegalny"
+    },
+    {
+     "en": "in a coma",
+     "pl": "w śpiączce"
+    },
+    {
+     "en": "involuntary euthanasia",
+     "pl": "eutanazja niedobrowolna"
+    },
+    {
+     "en": "life-extending drugs",
+     "pl": "leki przedłużające życie ludziom starszym"
+    },
+    {
+     "en": "life-support machine",
+     "pl": "maszyna podtrzymująca życie"
+    },
+    {
+     "en": "mentally retarded",
+     "pl": "opóźniony w rozwoju umysłowym"
+    },
+    {
+     "en": "observe the law",
+     "pl": "przestrzegać prawa"
+    },
+    {
+     "en": "on demand",
+     "pl": "na żądanie"
+    },
+    {
+     "en": "opponent",
+     "pl": "przeciwnik/czka"
+    },
+    {
+     "en": "post-abortion syndrome",
+     "pl": "zespół poaborcyjny"
+    },
+    {
+     "en": "pro-choice movement",
+     "pl": "ruch zwolenników wolnego wyboru"
+    },
+    {
+     "en": "pro-life movement",
+     "pl": "ruch ochrony życia"
+    },
+    {
+     "en": "proponent",
+     "pl": "zwolennik/czka"
+    },
+    {
+     "en": "raise controversy",
+     "pl": "budzić kontrowersje"
+    },
+    {
+     "en": "regulate",
+     "pl": "regulować"
+    },
+    {
+     "en": "resuscitate",
+     "pl": "resuscytować, reanimować"
+    },
+    {
+     "en": "self-awareness",
+     "pl": "samoświadomość"
+    },
+    {
+     "en": "senile",
+     "pl": "starczy, zniedołężniały"
+    },
+    {
+     "en": "suffer",
+     "pl": "cierpieć"
+    },
+    {
+     "en": "terminally ill",
+     "pl": "śmiertelnie chorzy"
+    },
+    {
+     "en": "termination of pregnancy",
+     "pl": "zakończenie/"
+    },
+    {
+     "en": "transgenic organism",
+     "pl": "organism transgeniczny"
+    },
+    {
+     "en": "trauma",
+     "pl": "trauma"
+    },
+    {
+     "en": "vivisection",
+     "pl": "wiwisekcja"
+    },
+    {
+     "en": "voluntary euthanasia",
+     "pl": "eutanazja dobrowolna przerwanie ciąży"
+    }
+   ]
+  },
+  {
+   "deck": "2.1 Sharing a flat",
+   "items": [
+    {
+     "en": "air-conditioning",
+     "pl": "klimatyzacja"
+    },
+    {
+     "en": "bedding",
+     "pl": "pościel"
+    },
+    {
+     "en": "bedside lamp",
+     "pl": "lampka nocna"
+    },
+    {
+     "en": "bedspread",
+     "pl": "narzuta"
+    },
+    {
+     "en": "bidet",
+     "pl": "bidet"
+    },
+    {
+     "en": "bunk beds",
+     "pl": "łóżko piętrowe"
+    },
+    {
+     "en": "central heating",
+     "pl": "centralne ogrzewanie"
+    },
+    {
+     "en": "chest of drawers",
+     "pl": "komoda"
+    },
+    {
+     "en": "double-glazed windows",
+     "pl": "okna z podwójnymi szybami"
+    },
+    {
+     "en": "dresser",
+     "pl": "kredens"
+    },
+    {
+     "en": "dressing table",
+     "pl": "toaletka"
+    },
+    {
+     "en": "durable",
+     "pl": "trwały"
+    },
+    {
+     "en": "duvet",
+     "pl": "kołdra"
+    },
+    {
+     "en": "extractor fan",
+     "pl": "okap kuchenny"
+    },
+    {
+     "en": "fireplace",
+     "pl": "kominek"
+    },
+    {
+     "en": "fitted carpet",
+     "pl": "wykładzina"
+    },
+    {
+     "en": "fitted kitchen",
+     "pl": "meble kuchenne"
+    },
+    {
+     "en": "folding chair",
+     "pl": "składane krzesło"
+    },
+    {
+     "en": "freezer",
+     "pl": "zamrażarka"
+    },
+    {
+     "en": "furnished/unfurnished",
+     "pl": "umeblowany/ nieumeblowany"
+    },
+    {
+     "en": "kitchenette",
+     "pl": "aneks kuchenny"
+    },
+    {
+     "en": "laundry basket",
+     "pl": "kosz na bieliznę"
+    },
+    {
+     "en": "lighting",
+     "pl": "oświetlenie"
+    },
+    {
+     "en": "mantelpiece",
+     "pl": "półka nad kominkiem"
+    },
+    {
+     "en": "pipe",
+     "pl": "rura"
+    },
+    {
+     "en": "plasma TV",
+     "pl": "telewizor plazmowy"
+    },
+    {
+     "en": "radiator",
+     "pl": "grzejnik"
+    },
+    {
+     "en": "rocking chair",
+     "pl": "fotel bujany"
+    },
+    {
+     "en": "roller blinds",
+     "pl": "rolety"
+    },
+    {
+     "en": "rug",
+     "pl": "dywanik"
+    },
+    {
+     "en": "sheet",
+     "pl": "prześcieradło"
+    },
+    {
+     "en": "sink",
+     "pl": "zlew"
+    },
+    {
+     "en": "stool",
+     "pl": "taboret"
+    },
+    {
+     "en": "tablecloth",
+     "pl": "obrus"
+    },
+    {
+     "en": "tap",
+     "pl": "kran"
+    },
+    {
+     "en": "three-piece suite",
+     "pl": "komplet wypoczynkowy"
+    },
+    {
+     "en": "tiles",
+     "pl": "kafelki"
+    },
+    {
+     "en": "umbrella stand",
+     "pl": "stojak na parasolki"
+    },
+    {
+     "en": "Venetian blinds",
+     "pl": "żaluzje"
+    },
+    {
+     "en": "wall unit",
+     "pl": "meblościanka"
+    },
+    {
+     "en": "wallpaper",
+     "pl": "tapeta"
+    },
+    {
+     "en": "washbasin",
+     "pl": "umywalka"
+    },
+    {
+     "en": "wastepaper basket",
+     "pl": "kosz na papiery"
+    },
+    {
+     "en": "window frame",
+     "pl": "rama okienna"
+    },
+    {
+     "en": "worktop",
+     "pl": "blat kuchenny"
+    },
+    {
+     "en": "amenities",
+     "pl": "udogodnienia, wygody"
+    },
+    {
+     "en": "attic",
+     "pl": "strych"
+    },
+    {
+     "en": "brick",
+     "pl": "cegła"
+    },
+    {
+     "en": "bungalow",
+     "pl": "bungalow (dom parterowy)"
+    },
+    {
+     "en": "cellar",
+     "pl": "piwnica"
+    },
+    {
+     "en": "conversion",
+     "pl": "przebudowa, adaptacja"
+    },
+    {
+     "en": "cosy",
+     "pl": "przytulny"
+    },
+    {
+     "en": "detached house",
+     "pl": "dom wolnostojący"
+    },
+    {
+     "en": "edifice",
+     "pl": "- gmach, budynek"
+    },
+    {
+     "en": "garret",
+     "pl": "klitka na"
+    },
+    {
+     "en": "poddaszu ground floor flat/second floor flat",
+     "pl": "mieszkanie na parterze/na drugim piętrze"
+    },
+    {
+     "en": "housing estate",
+     "pl": "osiedle"
+    },
+    {
+     "en": "loft apartment",
+     "pl": "loft"
+    },
+    {
+     "en": "maisonette",
+     "pl": "mieszkanie dwupoziomowe"
+    },
+    {
+     "en": "mansion",
+     "pl": "dworek"
+    },
+    {
+     "en": "mansion block",
+     "pl": "rezydencja"
+    },
+    {
+     "en": "multi-task room",
+     "pl": "pokój pełniący wiele funkcji"
+    },
+    {
+     "en": "newly-built flat",
+     "pl": "mieszkanie w nowobudowanym bloku"
+    },
+    {
+     "en": "one-storey house",
+     "pl": "- dom jednopiętrowy"
+    },
+    {
+     "en": "overlook the river/park",
+     "pl": "wychodzić na rzeke/park"
+    },
+    {
+     "en": "paved patio garden",
+     "pl": "wybrukowany taras w ogrodzie"
+    },
+    {
+     "en": "penthouse",
+     "pl": "apartament na ostatnim piętrze"
+    },
+    {
+     "en": "population",
+     "pl": "zaludnienie"
+    },
+    {
+     "en": "resident porter",
+     "pl": "portier"
+    },
+    {
+     "en": "rural community",
+     "pl": "społeczność wiejska"
+    },
+    {
+     "en": "scaffolding",
+     "pl": "rusztowanie"
+    },
+    {
+     "en": "semi-detached house",
+     "pl": "pół bliźniaka"
+    },
+    {
+     "en": "slum",
+     "pl": "slums"
+    },
+    {
+     "en": "spacious",
+     "pl": "przestronny"
+    },
+    {
+     "en": "storage space",
+     "pl": "miejsce do przechowywania rzeczy"
+    },
+    {
+     "en": "suburbs",
+     "pl": "przedmieścia"
+    },
+    {
+     "en": "tenement house",
+     "pl": "kamienica czynszowa"
+    },
+    {
+     "en": "terraced house",
+     "pl": "dom szeregowy"
+    },
+    {
+     "en": "thatched cottage",
+     "pl": "chata kryta strzechą"
+    },
+    {
+     "en": "(tiny) studio",
+     "pl": "(malutka) kawalerka"
+    },
+    {
+     "en": "tower block",
+     "pl": "wieżowiec"
+    },
+    {
+     "en": "ratusz ultramodern apartment",
+     "pl": "supernowoczesny apartament"
+    },
+    {
+     "en": "underground car park",
+     "pl": "parking podziemny"
+    },
+    {
+     "en": "urban",
+     "pl": "miejski"
+    },
+    {
+     "en": "with a view",
+     "pl": "z widokiem"
+    },
+    {
+     "en": "within walking distance to",
+     "pl": "w zasięgu dojścia piechotą do..."
+    }
+   ]
+  },
+  {
+   "deck": "2.2 Buying a flat",
+   "items": [
+    {
+     "en": "20-year-loan",
+     "pl": "kredyt na 20 lat"
+    },
+    {
+     "en": "administration charges",
+     "pl": "opłaty administracyjne"
+    },
+    {
+     "en": "agreement",
+     "pl": "umowa"
+    },
+    {
+     "en": "authenticated deed",
+     "pl": "akt notarialny"
+    },
+    {
+     "en": "benefits",
+     "pl": "korzyści buy furniture on credit/with a"
+    },
+    {
+     "en": "credit card",
+     "pl": "kupować meble na kredyt/płacąc kartą kredytową"
+    },
+    {
+     "en": "car loan",
+     "pl": "kredyt na samochód"
+    },
+    {
+     "en": "cluttered",
+     "pl": "zagracony"
+    },
+    {
+     "en": "collateral",
+     "pl": "zabezpieczenie"
+    },
+    {
+     "en": "contract",
+     "pl": "umowa"
+    },
+    {
+     "en": "credit worthiness/score",
+     "pl": "zdolność kredytowa"
+    },
+    {
+     "en": "down payment",
+     "pl": "wkład własny"
+    },
+    {
+     "en": "earnest money deposit",
+     "pl": "zadatek"
+    },
+    {
+     "en": "equal monthly instalments",
+     "pl": "równe raty miesięczne"
+    },
+    {
+     "en": "estate",
+     "pl": "nieruchomość"
+    },
+    {
+     "en": "estate agency",
+     "pl": "agencja handlu nieruchomościami"
+    },
+    {
+     "en": "estate business",
+     "pl": "handel nieruchomościami"
+    },
+    {
+     "en": "features",
+     "pl": "cechy"
+    },
+    {
+     "en": "home loan",
+     "pl": "kredyt na dom"
+    },
+    {
+     "en": "increase in value over time",
+     "pl": "zyskiwać g pewnym czasie na wartości"
+    },
+    {
+     "en": "interest rate",
+     "pl": "oprocentowanie"
+    },
+    {
+     "en": "lift (service)",
+     "pl": "winda"
+    },
+    {
+     "en": "loan agreement",
+     "pl": "umowa kredytu"
+    },
+    {
+     "en": "loan application",
+     "pl": "wniosek kredytowy"
+    },
+    {
+     "en": "location",
+     "pl": "położenie"
+    },
+    {
+     "en": "maintain",
+     "pl": "utrzymać"
+    },
+    {
+     "en": "mortgage loan",
+     "pl": "kredyt hipoteczny"
+    },
+    {
+     "en": "mortgage payment",
+     "pl": "rata kredytu hipotecznego"
+    },
+    {
+     "en": "negotiate (over the price)",
+     "pl": "negocjować (cenę)"
+    },
+    {
+     "en": "noise pollution",
+     "pl": "hałas otoczenia"
+    },
+    {
+     "en": "notary",
+     "pl": "notariusz"
+    },
+    {
+     "en": "pay off",
+     "pl": "spłacać"
+    },
+    {
+     "en": "plot of land",
+     "pl": "działka"
+    },
+    {
+     "en": "price range",
+     "pl": "zakres cenowy"
+    },
+    {
+     "en": "property",
+     "pl": "własność"
+    },
+    {
+     "en": "rubbish/garbage disposal",
+     "pl": "wywóz śmied"
+    },
+    {
+     "en": "sunlight",
+     "pl": "światło słoneczne"
+    },
+    {
+     "en": "transaction",
+     "pl": "transakcja"
+    },
+    {
+     "en": "urban",
+     "pl": "miejski water/electricity supply dostarczanie wody/elektrycznosci"
+    }
+   ]
+  },
+  {
+   "deck": "3.1 Education in Britain",
+   "items": [
+    {
+     "en": "A-level (Advanced level)",
+     "pl": "egzamin zdawany w wieku 17-18 lat"
+    },
+    {
+     "en": "assignment",
+     "pl": "praca pisemna"
+    },
+    {
+     "en": "Bachelor's Degree",
+     "pl": "licencjat"
+    },
+    {
+     "en": "boarding school",
+     "pl": "szkoła z internatem"
+    },
+    {
+     "en": "certificate",
+     "pl": "certyfikat"
+    },
+    {
+     "en": "competitive",
+     "pl": "konkurencyjny"
+    },
+    {
+     "en": "comprehensive school",
+     "pl": "szkoła średnia (ogólnokształcąca)"
+    },
+    {
+     "en": "compulsory",
+     "pl": "obowiązkowy"
+    },
+    {
+     "en": "day school",
+     "pl": "szkoła dzienna"
+    },
+    {
+     "en": "diploma",
+     "pl": "dyplom"
+    },
+    {
+     "en": "Doctor of Philosophy",
+     "pl": "stopień doktora nauk humanistycznych"
+    },
+    {
+     "en": "effective",
+     "pl": "efektywny"
+    },
+    {
+     "en": "elitist",
+     "pl": "elitarny"
+    },
+    {
+     "en": "entrance exam/examination",
+     "pl": "egzamin wstępny"
+    },
+    {
+     "en": "evening studies",
+     "pl": "studia wieczorowe"
+    },
+    {
+     "en": "extra-curricular activities",
+     "pl": "zajęcia pozaszkolne"
+    },
+    {
+     "en": "extramural studies",
+     "pl": "studia zaoczne"
+    },
+    {
+     "en": "fee-paying",
+     "pl": "płatny"
+    },
+    {
+     "en": "final exam",
+     "pl": "egzamin końcowy"
+    },
+    {
+     "en": "form tutor",
+     "pl": "wychowawca/czyni GCSE (General Certificate of Secondary"
+    },
+    {
+     "en": "Education)",
+     "pl": "egzamin zdawany w wieku 14-16 lat"
+    },
+    {
+     "en": "give/do a lecture",
+     "pl": "wygłosić wykład"
+    },
+    {
+     "en": "grade",
+     "pl": "oceniać: ocena"
+    },
+    {
+     "en": "graduate",
+     "pl": "absolwent/ka"
+    },
+    {
+     "en": "graduate (in)",
+     "pl": "ukończyć studia"
+    },
+    {
+     "en": "hand in",
+     "pl": "oddać (pracę nauczycielowi)"
+    },
+    {
+     "en": "higher education",
+     "pl": "szkolnictwo wyższe"
+    },
+    {
+     "en": "independent/public school",
+     "pl": "szkoła prywatna"
+    },
+    {
+     "en": "individual approach",
+     "pl": "indywidualne podejście"
+    },
+    {
+     "en": "interview",
+     "pl": "rozmowa kwalifikacyjna"
+    },
+    {
+     "en": "leaving age",
+     "pl": "wiek, w którym można przerwać naukę"
+    },
+    {
+     "en": "lecture",
+     "pl": "wykład"
+    },
+    {
+     "en": "lecturer",
+     "pl": "wyktadowca/czyni"
+    },
+    {
+     "en": "lower primary",
+     "pl": "niższe klasy szkoły podstawowej"
+    },
+    {
+     "en": "szkolni gimnazjalne maintained schools/state schools",
+     "pl": "państwowe, utrzymywane przez państwo"
+    },
+    {
+     "en": "Master's Degree",
+     "pl": "tytuł magistra"
+    },
+    {
+     "en": "nursery/kindergarten",
+     "pl": "przedszkole"
+    },
+    {
+     "en": "PhD",
+     "pl": "doktorat"
+    },
+    {
+     "en": "post-graduate studies",
+     "pl": "studia podyplomowe"
+    },
+    {
+     "en": "pre-prep school",
+     "pl": "szkoła przed- przygotowawcza (dla dzieci w wieku 5-8 lat)"
+    },
+    {
+     "en": "preparatory school",
+     "pl": "szkoła przygotowawcza"
+    },
+    {
+     "en": "primary education",
+     "pl": "szkolnictwo podstawowe"
+    },
+    {
+     "en": "require",
+     "pl": "wymagać"
+    },
+    {
+     "en": "research",
+     "pl": "badania naukowe"
+    },
+    {
+     "en": "scholarship/grant",
+     "pl": "stypendium"
+    },
+    {
+     "en": "secondary education",
+     "pl": "szkolnictwo średz"
+    },
+    {
+     "en": "selection",
+     "pl": "selekcja"
+    },
+    {
+     "en": "sit/take an exam",
+     "pl": "zdawać egzamin"
+    },
+    {
+     "en": "technical school",
+     "pl": "technikum"
+    },
+    {
+     "en": "tertiary education",
+     "pl": "szkolnictwo wyższe"
+    },
+    {
+     "en": "upper primary education",
+     "pl": "wyższe klasy szkoły podstawowej"
+    },
+    {
+     "en": "upper secondary education",
+     "pl": "szkolni ponadgimnazjalne"
+    },
+    {
+     "en": "vocational school",
+     "pl": "szkoła zawodowa"
+    }
+   ]
+  },
+  {
+   "deck": "3.2 Alternative teaching methods",
+   "items": [
+    {
+     "en": "ability",
+     "pl": "zdolność"
+    },
+    {
+     "en": "approach",
+     "pl": "podejście"
+    },
+    {
+     "en": "aptitude",
+     "pl": "zdolność, uzdolnienie"
+    },
+    {
+     "en": "assess",
+     "pl": "oceniać"
+    },
+    {
+     "en": "assessment",
+     "pl": "ocena"
+    },
+    {
+     "en": "conventional",
+     "pl": "konwencjonalny"
+    },
+    {
+     "en": "creativity",
+     "pl": "kreatywność"
+    },
+    {
+     "en": "developmental differences",
+     "pl": "różnice rozwojowe"
+    },
+    {
+     "en": "discipline",
+     "pl": "dyscyplina"
+    },
+    {
+     "en": "evaluation",
+     "pl": "ocena"
+    },
+    {
+     "en": "facilitate",
+     "pl": "ułatwiać, pomagać"
+    },
+    {
+     "en": "failure",
+     "pl": "porażka"
+    },
+    {
+     "en": "grading methods",
+     "pl": "metody oceniania"
+    },
+    {
+     "en": "homeschooling",
+     "pl": "uczenie w domu (w zgodzie z tradycyjnym programem nauczania)"
+    },
+    {
+     "en": "impact",
+     "pl": "wpływ"
+    },
+    {
+     "en": "learning styles",
+     "pl": "style uczenia się"
+    },
+    {
+     "en": "mentally retarded",
+     "pl": "opóźniony um"
+    },
+    {
+     "en": "mixed-age groups",
+     "pl": "grupy mieszane względem wieku"
+    },
+    {
+     "en": "peers",
+     "pl": "rówieśnicy"
+    },
+    {
+     "en": "perceive",
+     "pl": "postrzegać"
+    },
+    {
+     "en": "perception",
+     "pl": "postrzeganie"
+    },
+    {
+     "en": "punishment",
+     "pl": "kara"
+    },
+    {
+     "en": "radical",
+     "pl": "radykalny"
+    },
+    {
+     "en": "school curriculum",
+     "pl": "program nau"
+    },
+    {
+     "en": "skill",
+     "pl": "umiejętność"
+    },
+    {
+     "en": "socialize",
+     "pl": "prowadzić życie towa! integrować się"
+    },
+    {
+     "en": "support",
+     "pl": "wspierać"
+    },
+    {
+     "en": "testing",
+     "pl": "sprawdzanie wiedzy"
+    },
+    {
+     "en": "unschooling",
+     "pl": "metoda uczenia w domu polegająca na odcięciu się od tradycyjnych programów nauczania i oceniania"
+    }
+   ]
+  },
+  {
+   "deck": "3.3 Foreign language learning",
+   "items": [
+    {
+     "en": "advanced",
+     "pl": "zaawansowany"
+    },
+    {
+     "en": "auditory learner",
+     "pl": "„słuchowiec”"
+    },
+    {
+     "en": "beginner",
+     "pl": "początkujący"
+    },
+    {
+     "en": "bilingual dictionary",
+     "pl": "słownik dwujęzyczny"
+    },
+    {
+     "en": "boost",
+     "pl": "przyspieszyć"
+    },
+    {
+     "en": "booster",
+     "pl": "przyspieszacz, wzmacniacz"
+    },
+    {
+     "en": "brain",
+     "pl": "mózg"
+    },
+    {
+     "en": "communicative method",
+     "pl": "metoda komunikacyjna"
+    },
+    {
+     "en": "content",
+     "pl": "treść"
+    },
+    {
+     "en": "elementary",
+     "pl": "podstawowy"
+    },
+    {
+     "en": "establish a routine",
+     "pl": "ustanowić zwyczaj"
+    },
+    {
+     "en": "font",
+     "pl": "czcionka"
+    },
+    {
+     "en": "grammar-translation method",
+     "pl": "metoda gramatyczno-tłumaczeniowa"
+    },
+    {
+     "en": "heading",
+     "pl": "nagłówek"
+    },
+    {
+     "en": "introduction",
+     "pl": "wstęp"
+    },
+    {
+     "en": "kinaesthetic learner",
+     "pl": "kinestetyk"
+    },
+    {
+     "en": "language school",
+     "pl": "szkoła językowa"
+    },
+    {
+     "en": "meaning",
+     "pl": "znaczenie"
+    },
+    {
+     "en": "methodology",
+     "pl": "metodyka"
+    },
+    {
+     "en": "modality",
+     "pl": "modalność"
+    },
+    {
+     "en": "monolingual dictionary",
+     "pl": "słownik jednojęzyczny"
+    },
+    {
+     "en": "multilingual dictionary",
+     "pl": "słownik wielojęzyczny"
+    },
+    {
+     "en": "pass with flying colours",
+     "pl": "zdać śpiewająco"
+    },
+    {
+     "en": "private tutor",
+     "pl": "nauczyciel/ka na lekcjach prywatnych"
+    },
+    {
+     "en": "proficiency level",
+     "pl": "poziom proficiency (biegły)"
+    },
+    {
+     "en": "revise",
+     "pl": "powtarzać"
+    },
+    {
+     "en": "revision",
+     "pl": "powtórka"
+    },
+    {
+     "en": "self-study",
+     "pl": "samodzielne uczenie się"
+    },
+    {
+     "en": "set a goal/target",
+     "pl": "ustalić cel"
+    },
+    {
+     "en": "stimulus",
+     "pl": "bodziec"
+    },
+    {
+     "en": "topic",
+     "pl": "temat"
+    },
+    {
+     "en": "unit",
+     "pl": "rozdział, jednostka"
+    },
+    {
+     "en": "visual learner",
+     "pl": "„wzrokowiec”"
+    },
+    {
+     "en": "visual/picture dictionary",
+     "pl": "słownik obrazkowy"
+    },
+    {
+     "en": "visualize",
+     "pl": "wizualizować"
+    },
+    {
+     "en": "adjective",
+     "pl": "przymiotnik"
+    },
+    {
+     "en": "adverb",
+     "pl": "przysłówek"
+    },
+    {
+     "en": "antonym",
+     "pl": "antonim"
+    },
+    {
+     "en": "article",
+     "pl": "przedimek, rodzajnik"
+    },
+    {
+     "en": "clause",
+     "pl": "zdanie składowe"
+    },
+    {
+     "en": "collocation",
+     "pl": "kolokacja"
+    },
+    {
+     "en": "comparative",
+     "pl": "stopień wyższy przymiotnika"
+    },
+    {
+     "en": "compound noun",
+     "pl": "rzeczownik złożony"
+    },
+    {
+     "en": "consonant",
+     "pl": "spółgłoska"
+    },
+    {
+     "en": "countable/uncountable",
+     "pl": "policzalny/ niepoliczalny"
+    },
+    {
+     "en": "devoice",
+     "pl": "ubezdźwięczniać"
+    },
+    {
+     "en": "embedded/subordinate clause",
+     "pl": "zdanie podrzędne"
+    },
+    {
+     "en": "exclamation mark",
+     "pl": "wykrzyknik"
+    },
+    {
+     "en": "full stop",
+     "pl": "kropka"
+    },
+    {
+     "en": "interjection",
+     "pl": "wykrzyknik"
+    },
+    {
+     "en": "modal verb",
+     "pl": "czasownik modalny"
+    },
+    {
+     "en": "object",
+     "pl": "dopełnienie"
+    },
+    {
+     "en": "part of speech",
+     "pl": "część mowy"
+    },
+    {
+     "en": "passive voice",
+     "pl": "strona bierna"
+    },
+    {
+     "en": "phrase",
+     "pl": "zwrot"
+    },
+    {
+     "en": "prefix",
+     "pl": "przedrostek"
+    },
+    {
+     "en": "preposition",
+     "pl": "przyimek"
+    },
+    {
+     "en": "pronoun",
+     "pl": "zaimek"
+    },
+    {
+     "en": "pronunciation",
+     "pl": "wymowa"
+    },
+    {
+     "en": "punctuation",
+     "pl": "interpunkcja"
+    },
+    {
+     "en": "question mark",
+     "pl": "znak zapytania"
+    },
+    {
+     "en": "relative clause",
+     "pl": "zdanie względne"
+    },
+    {
+     "en": "reported speech",
+     "pl": "mowa zależna"
+    },
+    {
+     "en": "semicolon",
+     "pl": "średnik"
+    },
+    {
+     "en": "spelling",
+     "pl": "pisownia"
+    },
+    {
+     "en": "subject",
+     "pl": "podmiot"
+    },
+    {
+     "en": "suffix",
+     "pl": "przyrostek"
+    },
+    {
+     "en": "superlative",
+     "pl": "stopień najwyższy przymiotnika"
+    },
+    {
+     "en": "synonym",
+     "pl": "synonim"
+    },
+    {
+     "en": "tense",
+     "pl": "czas gramatyczny"
+    },
+    {
+     "en": "verb",
+     "pl": "czasownik"
+    },
+    {
+     "en": "vocabulary",
+     "pl": "słownictwo"
+    },
+    {
+     "en": "vowel",
+     "pl": "samogłoska"
+    }
+   ]
+  },
+  {
+   "deck": "4.1 Part-time jobs",
+   "items": [
+    {
+     "en": "freelance job",
+     "pl": "praca na zlecenie"
+    },
+    {
+     "en": "full-time job",
+     "pl": "praca w pełnym wymiarze godzin"
+    },
+    {
+     "en": "part-time job",
+     "pl": "praca w niepełnym wymiarze godzin"
+    },
+    {
+     "en": "permanent job",
+     "pl": "stała praca"
+    },
+    {
+     "en": "seasonal job",
+     "pl": "praca sezonowa"
+    },
+    {
+     "en": "shiftwork job",
+     "pl": "praca na zmiany"
+    },
+    {
+     "en": "accuracy",
+     "pl": "dokładność"
+    },
+    {
+     "en": "addition",
+     "pl": "nabytek, nowy/a pracownik/ca"
+    },
+    {
+     "en": "amusement park",
+     "pl": "park rozrywki"
+    },
+    {
+     "en": "apply in person",
+     "pl": "ubiegać się osobiście"
+    },
+    {
+     "en": "aspirations",
+     "pl": "aspiracje"
+    },
+    {
+     "en": "(attic) clean-up",
+     "pl": "sprzątanie (strychu)"
+    },
+    {
+     "en": "attitude",
+     "pl": "postawa. podejście"
+    },
+    {
+     "en": "babysitting",
+     "pl": "opieka nad dzieckiem"
+    },
+    {
+     "en": "camp counsellor",
+     "pl": "opiekunk/a na kolonii/ obozie"
+    },
+    {
+     "en": "kandydat/ka career development opportunities",
+     "pl": "możliwości rozwoju kariery"
+    },
+    {
+     "en": "charge",
+     "pl": "liczyć sobie"
+    },
+    {
+     "en": "childcare centre",
+     "pl": "ośrodek opieki nad dziećmi"
+    },
+    {
+     "en": "cleaning",
+     "pl": "sprzątanie"
+    },
+    {
+     "en": "computer literacy",
+     "pl": "umiejętność obsługi komputera"
+    },
+    {
+     "en": "connections",
+     "pl": "znajomości"
+    },
+    {
+     "en": "creating websites",
+     "pl": "tworzenie stron internetowych"
+    },
+    {
+     "en": "CV/resume",
+     "pl": "życiorys"
+    },
+    {
+     "en": "dismiss",
+     "pl": "zwolnić"
+    },
+    {
+     "en": "dog walking",
+     "pl": "wyprowadzanie psa"
+    },
+    {
+     "en": "employee",
+     "pl": "pracownik/ca"
+    },
+    {
+     "en": "employer",
+     "pl": "pracodawca/czyni"
+    },
+    {
+     "en": "enclose",
+     "pl": "załączać, dołączać"
+    },
+    {
+     "en": "entrepreneur",
+     "pl": "przedsiębiorca"
+    },
+    {
+     "en": "errands",
+     "pl": "sprawunki, załatwianie spraw"
+    },
+    {
+     "en": "failure",
+     "pl": "porażka"
+    },
+    {
+     "en": "fire",
+     "pl": "zwolnić"
+    },
+    {
+     "en": "first aid course",
+     "pl": "kurs pierwszej pomocy"
+    },
+    {
+     "en": "freelance",
+     "pl": "niezależny. realizujący zlecenia od wielu firm"
+    },
+    {
+     "en": "gain experience",
+     "pl": "zbierać doświadczenie"
+    },
+    {
+     "en": "generate profits/money",
+     "pl": "generować dochód"
+    },
+    {
+     "en": "handle emergencies",
+     "pl": "radzić sobie w sytuacjach awaryjnych"
+    },
+    {
+     "en": "hire",
+     "pl": "zatrudniać"
+    },
+    {
+     "en": "homework help/tutoring",
+     "pl": "pomoc w lekcjach"
+    },
+    {
+     "en": "housecleaning services",
+     "pl": "sprzątanie"
+    },
+    {
+     "en": "household chores",
+     "pl": "obowiązki domowe"
+    },
+    {
+     "en": "income",
+     "pl": "dochód"
+    },
+    {
+     "en": "indoor house painting",
+     "pl": "malowanie"
+    },
+    {
+     "en": "intern",
+     "pl": "stazysta/ka"
+    },
+    {
+     "en": "job application form",
+     "pl": "podanie o pracę"
+    },
+    {
+     "en": "lawn work",
+     "pl": "pielęgnowanie trawników"
+    },
+    {
+     "en": "letter of application",
+     "pl": "list motywacyjny"
+    },
+    {
+     "en": "lifeguard",
+     "pl": "ratownik/czka"
+    },
+    {
+     "en": "listing",
+     "pl": "wykaz"
+    },
+    {
+     "en": "local store",
+     "pl": "lokalny sklep"
+    },
+    {
+     "en": "market survey",
+     "pl": "badanie rynku"
+    },
+    {
+     "en": "mowing lawns",
+     "pl": "strzyżenie trawników"
+    },
+    {
+     "en": "on-the-job training",
+     "pl": "szkolenie pracow™"
+    },
+    {
+     "en": "outdoor job",
+     "pl": "praca na powietrzu"
+    },
+    {
+     "en": "painting service",
+     "pl": "malowanie wnętrz"
+    },
+    {
+     "en": "PC tutor",
+     "pl": "nauczyciel/ka obsługi komputs"
+    },
+    {
+     "en": "pet care",
+     "pl": "opieka nad zwierzętami domowymi"
+    },
+    {
+     "en": "perform a task/job/duty",
+     "pl": "wykonać zadanie/prace/obowiazek"
+    },
+    {
+     "en": "position",
+     "pl": "stanowisko"
+    },
+    {
+     "en": "provide training",
+     "pl": "zapewniać szkolenie"
+    },
+    {
+     "en": "raking leaves",
+     "pl": "grabienie liści"
+    },
+    {
+     "en": "references",
+     "pl": "referencje"
+    },
+    {
+     "en": "requirements",
+     "pl": "wymagania"
+    },
+    {
+     "en": "retail employment",
+     "pl": "zatrudnienie w hz"
+    },
+    {
+     "en": "seasonal employment",
+     "pl": "zatrudnienie sezonowe"
+    },
+    {
+     "en": "shovelling driveways/snow",
+     "pl": "odśnieżz podjazdów/śniegu"
+    },
+    {
+     "en": "skilled",
+     "pl": "wykwalifikowany"
+    },
+    {
+     "en": "(ski) resort job",
+     "pl": "praca w ośrodku (narciarskim)"
+    },
+    {
+     "en": "staff needed",
+     "pl": "potrzebni pracownicy"
+    },
+    {
+     "en": "start/open a business",
+     "pl": "rozpocząć bins (Student) Employment Office/Careers"
+    },
+    {
+     "en": "Service Office",
+     "pl": "biuro zatrudnienia (studenckiego). „pośredniak”"
+    },
+    {
+     "en": "subordinate",
+     "pl": "podwładny/a"
+    },
+    {
+     "en": "summer camp job",
+     "pl": "praca na"
+    },
+    {
+     "en": "obozie letnim",
+     "pl": "—_"
+    },
+    {
+     "en": "undertake a job",
+     "pl": "podjąć się pracy"
+    },
+    {
+     "en": "vacancy",
+     "pl": "wakat"
+    },
+    {
+     "en": "volunteer (n; v)",
+     "pl": "ochotnik/czka; pracować jako ochotnik/czka"
+    },
+    {
+     "en": "website development service",
+     "pl": "zakładanie stron internetowych"
+    },
+    {
+     "en": "weed control",
+     "pl": "odchwaszczanie"
+    }
+   ]
+  },
+  {
+   "deck": "4.2 The job market",
+   "items": [
+    {
+     "en": "blue-collar worker",
+     "pl": "pracownik fizyczny"
+    },
+    {
+     "en": "demanding",
+     "pl": "wymagający"
+    },
+    {
+     "en": "dull",
+     "pl": "nudny"
+    },
+    {
+     "en": "employed",
+     "pl": "zatrudniony"
+    },
+    {
+     "en": "employment",
+     "pl": "zatrudnienie"
+    },
+    {
+     "en": "flexitime",
+     "pl": "ruchomy czas pracy"
+    },
+    {
+     "en": "fringe benefits/perks",
+     "pl": "dodatki do pensji"
+    },
+    {
+     "en": "get promoted",
+     "pl": "dostać awans"
+    },
+    {
+     "en": "hand in your resignation/notice",
+     "pl": "złożyć rezygnację/wypowiedzenie"
+    },
+    {
+     "en": "maternity leave",
+     "pl": "urlop macierzyński"
+    },
+    {
+     "en": "pay cut",
+     "pl": "obniżenie pensji"
+    },
+    {
+     "en": "pay rise",
+     "pl": "podwyżka"
+    },
+    {
+     "en": "retirement",
+     "pl": "emerytura"
+    },
+    {
+     "en": "rewarding",
+     "pl": "dający satysfakcję"
+    },
+    {
+     "en": "sick leave",
+     "pl": "zwolnienie lekarskie"
+    },
+    {
+     "en": "well-paid",
+     "pl": "dobrze płatny"
+    },
+    {
+     "en": "white collar worker",
+     "pl": "pracownik umysłowy"
+    },
+    {
+     "en": "work overtime",
+     "pl": "pracować po godzinach"
+    },
+    {
+     "en": "anxiety",
+     "pl": "niepokój"
+    },
+    {
+     "en": "appreciation",
+     "pl": "docenianie, uznanie"
+    },
+    {
+     "en": "aversion",
+     "pl": "awersja"
+    },
+    {
+     "en": "be on the dole",
+     "pl": "być na zasiłku"
+    },
+    {
+     "en": "bonus",
+     "pl": "premia"
+    },
+    {
+     "en": "compete",
+     "pl": "współzawodniczyć"
+    },
+    {
+     "en": "crying jag",
+     "pl": "napad płaczu"
+    },
+    {
+     "en": "debt",
+     "pl": "dług"
+    },
+    {
+     "en": "delegate responsibility",
+     "pl": "delegować zadania"
+    },
+    {
+     "en": "depression",
+     "pl": "depresja"
+    },
+    {
+     "en": "dismiss/sack/fire",
+     "pl": "zwolnić"
+    },
+    {
+     "en": "effort",
+     "pl": "wysiłek"
+    },
+    {
+     "en": "exhaustion",
+     "pl": "wyczerpanie"
+    },
+    {
+     "en": "fatigue",
+     "pl": "zmęczenie"
+    },
+    {
+     "en": "forgetfulness",
+     "pl": "częste zapominanie"
+    },
+    {
+     "en": "inability",
+     "pl": "niemożność"
+    },
+    {
+     "en": "inflation",
+     "pl": "inflacja"
+    },
+    {
+     "en": "insomnia",
+     "pl": "bezsenność"
+    },
+    {
+     "en": "irritability",
+     "pl": "drażliwość"
+    },
+    {
+     "en": "job burnout",
+     "pl": "wypalenie zawodowe"
+    },
+    {
+     "en": "labour migration",
+     "pl": "migracja zarobkowa"
+    },
+    {
+     "en": "layoffs",
+     "pl": "zwolnienia"
+    },
+    {
+     "en": "medical insurance",
+     "pl": "ubezpieczenie medyczne"
+    },
+    {
+     "en": "motivation",
+     "pl": "motywacja"
+    },
+    {
+     "en": "nightmares",
+     "pl": "koszmary senne"
+    },
+    {
+     "en": "powerlessness",
+     "pl": "bezsilność"
+    },
+    {
+     "en": "profitability",
+     "pl": "rentowność"
+    },
+    {
+     "en": "promotion",
+     "pl": "awans"
+    },
+    {
+     "en": "recession",
+     "pl": "recesja"
+    },
+    {
+     "en": "recessionary phase",
+     "pl": "faza recesji"
+    },
+    {
+     "en": "report to somebody",
+     "pl": "podlegać komuś"
+    },
+    {
+     "en": "responsibility",
+     "pl": "odpowiedzialność"
+    },
+    {
+     "en": "retirement plan",
+     "pl": "plan emerytalny"
+    },
+    {
+     "en": "reward",
+     "pl": "nagroda"
+    },
+    {
+     "en": "salary rise",
+     "pl": "podwyżka"
+    },
+    {
+     "en": "seasonal unemployment",
+     "pl": "bezrobocie sezonowe"
+    },
+    {
+     "en": "short-term/long-term goals",
+     "pl": "cele"
+    },
+    {
+     "en": "social exclusion",
+     "pl": "wykluczenie społeczne"
+    },
+    {
+     "en": "stroke",
+     "pl": "udar mózgu"
+    },
+    {
+     "en": "subordinate",
+     "pl": "podwładny/a"
+    },
+    {
+     "en": "suicide",
+     "pl": "samobójstwo"
+    },
+    {
+     "en": "supervisor",
+     "pl": "przełożony/a"
+    },
+    {
+     "en": "czas wolny trial/probation/probationary period",
+     "pl": "okres próbny"
+    },
+    {
+     "en": "unemployment benefit",
+     "pl": "zasiłek dla bezrobotnych"
+    },
+    {
+     "en": "unemployment rate",
+     "pl": "stopień bezroboc"
+    },
+    {
+     "en": "unsuitable",
+     "pl": "nieodpowiedni"
+    },
+    {
+     "en": "vicious circle",
+     "pl": "błędne koło"
+    },
+    {
+     "en": "work under pressure",
+     "pl": "pracować pod krótkoterminowe/długoterminowe presja"
+    }
+   ]
+  },
+  {
+   "deck": "5.1 Family and its problems",
+   "items": [
+    {
+     "en": "abuse",
+     "pl": "wykorzystywać (np. seksualnie)"
+    },
+    {
+     "en": "alpha-male",
+     "pl": "samiec alfa"
+    },
+    {
+     "en": "ancestor",
+     "pl": "przodek"
+    },
+    {
+     "en": "broken home",
+     "pl": "rozbity dom"
+    },
+    {
+     "en": "cohabit",
+     "pl": "mieszkać razem"
+    },
+    {
+     "en": "commitment",
+     "pl": "oddanie"
+    },
+    {
+     "en": "descendant",
+     "pl": "potomek"
+    },
+    {
+     "en": "divorce rate",
+     "pl": "liczba rozwodów"
+    },
+    {
+     "en": "domestic violence",
+     "pl": "przemoc domowa"
+    },
+    {
+     "en": "economic independence",
+     "pl": "niezależność finansowa"
+    },
+    {
+     "en": "emotional support",
+     "pl": "wsparcie emocjonalne"
+    },
+    {
+     "en": "ex-boyfriend",
+     "pl": "były chłopak"
+    },
+    {
+     "en": "ex-girlfriend",
+     "pl": "była dziewczyna"
+    },
+    {
+     "en": "ex-husband",
+     "pl": "były mąż"
+    },
+    {
+     "en": "ex-wife",
+     "pl": "była żona"
+    },
+    {
+     "en": "extended family",
+     "pl": "rozszerzona/duża rodzina"
+    },
+    {
+     "en": "family-centric",
+     "pl": "nastawiony na rodzinę"
+    },
+    {
+     "en": "father/mother-in-law",
+     "pl": "teść/teściowa"
+    },
+    {
+     "en": "foster parents",
+     "pl": "przybrani rodzice"
+    },
+    {
+     "en": "half-brother",
+     "pl": "brat przyrodni"
+    },
+    {
+     "en": "half-sister",
+     "pl": "siostra przyrodnia"
+    },
+    {
+     "en": "homosexual marriage",
+     "pl": "małżeństwo"
+    },
+    {
+     "en": "illegitimate child",
+     "pl": "nieślubne dziecko"
+    },
+    {
+     "en": "make an effort",
+     "pl": "zrobić wysiłek"
+    },
+    {
+     "en": "maternal/paternal family",
+     "pl": "rodzina"
+    },
+    {
+     "en": "multigenerational family",
+     "pl": "rodzina"
+    },
+    {
+     "en": "nuclear family",
+     "pl": "rodzina nuklearna"
+    },
+    {
+     "en": "offspring",
+     "pl": "potomstwo"
+    },
+    {
+     "en": "orphan",
+     "pl": "sierota"
+    },
+    {
+     "en": "parenting roles",
+     "pl": "role rodzicielskie"
+    },
+    {
+     "en": "parents-in-law",
+     "pl": "teściowie"
+    },
+    {
+     "en": "registry office",
+     "pl": "urząd stanu cywilnego"
+    },
+    {
+     "en": "remarriage",
+     "pl": "powtórne małżeństwo"
+    },
+    {
+     "en": "self-sufficient",
+     "pl": "samowystarczalny"
+    },
+    {
+     "en": "sibling(s)",
+     "pl": "rodzeństwo"
+    },
+    {
+     "en": "single-parent family",
+     "pl": "rodzina niepełna"
+    },
+    {
+     "en": "son/daughter-in-law",
+     "pl": "zięć/synowa"
+    },
+    {
+     "en": "spouse",
+     "pl": "małżonek/małżonka"
+    },
+    {
+     "en": "stepfamily",
+     "pl": "rodzina przyrodnia"
+    },
+    {
+     "en": "break off a relationship",
+     "pl": "zakończyć zwiazek"
+    },
+    {
+     "en": "drop by",
+     "pl": "wpaść"
+    },
+    {
+     "en": "drop off",
+     "pl": "zdrzemnąć się"
+    },
+    {
+     "en": "fall behind with (work/payments)",
+     "pl": "zalegać (w pracy/z oplatami)"
+    },
+    {
+     "en": "fall out with",
+     "pl": "pokłócić się"
+    },
+    {
+     "en": "get down to work",
+     "pl": "zabrać się do pracy"
+    },
+    {
+     "en": "get on with somebody",
+     "pl": "mieć z kimś dobry kontakt"
+    },
+    {
+     "en": "keep in touch",
+     "pl": "być w kontakcie"
+    },
+    {
+     "en": "let somebody down",
+     "pl": "zawieść kogoś"
+    },
+    {
+     "en": "look down on somebody",
+     "pl": "patrzeć nz kogoś z góry"
+    },
+    {
+     "en": "look up to somebody",
+     "pl": "szanować kop"
+    },
+    {
+     "en": "make up",
+     "pl": "pogodzić sie"
+    },
+    {
+     "en": "make up (an excuse/a story)",
+     "pl": "wymysie (wymowke/historyjke)"
+    },
+    {
+     "en": "make up for something",
+     "pl": "wynagrodze"
+    },
+    {
+     "en": "put somebody down",
+     "pl": "upokarzać kog*"
+    },
+    {
+     "en": "split up with somebody",
+     "pl": "rozstać się z kimś"
+    },
+    {
+     "en": "take after somebody",
+     "pl": "być podobny” do kogoś"
+    },
+    {
+     "en": "take somebody out for lunch/dinner",
+     "pl": "homoseksualne zabrać kogoś na lunch/kolację"
+    },
+    {
+     "en": "take up a hobby",
+     "pl": "zacząć hobby"
+    },
+    {
+     "en": "tell somebody off",
+     "pl": "zrobić komuś awanturę ze strony matki/ojca"
+    },
+    {
+     "en": "turn somebody down",
+     "pl": "odmówić kor wielopokoleniowa"
+    }
+   ]
+  },
+  {
+   "deck": "5.2 Holidays and festivals",
+   "items": [
+    {
+     "en": "ageing",
+     "pl": "starzejący się"
+    },
+    {
+     "en": "grown-up",
+     "pl": "dorosły"
+    },
+    {
+     "en": "in his/her early/mid/late forties",
+     "pl": "lekko po czterdziestce/po czterdziestce/mocno po czterdziestce"
+    },
+    {
+     "en": "in your prime",
+     "pl": "w kwiecie wieku"
+    },
+    {
+     "en": "life span/expectancy",
+     "pl": "przeciętna długość życia"
+    },
+    {
+     "en": "menopause",
+     "pl": "menopauza"
+    },
+    {
+     "en": "turn (18)",
+     "pl": "skończyć (1 8) lat"
+    },
+    {
+     "en": "underage",
+     "pl": "niepełnoletni. nieletni"
+    },
+    {
+     "en": "change the sheets",
+     "pl": "zmieniać pościel"
+    },
+    {
+     "en": "clean/tidy up",
+     "pl": "sprzątać"
+    },
+    {
+     "en": "collect children from kindergarten/school",
+     "pl": "odebrać dzieci z przedszkola/szkoły"
+    },
+    {
+     "en": "do the household chores",
+     "pl": "wykonywać"
+    },
+    {
+     "en": "do the washing/the laundry",
+     "pl": "robić pranie"
+    },
+    {
+     "en": "dust",
+     "pl": "wycierać kurze"
+    },
+    {
+     "en": "hang up the washing",
+     "pl": "wieszać pranie"
+    },
+    {
+     "en": "have a rest",
+     "pl": "odpoczywać"
+    },
+    {
+     "en": "iron",
+     "pl": "prasować"
+    },
+    {
+     "en": "put the rubbish out",
+     "pl": "wyrzucać śmieci"
+    },
+    {
+     "en": "sweep the floor",
+     "pl": "zamiatać"
+    },
+    {
+     "en": "take a nap",
+     "pl": "uciąć sobie drzemkę"
+    },
+    {
+     "en": "vacuum/do the vacuuming",
+     "pl": "odkurzać"
+    },
+    {
+     "en": "wax",
+     "pl": "woskować"
+    },
+    {
+     "en": "backwards",
+     "pl": "do tyłu"
+    },
+    {
+     "en": "board",
+     "pl": "plansza"
+    },
+    {
+     "en": "board game",
+     "pl": "gra planszowa"
+    },
+    {
+     "en": "capture",
+     "pl": "zbić"
+    },
+    {
+     "en": "card game",
+     "pl": "gra w karty"
+    },
+    {
+     "en": "chess",
+     "pl": "szachy"
+    },
+    {
+     "en": "clubs",
+     "pl": "trefle"
+    },
+    {
+     "en": "counters/pieces/tokens",
+     "pl": "pionki"
+    },
+    {
+     "en": "crown",
+     "pl": "zrobić „damkę”"
+    },
+    {
+     "en": "cut the deck",
+     "pl": "przełożyć"
+    },
+    {
+     "en": "deck",
+     "pl": "talia"
+    },
+    {
+     "en": "diamonds",
+     "pl": "karo"
+    },
+    {
+     "en": "draughts",
+     "pl": "warcaby"
+    },
+    {
+     "en": "draw",
+     "pl": "remis"
+    },
+    {
+     "en": "forwards",
+     "pl": "do przodu"
+    },
+    {
+     "en": "gambling",
+     "pl": "hazard"
+    },
+    {
+     "en": "hearts",
+     "pl": "kiery"
+    },
+    {
+     "en": "jump",
+     "pl": "przeskoczyć"
+    },
+    {
+     "en": "king",
+     "pl": "damka (w warcabach)"
+    },
+    {
+     "en": "move (n; v)",
+     "pl": "ruch; zrobić ruch prace domowe"
+    },
+    {
+     "en": "rules",
+     "pl": "zasady"
+    },
+    {
+     "en": "roll/throw the dice",
+     "pl": "rzucać kostką"
+    },
+    {
+     "en": "score",
+     "pl": "wynik"
+    },
+    {
+     "en": "shuffle",
+     "pl": "tasować"
+    },
+    {
+     "en": "(someone's) turn",
+     "pl": "(czyjaś) kolejka"
+    },
+    {
+     "en": "spades",
+     "pl": "piki"
+    },
+    {
+     "en": "square",
+     "pl": "pole"
+    },
+    {
+     "en": "suits",
+     "pl": "kolory karciane"
+    },
+    {
+     "en": "tactics",
+     "pl": "taktyka"
+    },
+    {
+     "en": "toss a coin",
+     "pl": "rzucać monetą"
+    }
+   ]
+  },
+  {
+   "deck": "6.1 Diet and healthy living",
+   "items": [
+    {
+     "en": "blood pressure",
+     "pl": "ciśnienie krwi"
+    },
+    {
+     "en": "blood type",
+     "pl": "grupa krwi"
+    },
+    {
+     "en": "dietary regimen",
+     "pl": "reżim dietetyczny"
+    },
+    {
+     "en": "highly processed",
+     "pl": "wysokoprzetworzony"
+    },
+    {
+     "en": "lose weight",
+     "pl": "chudnąć"
+    },
+    {
+     "en": "macrobiotics",
+     "pl": "makrobiotyka"
+    },
+    {
+     "en": "refined",
+     "pl": "rafinowany"
+    },
+    {
+     "en": "start a diet",
+     "pl": "rozpocząć dietę"
+    },
+    {
+     "en": "veganism",
+     "pl": "weganizm"
+    },
+    {
+     "en": "well-balanced diet",
+     "pl": "zrównoważona dieta"
+    },
+    {
+     "en": "bun",
+     "pl": "słodka bułka"
+    },
+    {
+     "en": "corn bread",
+     "pl": "chleb kukurydziany"
+    },
+    {
+     "en": "croissant",
+     "pl": "rogalik"
+    },
+    {
+     "en": "French bread",
+     "pl": "bagietka"
+    },
+    {
+     "en": "piece of toast",
+     "pl": "tost"
+    },
+    {
+     "en": "roll",
+     "pl": "bułka"
+    },
+    {
+     "en": "rolled oats",
+     "pl": "płatki owsiane"
+    },
+    {
+     "en": "rye bread",
+     "pl": "chleb żytni"
+    },
+    {
+     "en": "wholemeal bread",
+     "pl": "chleb razowy"
+    },
+    {
+     "en": "buttermilk",
+     "pl": "maślanka"
+    },
+    {
+     "en": "cottage cheese",
+     "pl": "twarożek wiejski"
+    },
+    {
+     "en": "cream cheese",
+     "pl": "biały serek kanapkowy"
+    },
+    {
+     "en": "curds",
+     "pl": "zsiadłe mleko"
+    },
+    {
+     "en": "free-range eggs",
+     "pl": "jajka od kur z wolnego"
+    },
+    {
+     "en": "goat cheese",
+     "pl": "ser kozi"
+    },
+    {
+     "en": "processed cheese",
+     "pl": "ser topiony"
+    },
+    {
+     "en": "sour cream",
+     "pl": "gęsta śmietana"
+    },
+    {
+     "en": "anchovies",
+     "pl": "anchois"
+    },
+    {
+     "en": "beef",
+     "pl": "wołowina"
+    },
+    {
+     "en": "chicken wings",
+     "pl": "skrzydełka kurczaka"
+    },
+    {
+     "en": "cod",
+     "pl": "dorsz"
+    },
+    {
+     "en": "duck",
+     "pl": "kaczka"
+    },
+    {
+     "en": "eel",
+     "pl": "węgorz"
+    },
+    {
+     "en": "filet",
+     "pl": "filet"
+    },
+    {
+     "en": "goose",
+     "pl": "gęś"
+    },
+    {
+     "en": "haddock",
+     "pl": "łupacz"
+    },
+    {
+     "en": "kidney",
+     "pl": "nerki"
+    },
+    {
+     "en": "lamb",
+     "pl": "jagnięcina"
+    },
+    {
+     "en": "liver",
+     "pl": "wątróbka"
+    },
+    {
+     "en": "lobster",
+     "pl": "homar"
+    },
+    {
+     "en": "loin",
+     "pl": "polędwica"
+    },
+    {
+     "en": "mackerel",
+     "pl": "makrela"
+    },
+    {
+     "en": "meat bacon",
+     "pl": "bekon"
+    },
+    {
+     "en": "mutton",
+     "pl": "baranina"
+    },
+    {
+     "en": "oysters",
+     "pl": "ostrygi"
+    },
+    {
+     "en": "pike",
+     "pl": "szczupak"
+    },
+    {
+     "en": "pork",
+     "pl": "wieprzowina"
+    },
+    {
+     "en": "poultry",
+     "pl": "drób"
+    },
+    {
+     "en": "prawns",
+     "pl": "krewetki"
+    },
+    {
+     "en": "ribs",
+     "pl": "żeberka"
+    },
+    {
+     "en": "salmon",
+     "pl": "łosoś"
+    },
+    {
+     "en": "sardines",
+     "pl": "sardynki"
+    },
+    {
+     "en": "seafood",
+     "pl": "owoce morza"
+    },
+    {
+     "en": "smoked",
+     "pl": "wędzony"
+    },
+    {
+     "en": "sole",
+     "pl": "sola"
+    },
+    {
+     "en": "steak",
+     "pl": "stek"
+    },
+    {
+     "en": "stew",
+     "pl": "gulasz"
+    },
+    {
+     "en": "tripe",
+     "pl": "flaki"
+    },
+    {
+     "en": "trout",
+     "pl": "pstrąg"
+    },
+    {
+     "en": "tuna",
+     "pl": "tuńczyk"
+    },
+    {
+     "en": "turkey",
+     "pl": "indyk"
+    },
+    {
+     "en": "veal",
+     "pl": "cielęcina"
+    },
+    {
+     "en": "venison",
+     "pl": "dziczyzna"
+    },
+    {
+     "en": "almonds",
+     "pl": "migdały"
+    },
+    {
+     "en": "apricot",
+     "pl": "morela"
+    },
+    {
+     "en": "asparagus",
+     "pl": "szparag"
+    },
+    {
+     "en": "aubergine",
+     "pl": "bakłażan"
+    },
+    {
+     "en": "avocado",
+     "pl": "awokado wybiegu"
+    },
+    {
+     "en": "beetroot",
+     "pl": "burak"
+    },
+    {
+     "en": "blackberries",
+     "pl": "jeżyny"
+    },
+    {
+     "en": "blackcurrants",
+     "pl": "czarna porzeczka"
+    },
+    {
+     "en": "broccoli",
+     "pl": "brokuły"
+    },
+    {
+     "en": "Brussels sprouts",
+     "pl": "brukselka"
+    },
+    {
+     "en": "capers",
+     "pl": "kapary"
+    },
+    {
+     "en": "cashew nuts",
+     "pl": "orzechy nerkowca"
+    },
+    {
+     "en": "cauliflower",
+     "pl": "kalafior"
+    },
+    {
+     "en": "celery",
+     "pl": "seler naciowy"
+    },
+    {
+     "en": "chicory",
+     "pl": "cykoria"
+    },
+    {
+     "en": "coconut",
+     "pl": "orzech kokosowy"
+    },
+    {
+     "en": "courgette",
+     "pl": "cukinia"
+    },
+    {
+     "en": "cranberries",
+     "pl": "żurawina"
+    },
+    {
+     "en": "dates",
+     "pl": "daktyle"
+    },
+    {
+     "en": "figs",
+     "pl": "figi"
+    },
+    {
+     "en": "gooseberries",
+     "pl": "agrest"
+    },
+    {
+     "en": "green beans",
+     "pl": "fasolka szparagowa"
+    },
+    {
+     "en": "hazelnuts",
+     "pl": "orzechy laskowe"
+    },
+    {
+     "en": "leek",
+     "pl": "por"
+    },
+    {
+     "en": "sorrel",
+     "pl": "szczaw"
+    },
+    {
+     "en": "spinach",
+     "pl": "szpinak"
+    },
+    {
+     "en": "spring onions",
+     "pl": "dymka"
+    },
+    {
+     "en": "sprouts",
+     "pl": "kiełki"
+    },
+    {
+     "en": "sweetcom",
+     "pl": "kukurydza"
+    },
+    {
+     "en": "tangerine",
+     "pl": "mandarynka"
+    },
+    {
+     "en": "watermelon",
+     "pl": "arbuz"
+    },
+    {
+     "en": "zest",
+     "pl": "otarta skórka"
+    },
+    {
+     "en": "allspice",
+     "pl": "ziele angielskie"
+    },
+    {
+     "en": "basil",
+     "pl": "bazylia"
+    },
+    {
+     "en": "bay leaf",
+     "pl": "liść laurowy"
+    },
+    {
+     "en": "chives",
+     "pl": "szczypiorek"
+    },
+    {
+     "en": "cinnamon",
+     "pl": "cynamon"
+    },
+    {
+     "en": "clove (of garlic)",
+     "pl": "ząbek (czosnku)"
+    },
+    {
+     "en": "cloves",
+     "pl": "goździki"
+    },
+    {
+     "en": "ginger",
+     "pl": "imbir"
+    },
+    {
+     "en": "lettuce",
+     "pl": "sałata"
+    },
+    {
+     "en": "herb",
+     "pl": "zioło"
+    },
+    {
+     "en": "marrow",
+     "pl": "kabaczek"
+    },
+    {
+     "en": "horseradish",
+     "pl": "chrzan"
+    },
+    {
+     "en": "melon",
+     "pl": "melon"
+    },
+    {
+     "en": "lemon balm",
+     "pl": "melisa"
+    },
+    {
+     "en": "peanuts",
+     "pl": "orzeszki ziemne"
+    },
+    {
+     "en": "marjoram",
+     "pl": "majeranek"
+    },
+    {
+     "en": "peas",
+     "pl": "groszek"
+    },
+    {
+     "en": "mixed spice",
+     "pl": "przyprawa do pierników"
+    },
+    {
+     "en": "pepper",
+     "pl": "papryka"
+    },
+    {
+     "en": "nutmeg",
+     "pl": "gałka muszkatołowa"
+    },
+    {
+     "en": "pineapple",
+     "pl": "ananas"
+    },
+    {
+     "en": "parsley",
+     "pl": "pietruszka"
+    },
+    {
+     "en": "prune",
+     "pl": "suszona śliwka"
+    },
+    {
+     "en": "peppermint",
+     "pl": "mięta"
+    },
+    {
+     "en": "pumpkin",
+     "pl": "dynia"
+    },
+    {
+     "en": "spice",
+     "pl": "przyprawa"
+    },
+    {
+     "en": "radish",
+     "pl": "rzodkiewka"
+    },
+    {
+     "en": "tarragon",
+     "pl": "estragon"
+    },
+    {
+     "en": "rhubarb",
+     "pl": "rabarbar"
+    },
+    {
+     "en": "thyme",
+     "pl": "tymianek"
+    },
+    {
+     "en": "rocket leaf",
+     "pl": "rukola"
+    },
+    {
+     "en": "vanilla essence",
+     "pl": "aromat waniliowy"
+    },
+    {
+     "en": "vinegar",
+     "pl": "ocet"
+    },
+    {
+     "en": "apple crumple",
+     "pl": "jabłka z kruszonką"
+    },
+    {
+     "en": "apple pie",
+     "pl": "szarlotka"
+    },
+    {
+     "en": "confectionery",
+     "pl": "słodycze, wyroby cukiernicze"
+    },
+    {
+     "en": "cordial",
+     "pl": "syrop"
+    },
+    {
+     "en": "doughnut",
+     "pl": "pączek"
+    },
+    {
+     "en": "(fruit) jelly",
+     "pl": "galaretka"
+    },
+    {
+     "en": "gingerbread",
+     "pl": "pierniczki"
+    },
+    {
+     "en": "milkshake",
+     "pl": "koktajl mleczny"
+    },
+    {
+     "en": "muffin",
+     "pl": "mufinka"
+    },
+    {
+     "en": "port",
+     "pl": "porto"
+    },
+    {
+     "en": "refined sugar",
+     "pl": "cukier rafinowany"
+    },
+    {
+     "en": "shortbread",
+     "pl": "kruche ciastka maślane"
+    },
+    {
+     "en": "soft drinks",
+     "pl": "napoje bezalkoholowe"
+    },
+    {
+     "en": "sponge cake",
+     "pl": "biszkopt"
+    }
+   ]
+  },
+  {
+   "deck": "6.2 English food",
+   "items": [
+    {
+     "en": "black pudding",
+     "pl": "kaszanka"
+    },
+    {
+     "en": "curry",
+     "pl": "curry"
+    },
+    {
+     "en": "custard",
+     "pl": "sos waniliowy"
+    },
+    {
+     "en": "fish and chips",
+     "pl": "ryba z frytkami"
+    },
+    {
+     "en": "gravy",
+     "pl": "sos"
+    },
+    {
+     "en": "lemon tart",
+     "pl": "tarta cytrynowa"
+    },
+    {
+     "en": "mushy peas",
+     "pl": "purée z groszku"
+    },
+    {
+     "en": "rhubarb crumble",
+     "pl": "rabarbar zapieczony"
+    },
+    {
+     "en": "spring rolls",
+     "pl": "sajgonki"
+    },
+    {
+     "en": "Sunday roast",
+     "pl": "obiad niedzielny"
+    },
+    {
+     "en": "takeaway food",
+     "pl": "jedzenie na wynos"
+    },
+    {
+     "en": "toad in the hole",
+     "pl": "kiełbaski zapieczone w cieście"
+    },
+    {
+     "en": "Yorkshire pudding",
+     "pl": "Yorkshire pudding"
+    },
+    {
+     "en": "add",
+     "pl": "dodać"
+    },
+    {
+     "en": "bake",
+     "pl": "piec (chleb, ciasto)"
+    },
+    {
+     "en": "baking powder",
+     "pl": "proszek do pieczenia"
+    },
+    {
+     "en": "barbecue",
+     "pl": "grillować"
+    },
+    {
+     "en": "batter",
+     "pl": "ciasto (naleśnikowe)"
+    },
+    {
+     "en": "bland",
+     "pl": "bez smaku"
+    },
+    {
+     "en": "blind bake",
+     "pl": "podpiekać (np. kruchy spód"
+    },
+    {
+     "en": "bowl",
+     "pl": "miska"
+    },
+    {
+     "en": "brew",
+     "pl": "zaparzać (herbatę)"
+    },
+    {
+     "en": "cake/baking tin",
+     "pl": "forma do ciasta"
+    },
+    {
+     "en": "caster sugar",
+     "pl": "drobny cukier do pieczenia"
+    },
+    {
+     "en": "chop up",
+     "pl": "siekać"
+    },
+    {
+     "en": "cool",
+     "pl": "schładzać"
+    },
+    {
+     "en": "deep-fry",
+     "pl": "smażyć w głębokim tłuszczu"
+    },
+    {
+     "en": "dice",
+     "pl": "kroić w kostkę"
+    },
+    {
+     "en": "dough",
+     "pl": "ciasto (zagniatane)"
+    },
+    {
+     "en": "drain",
+     "pl": "odcedzać"
+    },
+    {
+     "en": "flavour",
+     "pl": "doprawiać do smaku"
+    },
+    {
+     "en": "fry",
+     "pl": "smażyć"
+    },
+    {
+     "en": "garnish (v; n)",
+     "pl": "przybrać: przybranie"
+    },
+    {
+     "en": "grate",
+     "pl": "ścierać (ser)"
+    },
+    {
+     "en": "grater",
+     "pl": "tarka"
+    },
+    {
+     "en": "grease",
+     "pl": "natłuścić"
+    },
+    {
+     "en": "grind",
+     "pl": "zemleć"
+    },
+    {
+     "en": "heat",
+     "pl": "podgrzewać"
+    },
+    {
+     "en": "icing sugar",
+     "pl": "cukier puder"
+    },
+    {
+     "en": "ingredient",
+     "pl": "składnik"
+    },
+    {
+     "en": "knead",
+     "pl": "wyrabiać (ciasto)"
+    },
+    {
+     "en": "line",
+     "pl": "wyłożyć (np. formę papierem do pieczenia)"
+    },
+    {
+     "en": "mash",
+     "pl": "tłuc (ziemniaki) z kruszonką"
+    },
+    {
+     "en": "melt",
+     "pl": "topić"
+    },
+    {
+     "en": "mix",
+     "pl": "mieszać (składniki ze sobą)"
+    },
+    {
+     "en": "mixture",
+     "pl": "mieszanka, masa z pieczenią, ziemniakami i warzywami"
+    },
+    {
+     "en": "overcook",
+     "pl": "rozgotować"
+    },
+    {
+     "en": "pastry",
+     "pl": "ciasto (wałkowane)"
+    },
+    {
+     "en": "peel",
+     "pl": "obierać"
+    },
+    {
+     "en": "pickle",
+     "pl": "marynować"
+    },
+    {
+     "en": "poach",
+     "pl": "gotować w wodzie"
+    },
+    {
+     "en": "pour",
+     "pl": "nalewać"
+    },
+    {
+     "en": "preheat the oven",
+     "pl": "nagrzać piekarnik"
+    },
+    {
+     "en": "raw",
+     "pl": "surowy"
+    },
+    {
+     "en": "roast",
+     "pl": "piec (mięso)"
+    },
+    {
+     "en": "sautć",
+     "pl": "smażyć"
+    },
+    {
+     "en": "season",
+     "pl": "doprawić"
+    },
+    {
+     "en": "self-raising flour",
+     "pl": "mąka z proszkiem do pieczenia"
+    },
+    {
+     "en": "serve",
+     "pl": "podawać do ciasta lub tarty)"
+    },
+    {
+     "en": "set",
+     "pl": "zastygać"
+    },
+    {
+     "en": "sieve",
+     "pl": "przesiewać"
+    },
+    {
+     "en": "simmer",
+     "pl": "gotować wolno"
+    },
+    {
+     "en": "slice",
+     "pl": "kroić na plastry"
+    },
+    {
+     "en": "sprinkle",
+     "pl": "posypać, skropić"
+    },
+    {
+     "en": "squeeze",
+     "pl": "wyciskać"
+    },
+    {
+     "en": "steam",
+     "pl": "gotować na parze"
+    },
+    {
+     "en": "stir (in)",
+     "pl": "(w)mieszać"
+    },
+    {
+     "en": "stir-fry",
+     "pl": "podsmażać, intensywnie mieszając"
+    },
+    {
+     "en": "stuff",
+     "pl": "faszerować"
+    },
+    {
+     "en": "sweeten",
+     "pl": "słodzić"
+    },
+    {
+     "en": "undercook",
+     "pl": "nie dogotować"
+    },
+    {
+     "en": "yeast",
+     "pl": "drożdże"
+    },
+    {
+     "en": "whip",
+     "pl": "ubijać (śmietanę)"
+    },
+    {
+     "en": "whisk/beat",
+     "pl": "ubijać (jajka, pianę)"
+    }
+   ]
+  },
+  {
+   "deck": "7.1 Customer complaints",
+   "items": [
+    {
+     "en": "bar code",
+     "pl": "kod kreskowy"
+    },
+    {
+     "en": "bargain",
+     "pl": "okazja"
+    },
+    {
+     "en": "bulk",
+     "pl": "hurt"
+    },
+    {
+     "en": "cash desk/checkout",
+     "pl": "kasa"
+    },
+    {
+     "en": "changing room",
+     "pl": "przymierzalnia"
+    },
+    {
+     "en": "competitive prices",
+     "pl": "konkurencyjne ceny"
+    },
+    {
+     "en": "counter",
+     "pl": "lada"
+    },
+    {
+     "en": "customer",
+     "pl": "klient/ka"
+    },
+    {
+     "en": "discount",
+     "pl": "zniżka"
+    },
+    {
+     "en": "ask for/give/offer a refund",
+     "pl": "poprosić o/ dać/zaproponować zwrot pieniędzy"
+    },
+    {
+     "en": "goods",
+     "pl": "towary"
+    },
+    {
+     "en": "haggle/bargain",
+     "pl": "targować się"
+    },
+    {
+     "en": "offer",
+     "pl": "promocja"
+    },
+    {
+     "en": "pay in cash",
+     "pl": "płacić gotówką"
+    },
+    {
+     "en": "quality",
+     "pl": "jakość"
+    },
+    {
+     "en": "receipt",
+     "pl": "paragon"
+    },
+    {
+     "en": "reduce prices",
+     "pl": "obniżać ceny"
+    },
+    {
+     "en": "sale",
+     "pl": "wyprzedaż"
+    },
+    {
+     "en": "scanner",
+     "pl": "czytnik"
+    },
+    {
+     "en": "trolley",
+     "pl": "wózek na zakupy"
+    },
+    {
+     "en": "try on",
+     "pl": "przymierzać"
+    },
+    {
+     "en": "wrap",
+     "pl": "pakować"
+    },
+    {
+     "en": "apologize",
+     "pl": "przeprosić"
+    },
+    {
+     "en": "apology",
+     "pl": "przeprosiny"
+    },
+    {
+     "en": "benefits",
+     "pl": "korzyści"
+    },
+    {
+     "en": "brand/make",
+     "pl": "marka"
+    },
+    {
+     "en": "broken",
+     "pl": "zepsuty"
+    },
+    {
+     "en": "deal with",
+     "pl": "zajmować się"
+    },
+    {
+     "en": "defective",
+     "pl": "źle działający"
+    },
+    {
+     "en": "deliver",
+     "pl": "dostarczać"
+    },
+    {
+     "en": "dissatisfaction",
+     "pl": "niezadowolenie"
+    },
+    {
+     "en": "exchange",
+     "pl": "wymienić"
+    },
+    {
+     "en": "file a complaint",
+     "pl": "złożyć skargę"
+    },
+    {
+     "en": "fix",
+     "pl": "naprawić"
+    },
+    {
+     "en": "give the money back",
+     "pl": "zwrócić pienią:"
+    },
+    {
+     "en": "ignore",
+     "pl": "ignorować"
+    },
+    {
+     "en": "install",
+     "pl": "instalować"
+    },
+    {
+     "en": "lawsuit",
+     "pl": "proces sądowy"
+    },
+    {
+     "en": "leak",
+     "pl": "przeciekać"
+    },
+    {
+     "en": "legal problems",
+     "pl": "problemy prawne"
+    },
+    {
+     "en": "letter of complaint",
+     "pl": "skarga na piśmie"
+    },
+    {
+     "en": "negative feedback",
+     "pl": "negatywny odbić"
+    },
+    {
+     "en": "offer a solution",
+     "pl": "zaoferować rozwiaze"
+    },
+    {
+     "en": "(partial) refund",
+     "pl": "(częściowy) zwrot pieniędzy"
+    },
+    {
+     "en": "percentage",
+     "pl": "procent"
+    },
+    {
+     "en": "poor service",
+     "pl": "niska jakość obsługi"
+    },
+    {
+     "en": "prosper",
+     "pl": "prosperować"
+    },
+    {
+     "en": "purchase",
+     "pl": "zakupić"
+    },
+    {
+     "en": "reduced price",
+     "pl": "obniżona cena"
+    },
+    {
+     "en": "repair",
+     "pl": "naprawiać"
+    },
+    {
+     "en": "replacement",
+     "pl": "wymiana; towar na wymianę"
+    },
+    {
+     "en": "reputation",
+     "pl": "reputacja"
+    },
+    {
+     "en": "resolve a problem",
+     "pl": "rozwiązać proble!"
+    },
+    {
+     "en": "retain the customer",
+     "pl": "zachować klient"
+    },
+    {
+     "en": "scratches",
+     "pl": "zadrapania"
+    }
+   ]
+  },
+  {
+   "deck": "7.2 Insurance solutions",
+   "items": [
+    {
+     "en": "afford",
+     "pl": "pozwolić sobie na coś (finansowo)"
+    },
+    {
+     "en": "affordable",
+     "pl": "przystępny (o cenie)"
+    },
+    {
+     "en": "ATM/cashpoint/cash machine",
+     "pl": "bankomat"
+    },
+    {
+     "en": "balance",
+     "pl": "saldo"
+    },
+    {
+     "en": "bank/credit/charge card",
+     "pl": "karta debetowa/ kredytowa/obciazeniowa"
+    },
+    {
+     "en": "bank statement",
+     "pl": "wyciąg z konta"
+    },
+    {
+     "en": "be in debt",
+     "pl": "być zadłużonym"
+    },
+    {
+     "en": "benefits",
+     "pl": "korzyści"
+    },
+    {
+     "en": "bills",
+     "pl": "rachunki"
+    },
+    {
+     "en": "business account",
+     "pl": "konto firmowe"
+    },
+    {
+     "en": "cover",
+     "pl": "pokrywać"
+    },
+    {
+     "en": "current account",
+     "pl": "konto bieżące"
+    },
+    {
+     "en": "debt",
+     "pl": "dług"
+    },
+    {
+     "en": "deposit (v; n)",
+     "pl": "wpłacić; lokata"
+    },
+    {
+     "en": "fees/charges",
+     "pl": "opłaty"
+    },
+    {
+     "en": "financial adviser",
+     "pl": "doradca finansowy"
+    },
+    {
+     "en": "financial commitment",
+     "pl": "zobowiązanie finansowe"
+    },
+    {
+     "en": "fixed interest rate",
+     "pl": "oprocentowanie stałe"
+    },
+    {
+     "en": "flexible",
+     "pl": "swobodny"
+    },
+    {
+     "en": "free of charge",
+     "pl": "bez opłat"
+    },
+    {
+     "en": "full cover",
+     "pl": "pełne pokrycie"
+    },
+    {
+     "en": "fund",
+     "pl": "fundusz"
+    },
+    {
+     "en": "gross income",
+     "pl": "dochód brutto"
+    },
+    {
+     "en": "income",
+     "pl": "dochód"
+    },
+    {
+     "en": "instalment",
+     "pl": "rata"
+    },
+    {
+     "en": "insurance",
+     "pl": "ubezpieczenie"
+    },
+    {
+     "en": "interest",
+     "pl": "odsetki"
+    },
+    {
+     "en": "invest",
+     "pl": "inwestować"
+    },
+    {
+     "en": "investment",
+     "pl": "inwestycja"
+    },
+    {
+     "en": "life insurance",
+     "pl": "ubezpieczenie na życie"
+    },
+    {
+     "en": "meet the requirements of something",
+     "pl": "spełnić wymagania czegoś"
+    },
+    {
+     "en": "mortgage",
+     "pl": "hipoteka"
+    },
+    {
+     "en": "net income",
+     "pl": "dochód netto"
+    },
+    {
+     "en": "operating fee",
+     "pl": "opłata za obsługę"
+    },
+    {
+     "en": "overdraft",
+     "pl": "kredyt odnawialny w koncie"
+    },
+    {
+     "en": "payment",
+     "pl": "wpłata, opłata"
+    },
+    {
+     "en": "pension",
+     "pl": "emerytura"
+    },
+    {
+     "en": "personal account",
+     "pl": "konto osobiste"
+    },
+    {
+     "en": "premium",
+     "pl": "składka"
+    },
+    {
+     "en": "retirement plan",
+     "pl": "plan emerytalny"
+    },
+    {
+     "en": "savings",
+     "pl": "oszczędności"
+    },
+    {
+     "en": "savings account",
+     "pl": "konto oszczędnościowe"
+    },
+    {
+     "en": "taxes",
+     "pl": "podatki"
+    },
+    {
+     "en": "terms/conditions",
+     "pl": "warunki"
+    },
+    {
+     "en": "transfer",
+     "pl": "przelew"
+    },
+    {
+     "en": "variable interest rate",
+     "pl": "oprocentowanie zmienne"
+    },
+    {
+     "en": "withdraw",
+     "pl": "wypłacić"
+    }
+   ]
+  },
+  {
+   "deck": "8.1 Explore the southwest of England",
+   "items": [
+    {
+     "en": "accommodation",
+     "pl": "zakwaterowanie"
+    },
+    {
+     "en": "admission price",
+     "pl": "cena za wstęp"
+    },
+    {
+     "en": "amazing",
+     "pl": "niesamowity"
+    },
+    {
+     "en": "attractions",
+     "pl": "atrakcje"
+    },
+    {
+     "en": "beach",
+     "pl": "plaża"
+    },
+    {
+     "en": "boast",
+     "pl": "szczycić się"
+    },
+    {
+     "en": "cliff",
+     "pl": "urwisko"
+    },
+    {
+     "en": "coastal",
+     "pl": "przybrzeżny"
+    },
+    {
+     "en": "coastline",
+     "pl": "wybrzeże"
+    },
+    {
+     "en": "cobbled streets",
+     "pl": "kocie łby"
+    },
+    {
+     "en": "countryside",
+     "pl": "wieś"
+    },
+    {
+     "en": "event",
+     "pl": "wydarzenie"
+    },
+    {
+     "en": "features",
+     "pl": "cechy"
+    },
+    {
+     "en": "fishing village",
+     "pl": "wioska rybacka"
+    },
+    {
+     "en": "fountain",
+     "pl": "fontanna"
+    },
+    {
+     "en": "gift shop",
+     "pl": "sklepik z pamiątkami"
+    },
+    {
+     "en": "harbour",
+     "pl": "port"
+    },
+    {
+     "en": "insight",
+     "pl": "wgląd"
+    },
+    {
+     "en": "landmark",
+     "pl": "zabytek, ciekawe miejsce"
+    },
+    {
+     "en": "maritime",
+     "pl": "morski"
+    },
+    {
+     "en": "medieval",
+     "pl": "średniowieczny"
+    },
+    {
+     "en": "monument",
+     "pl": "pomnik"
+    },
+    {
+     "en": "national park",
+     "pl": "park narodowy"
+    },
+    {
+     "en": "nightlife",
+     "pl": "życie nocne"
+    },
+    {
+     "en": "panoramic view",
+     "pl": "widok panoramiczny"
+    },
+    {
+     "en": "path",
+     "pl": "ścieżka"
+    },
+    {
+     "en": "picturesque",
+     "pl": "malowniczy"
+    },
+    {
+     "en": "pool",
+     "pl": "basen"
+    },
+    {
+     "en": "prehistoric",
+     "pl": "prehistoryczny"
+    },
+    {
+     "en": "resort",
+     "pl": "kurort"
+    },
+    {
+     "en": "Roman remains",
+     "pl": "pozostałości rzymskie"
+    },
+    {
+     "en": "sandy",
+     "pl": "piaszczysty"
+    },
+    {
+     "en": "scenery",
+     "pl": "sceneria"
+    },
+    {
+     "en": "spectacular",
+     "pl": "spektakularny"
+    },
+    {
+     "en": "splendour",
+     "pl": "splendor. przepych"
+    },
+    {
+     "en": "steaming",
+     "pl": "parujący"
+    },
+    {
+     "en": "stone pavement",
+     "pl": "chodnik z kamieni"
+    },
+    {
+     "en": "stunning",
+     "pl": "oszałamiający"
+    },
+    {
+     "en": "temple",
+     "pl": "świątynia"
+    },
+    {
+     "en": "thatched roof",
+     "pl": "dach kryty słomą"
+    },
+    {
+     "en": "themed",
+     "pl": "tematyczny"
+    },
+    {
+     "en": "travel information",
+     "pl": "informacja dla podróżnych"
+    },
+    {
+     "en": "unique",
+     "pl": "unikalny"
+    },
+    {
+     "en": "wonderful",
+     "pl": "cudowny"
+    }
+   ]
+  },
+  {
+   "deck": "8.2 Transport and accidents",
+   "items": [
+    {
+     "en": "airliner",
+     "pl": "samolot rejsowy"
+    },
+    {
+     "en": "all-terrain vehicle (ATV)",
+     "pl": "quad"
+    },
+    {
+     "en": "camper",
+     "pl": "samochód kempingowy"
+    },
+    {
+     "en": "caravan",
+     "pl": "przyczepa kempingowa"
+    },
+    {
+     "en": "coach",
+     "pl": "autokar"
+    },
+    {
+     "en": "cruise liner",
+     "pl": "statek pasażerski"
+    },
+    {
+     "en": "digger",
+     "pl": "koparka"
+    },
+    {
+     "en": "dustcart",
+     "pl": "śmieciarka"
+    },
+    {
+     "en": "ferry",
+     "pl": "prom"
+    },
+    {
+     "en": "hearse",
+     "pl": "karawan"
+    },
+    {
+     "en": "jet",
+     "pl": "odrzutowiec"
+    },
+    {
+     "en": "lorry",
+     "pl": "ciężarówka"
+    },
+    {
+     "en": "minibus",
+     "pl": "mikrobus"
+    },
+    {
+     "en": "moped",
+     "pl": "motorower"
+    },
+    {
+     "en": "motorboat",
+     "pl": "motorówka"
+    },
+    {
+     "en": "ocean liner",
+     "pl": "transatlantyk"
+    },
+    {
+     "en": "paddle boat",
+     "pl": "rower wodny"
+    },
+    {
+     "en": "snowplough",
+     "pl": "pług śnieżny"
+    },
+    {
+     "en": "steamship",
+     "pl": "parowiec"
+    },
+    {
+     "en": "tow truck",
+     "pl": "holownik"
+    },
+    {
+     "en": "van",
+     "pl": "półciężarówka"
+    },
+    {
+     "en": "yacht",
+     "pl": "jacht"
+    },
+    {
+     "en": "accelerate",
+     "pl": "przyspieszać"
+    },
+    {
+     "en": "beep a horn",
+     "pl": "nacisnąć klakson"
+    },
+    {
+     "en": "brake",
+     "pl": "hamulec/hamować"
+    },
+    {
+     "en": "bumps",
+     "pl": "wyboje"
+    },
+    {
+     "en": "bus lane",
+     "pl": "pas dla autobusów"
+    },
+    {
+     "en": "bypass",
+     "pl": "objazd, obwodnica"
+    },
+    {
+     "en": "car park",
+     "pl": "parking"
+    },
+    {
+     "en": "change gear",
+     "pl": "zmienić bieg"
+    },
+    {
+     "en": "crash",
+     "pl": "rozbić, stłuczka"
+    },
+    {
+     "en": "crossroads",
+     "pl": "skrzyżowanie"
+    },
+    {
+     "en": "dead end",
+     "pl": "ślepa uliczka"
+    },
+    {
+     "en": "ditch",
+     "pl": "rów"
+    },
+    {
+     "en": "exit",
+     "pl": "zjazd (z autostrady)"
+    },
+    {
+     "en": "fasten seat belt",
+     "pl": "zapiąć pasy"
+    },
+    {
+     "en": "fill up",
+     "pl": "zatankować do pełna"
+    },
+    {
+     "en": "fine",
+     "pl": "dać mandat"
+    },
+    {
+     "en": "flyover",
+     "pl": "wiadukt"
+    },
+    {
+     "en": "get stuck in a traffic jam",
+     "pl": "utknąć w korku"
+    },
+    {
+     "en": "go through red lights",
+     "pl": "przejechać na czerwonym świetle"
+    },
+    {
+     "en": "indicate",
+     "pl": "włączyć kierunkowskaz"
+    },
+    {
+     "en": "junction",
+     "pl": "skrzyżowanie"
+    },
+    {
+     "en": "kerb",
+     "pl": "krawężnik"
+    },
+    {
+     "en": "motorcyclist",
+     "pl": "motocyklista/ka"
+    },
+    {
+     "en": "motorway",
+     "pl": "autostrada"
+    },
+    {
+     "en": "no entry sign",
+     "pl": "znak zakazu wjazdu"
+    },
+    {
+     "en": "one-way street",
+     "pl": "ulica jednokierunkowa"
+    },
+    {
+     "en": "overtake",
+     "pl": "wyprzedzić"
+    },
+    {
+     "en": "pavement",
+     "pl": "chodnik"
+    },
+    {
+     "en": "pedestrian",
+     "pl": "pieszy"
+    },
+    {
+     "en": "pull over",
+     "pl": "zjechać na pobocze"
+    },
+    {
+     "en": "puncture/flat tyre",
+     "pl": "przebita opona"
+    },
+    {
+     "en": "reverse gear",
+     "pl": "bieg wsteczny"
+    },
+    {
+     "en": "road/street signs",
+     "pl": "znaki drogowe"
+    },
+    {
+     "en": "road works",
+     "pl": "roboty drogowe"
+    },
+    {
+     "en": "roundabout",
+     "pl": "rondo"
+    },
+    {
+     "en": "run into somebody",
+     "pl": "wjechać na kogoś"
+    },
+    {
+     "en": "skid",
+     "pl": "wpaść w poślizg"
+    },
+    {
+     "en": "slippery road",
+     "pl": "śliska jezdnia"
+    },
+    {
+     "en": "somersault",
+     "pl": "przekoziołkować"
+    },
+    {
+     "en": "spare tyre",
+     "pl": "koło zapasowe"
+    },
+    {
+     "en": "speed bump",
+     "pl": "próg zwalniający"
+    },
+    {
+     "en": "speed limit",
+     "pl": "dozwolona prędkość"
+    },
+    {
+     "en": "start the engine",
+     "pl": "uruchomić silnik"
+    },
+    {
+     "en": "swerve",
+     "pl": "gwałtownie skręcić"
+    },
+    {
+     "en": "tow",
+     "pl": "holować"
+    },
+    {
+     "en": "traffic congestion",
+     "pl": "korek"
+    },
+    {
+     "en": "traffic island",
+     "pl": "wysepka"
+    },
+    {
+     "en": "traffic lights",
+     "pl": "światła"
+    },
+    {
+     "en": "tunnel",
+     "pl": "tunel"
+    },
+    {
+     "en": "underpass",
+     "pl": "przejście podziemne"
+    },
+    {
+     "en": "warning triangle",
+     "pl": "trójkąt ostrzegawczy"
+    },
+    {
+     "en": "wheel",
+     "pl": "koło"
+    },
+    {
+     "en": "zebra crossing",
+     "pl": "przejście dla pieszych"
+    }
+   ]
+  },
+  {
+   "deck": "9.1 Pulitzer prize winners",
+   "items": [
+    {
+     "en": "achievement",
+     "pl": "osiągnięcie"
+    },
+    {
+     "en": "author",
+     "pl": "autor/ka"
+    },
+    {
+     "en": "autobiography",
+     "pl": "autobiografia"
+    },
+    {
+     "en": "award",
+     "pl": "nagroda"
+    },
+    {
+     "en": "bestselling",
+     "pl": "bestsellerowy"
+    },
+    {
+     "en": "biography",
+     "pl": "biografia"
+    },
+    {
+     "en": "blank verse",
+     "pl": "biały wiersz"
+    },
+    {
+     "en": "blockbuster hit",
+     "pl": "szlagier"
+    },
+    {
+     "en": "breaking news",
+     "pl": "wiadomość z ostatniej chwili"
+    },
+    {
+     "en": "cartoon",
+     "pl": "komiks"
+    },
+    {
+     "en": "classic",
+     "pl": "klasyka"
+    },
+    {
+     "en": "climax",
+     "pl": "punkt kulminacyjny"
+    },
+    {
+     "en": "collection",
+     "pl": "zbiór"
+    },
+    {
+     "en": "criticism",
+     "pl": "krytyka"
+    },
+    {
+     "en": "depict",
+     "pl": "opisywać"
+    },
+    {
+     "en": "detective story",
+     "pl": "kryminał"
+    },
+    {
+     "en": "dialogue",
+     "pl": "dialog"
+    },
+    {
+     "en": "drama",
+     "pl": "dramat"
+    },
+    {
+     "en": "epic",
+     "pl": "epika"
+    },
+    {
+     "en": "essay",
+     "pl": "esej"
+    },
+    {
+     "en": "fairy tale",
+     "pl": "bajka"
+    },
+    {
+     "en": "fiction",
+     "pl": "literatura piękna"
+    },
+    {
+     "en": "film adaptation",
+     "pl": "adaptacja filmowa"
+    },
+    {
+     "en": "genre",
+     "pl": "gatunek literacki"
+    },
+    {
+     "en": "gripping",
+     "pl": "wciągający"
+    },
+    {
+     "en": "headline",
+     "pl": "nagłówek"
+    },
+    {
+     "en": "international affairs",
+     "pl": "sprawy międzynarodowe"
+    },
+    {
+     "en": "journal",
+     "pl": "dziennik"
+    },
+    {
+     "en": "journalism",
+     "pl": "dziennikarstwo"
+    },
+    {
+     "en": "literary critic",
+     "pl": "krytyk/czka literacki/a"
+    },
+    {
+     "en": "local newspaper",
+     "pl": "gazeta lokalna"
+    },
+    {
+     "en": "manuscript",
+     "pl": "manuskrypt"
+    },
+    {
+     "en": "mythology",
+     "pl": "mitologia"
+    },
+    {
+     "en": "national affairs",
+     "pl": "wiadomości z kraju"
+    },
+    {
+     "en": "Nobel Prize",
+     "pl": "Nagroda Nobla"
+    },
+    {
+     "en": "non-fiction",
+     "pl": "literatura faktu"
+    },
+    {
+     "en": "novel",
+     "pl": "powieść"
+    },
+    {
+     "en": "ode",
+     "pl": "oda"
+    },
+    {
+     "en": "play",
+     "pl": "sztuka teatralna"
+    },
+    {
+     "en": "plot",
+     "pl": "fabuła"
+    },
+    {
+     "en": "poem",
+     "pl": "wiersz"
+    },
+    {
+     "en": "poetry",
+     "pl": "poezja"
+    },
+    {
+     "en": "premiere",
+     "pl": "premiera"
+    },
+    {
+     "en": "prolific",
+     "pl": "płodny"
+    },
+    {
+     "en": "prose",
+     "pl": "proza"
+    },
+    {
+     "en": "protagonist",
+     "pl": "protagonista. bohater"
+    },
+    {
+     "en": "publish",
+     "pl": "opublikować"
+    },
+    {
+     "en": "publisher",
+     "pl": "wydawca"
+    },
+    {
+     "en": "quality newspaper",
+     "pl": "poważna gazeta"
+    },
+    {
+     "en": "reporter",
+     "pl": "reporter/ka"
+    },
+    {
+     "en": "review",
+     "pl": "recenzja"
+    },
+    {
+     "en": "rhyme",
+     "pl": "rym"
+    },
+    {
+     "en": "short story",
+     "pl": "opowiadanie"
+    },
+    {
+     "en": "tabloids",
+     "pl": "prasa brukowa"
+    },
+    {
+     "en": "writing style",
+     "pl": "styl pisarski"
+    }
+   ]
+  },
+  {
+   "deck": "9.2 A week in London",
+   "items": [
+    {
+     "en": "akt",
+     "pl": "ak odunit and"
+    },
+    {
+     "en": "adaptation",
+     "pl": "adaptacja z skills, is not ‘He"
+    },
+    {
+     "en": "audience",
+     "pl": "widownia of soft sofas"
+    },
+    {
+     "en": "backstage",
+     "pl": "kulisy"
+    },
+    {
+     "en": "be commercially successful",
+     "pl": "odnieść sukces komercyjny"
+    },
+    {
+     "en": "blockbuster",
+     "pl": "szlagier"
+    },
+    {
+     "en": "brand-new story",
+     "pl": "zupełnie nowa historia ly praised at"
+    },
+    {
+     "en": "cast",
+     "pl": "obsada performance."
+    },
+    {
+     "en": "celebrated",
+     "pl": "znany or free!"
+    },
+    {
+     "en": "complex",
+     "pl": "złożony"
+    },
+    {
+     "en": "complexity",
+     "pl": "złożoność"
+    },
+    {
+     "en": "convey",
+     "pl": "pokazywać"
+    },
+    {
+     "en": "costume",
+     "pl": "kostium"
+    },
+    {
+     "en": "drawing",
+     "pl": "rysunek her j \"Ra ="
+    },
+    {
+     "en": "entertainment",
+     "pl": "rozrywka r bolikciańs"
+    },
+    {
+     "en": "exhibition",
+     "pl": "wystawa niź."
+    },
+    {
+     "en": "feature film",
+     "pl": "film fabularny"
+    },
+    {
+     "en": "feminist",
+     "pl": "feministyczny"
+    },
+    {
+     "en": "Gothic",
+     "pl": "gotycki"
+    },
+    {
+     "en": "influential",
+     "pl": "wpływowy"
+    },
+    {
+     "en": "inspiration",
+     "pl": "inspiracja y producers."
+    },
+    {
+     "en": "interval",
+     "pl": "antrakt"
+    },
+    {
+     "en": "masterpiece",
+     "pl": "arcydzieło"
+    },
+    {
+     "en": "painting",
+     "pl": "malarstwo: obraz"
+    },
+    {
+     "en": "performance",
+     "pl": "przedstawienie"
+    },
+    {
+     "en": "plot",
+     "pl": "fabuła"
+    },
+    {
+     "en": "portrait",
+     "pl": "portret"
+    },
+    {
+     "en": "portray",
+     "pl": "portretować"
+    },
+    {
+     "en": "prequel",
+     "pl": "następna część filmu z akcją chronologicznie wcześniejszą"
+    },
+    {
+     "en": "production",
+     "pl": "produkcja"
+    },
+    {
+     "en": "prompter",
+     "pl": "sufler"
+    },
+    {
+     "en": "props",
+     "pl": "rekwizyty"
+    },
+    {
+     "en": "record",
+     "pl": "płyta"
+    },
+    {
+     "en": "rehearsal",
+     "pl": "próba"
+    },
+    {
+     "en": "richness",
+     "pl": "bogactwo"
+    },
+    {
+     "en": "scenery",
+     "pl": "sceneria"
+    },
+    {
+     "en": "self-portrait",
+     "pl": "autoportret"
+    },
+    {
+     "en": "sequel",
+     "pl": "kontynuacja"
+    },
+    {
+     "en": "sound effects",
+     "pl": "efekty dźwiękowe"
+    },
+    {
+     "en": "stage",
+     "pl": "scena"
+    },
+    {
+     "en": "the film features",
+     "pl": "w filmie jest __ pokazywany/gra"
+    },
+    {
+     "en": "tribute",
+     "pl": "hołd -"
+    },
+    {
+     "en": "twist",
+     "pl": "zwrot akcji"
+    },
+    {
+     "en": "version",
+     "pl": "wersja"
+    },
+    {
+     "en": "whodunit",
+     "pl": "powieść detektywistyczna"
+    },
+    {
+     "en": "controversial",
+     "pl": "kontrowersyjny"
+    },
+    {
+     "en": "disappointing",
+     "pl": "rozczarowujący"
+    },
+    {
+     "en": "dull",
+     "pl": "nudny"
+    },
+    {
+     "en": "enjoyable",
+     "pl": "przyjemny"
+    },
+    {
+     "en": "funny",
+     "pl": "zabawny"
+    },
+    {
+     "en": "involving",
+     "pl": "wciągający"
+    },
+    {
+     "en": "moving",
+     "pl": "wzruszający"
+    },
+    {
+     "en": "spectacular",
+     "pl": "spektakularny"
+    },
+    {
+     "en": "thought-provoking",
+     "pl": "dający do myślenia"
+    },
+    {
+     "en": "unputdownable (book)",
+     "pl": "wciągająca (książka)"
+    },
+    {
+     "en": "highly praised",
+     "pl": "wysoko oceniony"
+    }
+   ]
+  },
+  {
+   "deck": "10.1 Extreme sports",
+   "items": [
+    {
+     "en": "activity",
+     "pl": "aktywność, zajęcie"
+    },
+    {
+     "en": "adrenaline",
+     "pl": "adrenalina"
+    },
+    {
+     "en": "altitude",
+     "pl": "wysokość"
+    },
+    {
+     "en": "apnea",
+     "pl": "bezdech"
+    },
+    {
+     "en": "barefoot water skiing",
+     "pl": "narciarstwo wodne"
+    },
+    {
+     "en": "BASE jumping",
+     "pl": "BASE jumping"
+    },
+    {
+     "en": "BMX riding",
+     "pl": "BMX"
+    },
+    {
+     "en": "boulder",
+     "pl": "głaz"
+    },
+    {
+     "en": "bouldering",
+     "pl": "wspinaczka bez asekuracji liną"
+    },
+    {
+     "en": "bungee jumping",
+     "pl": "skoki na bungee"
+    },
+    {
+     "en": "caving/potholing",
+     "pl": "alpinizm jaskiniowy"
+    },
+    {
+     "en": "challenge",
+     "pl": "wyzwanie"
+    },
+    {
+     "en": "cliff diving",
+     "pl": "skoki do wody ze skały"
+    },
+    {
+     "en": "coach",
+     "pl": "trener/ka"
+    },
+    {
+     "en": "compete",
+     "pl": "współzawodniczyć"
+    },
+    {
+     "en": "conventional",
+     "pl": "konwencjonalny"
+    },
+    {
+     "en": "endorphins",
+     "pl": "endorfiny"
+    },
+    {
+     "en": "environmental",
+     "pl": "środowiskowy"
+    },
+    {
+     "en": "fear",
+     "pl": "strach"
+    },
+    {
+     "en": "freediving",
+     "pl": "nurkowanie na wstrzymanym oddechu"
+    },
+    {
+     "en": "free solo climbing",
+     "pl": "wspinaczka bez asekuracji"
+    },
+    {
+     "en": "gliding",
+     "pl": "szybownictwo"
+    },
+    {
+     "en": "hang gliding",
+     "pl": "lotniarstwo"
+    },
+    {
+     "en": "harness",
+     "pl": "uprząż"
+    },
+    {
+     "en": "height",
+     "pl": "wysokość"
+    },
+    {
+     "en": "helmet",
+     "pl": "kask"
+    },
+    {
+     "en": "ice",
+     "pl": "lód"
+    },
+    {
+     "en": "ice climbing",
+     "pl": "wspinaczka lodowa"
+    },
+    {
+     "en": "indoor/outdoor climbing",
+     "pl": "wspinaczka w terenie/w hali"
+    },
+    {
+     "en": "inherent",
+     "pl": "inherentny"
+    },
+    {
+     "en": "injuries",
+     "pl": "obrażenia, kontuzje"
+    },
+    {
+     "en": "jet skiing",
+     "pl": "pływanie skuterem wodnym"
+    },
+    {
+     "en": "kitesurfing",
+     "pl": "kitesurfing"
+    },
+    {
+     "en": "land/ice yachting",
+     "pl": "żeglarstwo lądowe/ lodowe"
+    },
+    {
+     "en": "life vest",
+     "pl": "kamizelka ratunkowa"
+    },
+    {
+     "en": "mountain biking",
+     "pl": "kolarstwo górskie"
+    },
+    {
+     "en": "mountain boarding",
+     "pl": "mountain boarding"
+    },
+    {
+     "en": "obstacle",
+     "pl": "przeszkoda"
+    },
+    {
+     "en": "open water swimming",
+     "pl": "pływanie długodystansowe"
+    },
+    {
+     "en": "parachute",
+     "pl": "spadochron"
+    },
+    {
+     "en": "parachuting",
+     "pl": "spadochroniarstwo"
+    },
+    {
+     "en": "paragliding",
+     "pl": "paralotniarstwo"
+    },
+    {
+     "en": "participant",
+     "pl": "uczestnik/czka na bosaka"
+    },
+    {
+     "en": "physical exertion",
+     "pl": "wysiłek fizyczny"
+    },
+    {
+     "en": "potential",
+     "pl": "potencjalny"
+    },
+    {
+     "en": "rock",
+     "pl": "skała"
+    },
+    {
+     "en": "rope",
+     "pl": "lina"
+    },
+    {
+     "en": "sandboarding",
+     "pl": "sandboarding"
+    },
+    {
+     "en": "scuba diving",
+     "pl": "nurkowanie ze sprzętem"
+    },
+    {
+     "en": "skateboarding",
+     "pl": "skateboarding"
+    },
+    {
+     "en": "ski jumping",
+     "pl": "skoki narciarskie"
+    },
+    {
+     "en": "sky diving",
+     "pl": "sky diving"
+    },
+    {
+     "en": "sky flying",
+     "pl": "sky flying"
+    },
+    {
+     "en": "sky surfing",
+     "pl": "sky surfing"
+    },
+    {
+     "en": "snorkelling",
+     "pl": "nurkowanie z rurką"
+    },
+    {
+     "en": "snow conditions",
+     "pl": "warunki śniegowe"
+    },
+    {
+     "en": "snowboarder",
+     "pl": "snowboardzista/ka"
+    },
+    {
+     "en": "snowboarding",
+     "pl": "snowboarding"
+    },
+    {
+     "en": "snowcross",
+     "pl": "snowcross"
+    },
+    {
+     "en": "solitary",
+     "pl": "samotny"
+    },
+    {
+     "en": "speed",
+     "pl": "prędkość"
+    },
+    {
+     "en": "speed biking",
+     "pl": "kolarstwo szybkie"
+    },
+    {
+     "en": "speed skiing",
+     "pl": "narciastwo szybkie"
+    },
+    {
+     "en": "stunt",
+     "pl": "wyczyn kaskaderski"
+    },
+    {
+     "en": "stunt pogo",
+     "pl": "stunt pogo"
+    },
+    {
+     "en": "surfer",
+     "pl": "surfer/ka"
+    },
+    {
+     "en": "surfing",
+     "pl": "surfing"
+    },
+    {
+     "en": "target group",
+     "pl": "grupa docelowa"
+    },
+    {
+     "en": "traditional sports",
+     "pl": "sporty tradycyjne"
+    },
+    {
+     "en": "tyre",
+     "pl": "opona"
+    },
+    {
+     "en": "variables",
+     "pl": "zmienne"
+    },
+    {
+     "en": "water skiing",
+     "pl": "narciarstwo wodne"
+    },
+    {
+     "en": "wave height",
+     "pl": "wysokość fali"
+    },
+    {
+     "en": "wheel",
+     "pl": "koło"
+    },
+    {
+     "en": "whitewater kayaking",
+     "pl": "kajakarstwo górskie"
+    },
+    {
+     "en": "windsurfing",
+     "pl": "windsurfing"
+    },
+    {
+     "en": "wingsuit flying",
+     "pl": "skoki w specjalnym kombinezonie"
+    }
+   ]
+  },
+  {
+   "deck": "10.2 Doping",
+   "items": [
+    {
+     "en": "abuse",
+     "pl": "nadużywanie żopped. When"
+    },
+    {
+     "en": "amphetamine",
+     "pl": "amfetamina Ed to the West,"
+    },
+    {
+     "en": "anabolic steroids",
+     "pl": "sterydy anaboliczne She was one of"
+    },
+    {
+     "en": "anti-doping",
+     "pl": "antydopingowy ancing drugs."
+    },
+    {
+     "en": "banishment",
+     "pl": "zakaz ires facing the"
+    },
+    {
+     "en": "banned/prohibited",
+     "pl": "zabroniony g clean’ might"
+    },
+    {
+     "en": "black market",
+     "pl": "czarny rynek"
+    },
+    {
+     "en": "transfuzja krwi",
+     "pl": "\" Johnson, who"
+    },
+    {
+     "en": "boost",
+     "pl": "przyspieszyć, zwiększyć. podnieść his gold medal"
+    },
+    {
+     "en": "coach",
+     "pl": "trener/ka is, who was"
+    },
+    {
+     "en": "endurance",
+     "pl": "wytrzymałość ster that he had"
+    },
+    {
+     "en": "enhance",
+     "pl": "polepszyć"
+    },
+    {
+     "en": "equality of opportunity",
+     "pl": "równość szans zdio-respiratory"
+    },
+    {
+     "en": "forge prescriptions",
+     "pl": "fałszować recepty what drugs do."
+    },
+    {
+     "en": "hormony",
+     "pl": "advantage over"
+    },
+    {
+     "en": "increase",
+     "pl": "zwiększać me black market."
+    },
+    {
+     "en": "martial arts",
+     "pl": "sztuki walki ways wanted too can take part in ed not drop out"
+    },
+    {
+     "en": "mental attitude",
+     "pl": "podejście"
+    },
+    {
+     "en": "penalized",
+     "pl": "karalny"
+    },
+    {
+     "en": "performance-enhancing drugs",
+     "pl": "leki poprawiające wydolność organizmu"
+    },
+    {
+     "en": "professional",
+     "pl": "profesjonalny"
+    },
+    {
+     "en": "protect",
+     "pl": "chronić"
+    },
+    {
+     "en": "race",
+     "pl": "wyścig"
+    },
+    {
+     "en": "regulations",
+     "pl": "regulacje"
+    },
+    {
+     "en": "side effects",
+     "pl": "skutki uboczne"
+    },
+    {
+     "en": "standards",
+     "pl": "standardy"
+    },
+    {
+     "en": "stimulant",
+     "pl": "stymulant"
+    },
+    {
+     "en": "stimulate",
+     "pl": "stymulować"
+    },
+    {
+     "en": "strength",
+     "pl": "siła"
+    },
+    {
+     "en": "strychnine",
+     "pl": "strychnina"
+    },
+    {
+     "en": "substance",
+     "pl": "substancja"
+    },
+    {
+     "en": "urine sample",
+     "pl": "próbka moczu"
+    },
+    {
+     "en": "weightlifting",
+     "pl": "podnoszenie ciężarów"
+    }
+   ]
+  },
+  {
+   "deck": "11.1 Surgery",
+   "items": [
+    {
+     "en": "appendix",
+     "pl": "wyrostek robaczkowy"
+    },
+    {
+     "en": "artery",
+     "pl": "tętnica"
+    },
+    {
+     "en": "bladder",
+     "pl": "pęcherz"
+    },
+    {
+     "en": "blood vessel",
+     "pl": "naczynie krwionośne"
+    },
+    {
+     "en": "bronchi",
+     "pl": "oskrzela"
+    },
+    {
+     "en": "calf",
+     "pl": "łydka"
+    },
+    {
+     "en": "chest",
+     "pl": "klatka piersiowa"
+    },
+    {
+     "en": "cuspid/canine tooth",
+     "pl": "kieł"
+    },
+    {
+     "en": "elbow",
+     "pl": "łokieć"
+    },
+    {
+     "en": "gland",
+     "pl": "gruczoł"
+    },
+    {
+     "en": "gum",
+     "pl": "dziąsło"
+    },
+    {
+     "en": "incisor",
+     "pl": "siekacz"
+    },
+    {
+     "en": "intestine",
+     "pl": "jelito"
+    },
+    {
+     "en": "kidney",
+     "pl": "nerka"
+    },
+    {
+     "en": "limb",
+     "pl": "kończyna"
+    },
+    {
+     "en": "liver",
+     "pl": "wątroba"
+    },
+    {
+     "en": "lung",
+     "pl": "płuco"
+    },
+    {
+     "en": "molar",
+     "pl": "ząb trzonowy"
+    },
+    {
+     "en": "oesophagus",
+     "pl": "przełyk"
+    },
+    {
+     "en": "ovary",
+     "pl": "jajnik"
+    },
+    {
+     "en": "palate",
+     "pl": "podniebienie"
+    },
+    {
+     "en": "pelvis",
+     "pl": "miednica"
+    },
+    {
+     "en": "peritoneum",
+     "pl": "otrzewna"
+    },
+    {
+     "en": "pupil",
+     "pl": "źrenica"
+    },
+    {
+     "en": "rib",
+     "pl": "żebro"
+    },
+    {
+     "en": "skull",
+     "pl": "czaszka"
+    },
+    {
+     "en": "spinal cord",
+     "pl": "rdzeń kręgowy"
+    },
+    {
+     "en": "spine",
+     "pl": "kręgosłup"
+    },
+    {
+     "en": "spleen",
+     "pl": "śledziona"
+    },
+    {
+     "en": "testicle",
+     "pl": "jądro"
+    },
+    {
+     "en": "thigh",
+     "pl": "udo"
+    },
+    {
+     "en": "thyroid",
+     "pl": "tarczyca"
+    },
+    {
+     "en": "tongue",
+     "pl": "język"
+    },
+    {
+     "en": "tonsils",
+     "pl": "migdałki"
+    },
+    {
+     "en": "uterus",
+     "pl": "macica"
+    },
+    {
+     "en": "vein",
+     "pl": "żyła"
+    },
+    {
+     "en": "vertebrae",
+     "pl": "kręgi"
+    },
+    {
+     "en": "windpipe/trachea",
+     "pl": "tchawica"
+    },
+    {
+     "en": "circulatory system",
+     "pl": "układ krwionośny"
+    },
+    {
+     "en": "digestive system",
+     "pl": "układ trawienny"
+    },
+    {
+     "en": "endocrine system",
+     "pl": "układ hormonalny"
+    },
+    {
+     "en": "immune system",
+     "pl": "układ odpornościowy"
+    },
+    {
+     "en": "lymphatic system",
+     "pl": "układ chłonny"
+    },
+    {
+     "en": "muscular system",
+     "pl": "układ mięśniowy"
+    },
+    {
+     "en": "nervous system",
+     "pl": "układ nerwowy"
+    },
+    {
+     "en": "reproductive system",
+     "pl": "układ rozrodczy"
+    },
+    {
+     "en": "respiratory system",
+     "pl": "układ oddechowy"
+    },
+    {
+     "en": "skeletal system",
+     "pl": "układ kostny"
+    },
+    {
+     "en": "urinary system",
+     "pl": "układ moczowy"
+    },
+    {
+     "en": "acute/sharp pain",
+     "pl": "ostry ból"
+    },
+    {
+     "en": "amputate",
+     "pl": "amputować"
+    },
+    {
+     "en": "amputation",
+     "pl": "amputacja"
+    },
+    {
+     "en": "anaemia",
+     "pl": "niedokrwistość"
+    },
+    {
+     "en": "anaesthesia",
+     "pl": "znieczulenie"
+    },
+    {
+     "en": "anaesthetic",
+     "pl": "środek znieczulający"
+    },
+    {
+     "en": "angina",
+     "pl": "choroba wieńcowa"
+    },
+    {
+     "en": "appendectomy",
+     "pl": "operacja usunięcia wyrostka robaczkowego"
+    },
+    {
+     "en": "appendicitis",
+     "pl": "zapalenie wyrostka"
+    },
+    {
+     "en": "asthma",
+     "pl": "astma"
+    },
+    {
+     "en": "autopsy",
+     "pl": "autopsja"
+    },
+    {
+     "en": "be allergic to",
+     "pl": "mieć alergię na"
+    },
+    {
+     "en": "bite",
+     "pl": "ukąszenie"
+    },
+    {
+     "en": "bleed",
+     "pl": "krwawić"
+    },
+    {
+     "en": "bleed to death",
+     "pl": "wykrwawić się na śmierć"
+    },
+    {
+     "en": "bleeding",
+     "pl": "krwawienie"
+    },
+    {
+     "en": "blood count",
+     "pl": "morfologia krwi"
+    },
+    {
+     "en": "blood group/type",
+     "pl": "grupa krwi"
+    },
+    {
+     "en": "blood loss",
+     "pl": "utrata krwi"
+    },
+    {
+     "en": "blood transfusion",
+     "pl": "transfuzja krwi"
+    },
+    {
+     "en": "bloodletting",
+     "pl": "upuszczanie krwi"
+    },
+    {
+     "en": "bronchitis",
+     "pl": "zapalenie oskrzeli"
+    },
+    {
+     "en": "bruise",
+     "pl": "siniak"
+    },
+    {
+     "en": "burn",
+     "pl": "oparzenie"
+    },
+    {
+     "en": "cadaver/corpse/dead body",
+     "pl": "zwłoki"
+    },
+    {
+     "en": "rak Casualty/Emergency Room",
+     "pl": "ambulatorium, odddział ratunkowy"
+    },
+    {
+     "en": "chickenpox",
+     "pl": "ospa wietrzna"
+    },
+    {
+     "en": "come down with (an illness)",
+     "pl": "zachorować fad krwionośny zd trawienny"
+    },
+    {
+     "en": "come/break out in a rash",
+     "pl": "dostać wysypki ać hormonalny"
+    },
+    {
+     "en": "constipation",
+     "pl": "zaparcie odpornościowy"
+    },
+    {
+     "en": "CPR (cardiopulmonary resuscitation)",
+     "pl": "ad chłonny resuscytacja 2c mięśniowy"
+    },
+    {
+     "en": "CT/CAT scan",
+     "pl": "tomografia komputerowa nerwowy"
+    },
+    {
+     "en": "cramp",
+     "pl": "skurcz układ rozrodczy"
+    },
+    {
+     "en": "cut",
+     "pl": "skaleczenie fad oddechowy"
+    },
+    {
+     "en": "delivery/labour",
+     "pl": "poród = moczowy"
+    },
+    {
+     "en": "diabetes",
+     "pl": "cukrzyca"
+    },
+    {
+     "en": "diarrhoea",
+     "pl": "biegunka"
+    },
+    {
+     "en": "disinfect",
+     "pl": "dezynfekować ból"
+    },
+    {
+     "en": "epilepsy",
+     "pl": "padaczka"
+    },
+    {
+     "en": "epileptic seizure/fit",
+     "pl": "atak padaczkowy"
+    },
+    {
+     "en": "faint",
+     "pl": "mdleć psc"
+    },
+    {
+     "en": "fall ill",
+     "pl": "zachorować enie"
+    },
+    {
+     "en": "fever",
+     "pl": "gorączka zieczulający"
+    },
+    {
+     "en": "flat feet",
+     "pl": "płaskostopie Bcowa"
+    },
+    {
+     "en": "flesh wound",
+     "pl": "rana powierzchowna racja usunięcia"
+    },
+    {
+     "en": "fracture",
+     "pl": "złamanie"
+    },
+    {
+     "en": "gangrene",
+     "pl": "gangrena Be wyrostka"
+    },
+    {
+     "en": "germs",
+     "pl": "zarazki"
+    },
+    {
+     "en": "haemorrhage",
+     "pl": "krwotok"
+    },
+    {
+     "en": "heal",
+     "pl": "leczyć zergię na"
+    },
+    {
+     "en": "heart attack",
+     "pl": "zawał serca"
+    },
+    {
+     "en": "heart/liver/kidney failure",
+     "pl": "niewydolność serca/watroby/nerek zwawić się na śmierć"
+    },
+    {
+     "en": "high/low blood pressure",
+     "pl": "wysokie/niskie ciśnienie krwi sea krwi"
+    },
+    {
+     "en": "hurt",
+     "pl": "boleć Fzpa krwi"
+    },
+    {
+     "en": "indigestion",
+     "pl": "niestrawność"
+    },
+    {
+     "en": "infection",
+     "pl": "infekcja znsfuzja krwi"
+    },
+    {
+     "en": "inflammation",
+     "pl": "stan zapalny zanie krwi"
+    },
+    {
+     "en": "influenza/the flu",
+     "pl": "grypa oskrzeli"
+    },
+    {
+     "en": "injury",
+     "pl": "zranienie, rana"
+    },
+    {
+     "en": "jaundice",
+     "pl": "żółtaczka"
+    },
+    {
+     "en": "laughing gas",
+     "pl": "gaz rozweselający"
+    },
+    {
+     "en": "Body",
+     "pl": "zwłoki"
+    },
+    {
+     "en": "laxative",
+     "pl": "środek przeczyszczający"
+    },
+    {
+     "en": "leukaemia",
+     "pl": "białaczka"
+    },
+    {
+     "en": "lump",
+     "pl": "grudka"
+    },
+    {
+     "en": "maternity clinic/ward",
+     "pl": "klinika/oddziat potozniczy"
+    },
+    {
+     "en": "measles",
+     "pl": "odra"
+    },
+    {
+     "en": "mental disorder",
+     "pl": "choroba psychiczna"
+    },
+    {
+     "en": "midwife",
+     "pl": "akuszerka, położna"
+    },
+    {
+     "en": "mortality rate",
+     "pl": "umieralność"
+    },
+    {
+     "en": "mumps",
+     "pl": "świnka"
+    },
+    {
+     "en": "nausea",
+     "pl": "nudności"
+    },
+    {
+     "en": "open wound",
+     "pl": "otwarta rana"
+    },
+    {
+     "en": "otitis/ear inflammation",
+     "pl": "zapalenie ucha"
+    },
+    {
+     "en": "pain/ache",
+     "pl": "ból"
+    },
+    {
+     "en": "pang",
+     "pl": "skurcz"
+    },
+    {
+     "en": "pathology",
+     "pl": "patologia"
+    },
+    {
+     "en": "plague",
+     "pl": "dżuma"
+    },
+    {
+     "en": "pneumonia",
+     "pl": "zapalenie płuc"
+    },
+    {
+     "en": "poisoning",
+     "pl": "zatrucie"
+    },
+    {
+     "en": "postmortem (examination)",
+     "pl": "sekcja zwłok"
+    },
+    {
+     "en": "prevent",
+     "pl": "zapobiec"
+    },
+    {
+     "en": "rash",
+     "pl": "wysypka"
+    },
+    {
+     "en": "rheumatism",
+     "pl": "reumatyzm"
+    },
+    {
+     "en": "scarlet fever",
+     "pl": "szkarlatyna"
+    },
+    {
+     "en": "sepsis",
+     "pl": "sepsa"
+    },
+    {
+     "en": "shivers/tremours",
+     "pl": "dreszcze"
+    },
+    {
+     "en": "sore throat",
+     "pl": "ból gardła"
+    },
+    {
+     "en": "sterilize",
+     "pl": "sterylizować"
+    },
+    {
+     "en": "stroke",
+     "pl": "udar mózgu"
+    },
+    {
+     "en": "surgeon",
+     "pl": "chirurg"
+    },
+    {
+     "en": "surgical",
+     "pl": "chirurgiczny"
+    },
+    {
+     "en": "suture",
+     "pl": "szew"
+    },
+    {
+     "en": "sweat",
+     "pl": "pocić się"
+    },
+    {
+     "en": "swelling",
+     "pl": "opuchlizna"
+    },
+    {
+     "en": "take out/extract (a tooth)",
+     "pl": "wyrwać (ząb)"
+    },
+    {
+     "en": "tonsillitis",
+     "pl": "angina"
+    },
+    {
+     "en": "trepanation",
+     "pl": "trepanacja"
+    },
+    {
+     "en": "tuberculosis/TB",
+     "pl": "gruźlica"
+    },
+    {
+     "en": "tumour",
+     "pl": "guz"
+    },
+    {
+     "en": "ulcer",
+     "pl": "wrzód"
+    },
+    {
+     "en": "ultrasound",
+     "pl": "USG"
+    },
+    {
+     "en": "viral hepatitis",
+     "pl": "wirusowe zapalenie wątroby"
+    },
+    {
+     "en": "vomit/be sick/throw up",
+     "pl": "wymiotować"
+    },
+    {
+     "en": "wart",
+     "pl": "brodawka"
+    },
+    {
+     "en": "X-ray",
+     "pl": "prześwietlenie"
+    }
+   ]
+  },
+  {
+   "deck": "11.2 Addictions",
+   "items": [
+    {
+     "en": "addiction",
+     "pl": "uzależnienie"
+    },
+    {
+     "en": "addictive",
+     "pl": "uzalezniajacy"
+    },
+    {
+     "en": "alcoholic",
+     "pl": "alkoholik/czka"
+    },
+    {
+     "en": "alcoholic drinks",
+     "pl": "napoje alkoholowe"
+    },
+    {
+     "en": "alcoholism",
+     "pl": "alkoholizm"
+    },
+    {
+     "en": "alcohol-related illnesses",
+     "pl": "choroby związane z nadużywaniem alkoholu"
+    },
+    {
+     "en": "amphetamine",
+     "pl": "amfetamina"
+    },
+    {
+     "en": "be/get hooked on",
+     "pl": "być uzależnionym/ uzależnić się od"
+    },
+    {
+     "en": "be addicted to",
+     "pl": "być uzależnionym od"
+    },
+    {
+     "en": "addict",
+     "pl": "osoba uzależniona"
+    },
+    {
+     "en": "be in the grip of (a disease/an addiction)",
+     "pl": "być w szponach (choroby/nałogu)"
+    },
+    {
+     "en": "binge drinking",
+     "pl": "upijanie się"
+    },
+    {
+     "en": "black out",
+     "pl": "upić się do nieprzytomności"
+    },
+    {
+     "en": "brain damage",
+     "pl": "uszkodzenie mózgu"
+    },
+    {
+     "en": "chocaholic",
+     "pl": "osoba uzależniona od czekolady"
+    },
+    {
+     "en": "chocaholism",
+     "pl": "uzależnienie od czekolady"
+    },
+    {
+     "en": "compulsive",
+     "pl": "kompulsywny"
+    },
+    {
+     "en": "coordination",
+     "pl": "koordynacja"
+    },
+    {
+     "en": "dependent on",
+     "pl": "zależny/uzależniony od"
+    },
+    {
+     "en": "dizziness",
+     "pl": "zawroty głowy"
+    },
+    {
+     "en": "drug addict",
+     "pl": "narkoman/ka"
+    },
+    {
+     "en": "drink-driving",
+     "pl": "prowadzenie samochodu pod wpływem alkoholu"
+    },
+    {
+     "en": "feel at ease",
+     "pl": "czuć się wyluzowanym"
+    },
+    {
+     "en": "gambling",
+     "pl": "hazard"
+    },
+    {
+     "en": "genetic predisposition",
+     "pl": "uwarunkowania genetyczne"
+    },
+    {
+     "en": "get drunk",
+     "pl": "upić się"
+    },
+    {
+     "en": "hallucinate",
+     "pl": "mieć halucynacje"
+    },
+    {
+     "en": "hallucinations",
+     "pl": "halucynacje"
+    },
+    {
+     "en": "harmful substances",
+     "pl": "szkodliwe substancje"
+    },
+    {
+     "en": "heavy smoker",
+     "pl": "palacz/ka nałogowy/a"
+    },
+    {
+     "en": "hit rock bottom",
+     "pl": "sięgnąć dna"
+    },
+    {
+     "en": "impaired",
+     "pl": "pogorszony"
+    },
+    {
+     "en": "inhale",
+     "pl": "wdychać"
+    },
+    {
+     "en": "inject",
+     "pl": "wstrzykiwać"
+    },
+    {
+     "en": "lung cancer",
+     "pl": "rak płuc"
+    },
+    {
+     "en": "marihuana meth (methamphetamine)",
+     "pl": "metamfetamina"
+    },
+    {
+     "en": "nicotine",
+     "pl": "nikotyna"
+    },
+    {
+     "en": "non-smoker",
+     "pl": "niepalący"
+    },
+    {
+     "en": "non-smoking area",
+     "pl": "strefa dla niepalących"
+    },
+    {
+     "en": "overcome an addiction",
+     "pl": "pokonać uzależnienie"
+    },
+    {
+     "en": "passive smoking",
+     "pl": "bierne palenie"
+    },
+    {
+     "en": "peers",
+     "pl": "rówieśnicy"
+    },
+    {
+     "en": "quit/give up",
+     "pl": "rzucić"
+    },
+    {
+     "en": "respiratory diseases",
+     "pl": "choroby układu oddechowego"
+    },
+    {
+     "en": "self-help/support group",
+     "pl": "grupa wsparcia"
+    },
+    {
+     "en": "shopaholic",
+     "pl": "zakupoholik/czka"
+    },
+    {
+     "en": "shopaholism",
+     "pl": "zakupoholizm"
+    },
+    {
+     "en": "slow reaction time",
+     "pl": "wolny czas reakcji"
+    },
+    {
+     "en": "smoker",
+     "pl": "palacz/ka"
+    },
+    {
+     "en": "sniff",
+     "pl": "wąchać"
+    },
+    {
+     "en": "sober",
+     "pl": "trzeźwy"
+    },
+    {
+     "en": "spirits",
+     "pl": "mocne alkohole"
+    },
+    {
+     "en": "stressed out",
+     "pl": "zestresowany"
+    },
+    {
+     "en": "syringe",
+     "pl": "strzykawka"
+    },
+    {
+     "en": "take drugs",
+     "pl": "brać narkotyki"
+    },
+    {
+     "en": "therapist",
+     "pl": "terapeuta/ka"
+    },
+    {
+     "en": "therapy",
+     "pl": "terapia"
+    },
+    {
+     "en": "tipsy",
+     "pl": "na rauszu"
+    },
+    {
+     "en": "tobacco",
+     "pl": "tytoń"
+    },
+    {
+     "en": "treatment program",
+     "pl": "program leczenia"
+    },
+    {
+     "en": "unprotected sex",
+     "pl": "seks bez zabezpieczeń"
+    },
+    {
+     "en": "violent",
+     "pl": "gwałtowny"
+    },
+    {
+     "en": "webaholic",
+     "pl": "osoba uzależniona od internetu"
+    },
+    {
+     "en": "webaholism",
+     "pl": "uzależnienie od internetu"
+    },
+    {
+     "en": "withdrawal symptoms",
+     "pl": "objawy odstawienia"
+    },
+    {
+     "en": "workaholic",
+     "pl": "pracoholik/czka"
+    },
+    {
+     "en": "workaholism",
+     "pl": "pracoholizm"
+    }
+   ]
+  },
+  {
+   "deck": "12.1 The Internet",
+   "items": [
+    {
+     "en": "access",
+     "pl": "dostęp"
+    },
+    {
+     "en": "application",
+     "pl": "aplikacja"
+    },
+    {
+     "en": "bookmark (n; v)",
+     "pl": "zakładka; dodać do"
+    },
+    {
+     "en": "browse",
+     "pl": "przegladać"
+    },
+    {
+     "en": "browser",
+     "pl": "przeglądarka"
+    },
+    {
+     "en": "burn a CD-ROM",
+     "pl": "nagrać CD-ROM"
+    },
+    {
+     "en": "CD-ROM drive",
+     "pl": "napęd CD-ROM"
+    },
+    {
+     "en": "commerce",
+     "pl": "handel"
+    },
+    {
+     "en": "commercial use",
+     "pl": "działalność komercyjna"
+    },
+    {
+     "en": "communication network",
+     "pl": "sieć"
+    },
+    {
+     "en": "connection",
+     "pl": "połączenie"
+    },
+    {
+     "en": "crash",
+     "pl": "zawieszać się"
+    },
+    {
+     "en": "cursor",
+     "pl": "kursor"
+    },
+    {
+     "en": "customize",
+     "pl": "dostosować (np. pasek narzędzi)"
+    },
+    {
+     "en": "cyberspace",
+     "pl": "przestrzeń wirtualna"
+    },
+    {
+     "en": "data",
+     "pl": "dane"
+    },
+    {
+     "en": "data processing",
+     "pl": "przetwarzanie danych"
+    },
+    {
+     "en": "database",
+     "pl": "baza danych"
+    },
+    {
+     "en": "delete",
+     "pl": "usuwać"
+    },
+    {
+     "en": "desktop",
+     "pl": "pulpit"
+    },
+    {
+     "en": "development",
+     "pl": "rozwój"
+    },
+    {
+     "en": "download",
+     "pl": "ściągać"
+    },
+    {
+     "en": "file",
+     "pl": "plik"
+    },
+    {
+     "en": "hard disk",
+     "pl": "twardy dysk"
+    },
+    {
+     "en": "hardware",
+     "pl": "sprzęt komputerowy"
+    },
+    {
+     "en": "home page",
+     "pl": "strona główna"
+    },
+    {
+     "en": "install",
+     "pl": "zainstalować"
+    },
+    {
+     "en": "keyboard",
+     "pl": "klawiatura"
+    },
+    {
+     "en": "limited/restricted",
+     "pl": "ograniczony"
+    },
+    {
+     "en": "local network",
+     "pl": "sieć lokalna"
+    },
+    {
+     "en": "network",
+     "pl": "sieć"
+    },
+    {
+     "en": "operating system",
+     "pl": "system operacyjny"
+    },
+    {
+     "en": "page setup",
+     "pl": "ustawienia strony"
+    },
+    {
+     "en": "paste",
+     "pl": "wkleić"
+    },
+    {
+     "en": "pioneer",
+     "pl": "pionier"
+    },
+    {
+     "en": "pop-up ad",
+     "pl": "okienko reklamowe"
+    },
+    {
+     "en": "processor/CPU",
+     "pl": "procesor"
+    },
+    {
+     "en": "research",
+     "pl": "badania"
+    },
+    {
+     "en": "resolution",
+     "pl": "rozdzielczość"
+    },
+    {
+     "en": "restart",
+     "pl": "uruchomić ponownie ulubionych"
+    },
+    {
+     "en": "screensaver",
+     "pl": "wygaszacz ekranu"
+    },
+    {
+     "en": "scroll up/down",
+     "pl": "przewijać w górę/w dół"
+    },
+    {
+     "en": "search engine",
+     "pl": "wyszukiwarka"
+    },
+    {
+     "en": "separate",
+     "pl": "oddzielny"
+    },
+    {
+     "en": "server",
+     "pl": "serwer"
+    },
+    {
+     "en": "settings",
+     "pl": "ustawienia"
+    },
+    {
+     "en": "social networking site",
+     "pl": "portal społecznościowy"
+    },
+    {
+     "en": "software",
+     "pl": "oprogramowanie komunikacyjna"
+    },
+    {
+     "en": "solution",
+     "pl": "rozwiązanie"
+    },
+    {
+     "en": "toolbar",
+     "pl": "pasek narzędzi"
+    },
+    {
+     "en": "tools",
+     "pl": "narzędzia"
+    },
+    {
+     "en": "username",
+     "pl": "nazwa użytkownika"
+    },
+    {
+     "en": "website",
+     "pl": "strona internetowa"
+    },
+    {
+     "en": "wireless",
+     "pl": "bezprzewodowy"
+    },
+    {
+     "en": "word processor",
+     "pl": "edytor tekstu"
+    },
+    {
+     "en": "attach",
+     "pl": "załączyć"
+    },
+    {
+     "en": "attachment",
+     "pl": "załącznik"
+    },
+    {
+     "en": "bcc/blind carbon copy",
+     "pl": "UDW (ukryte do wiadomości)"
+    },
+    {
+     "en": "cc/carbon copy",
+     "pl": "DW (do wiadomości)"
+    },
+    {
+     "en": "deleted items",
+     "pl": "elementy usunięte"
+    },
+    {
+     "en": "drafts",
+     "pl": "kopie robocze"
+    },
+    {
+     "en": "e-mail account",
+     "pl": "konto e-mailowe"
+    },
+    {
+     "en": "forward",
+     "pl": "przesłać dalej"
+    },
+    {
+     "en": "inbox",
+     "pl": "skrzynka odbiorcza"
+    },
+    {
+     "en": "junk e-mail/spam",
+     "pl": "spam"
+    },
+    {
+     "en": "mailbox",
+     "pl": "skrzynka e-mailowa"
+    },
+    {
+     "en": "outbox",
+     "pl": "skrzynka nadawcza"
+    },
+    {
+     "en": "reply all",
+     "pl": "odpowiedzieć wszystkim"
+    },
+    {
+     "en": "sent items",
+     "pl": "elementy wysłane"
+    },
+    {
+     "en": "subject",
+     "pl": "temat"
+    }
+   ]
+  },
+  {
+   "deck": "12.2 Inventions",
+   "items": [
+    {
+     "en": "appliance",
+     "pl": "urządzenie"
+    },
+    {
+     "en": "artificial",
+     "pl": "sztuczny"
+    },
+    {
+     "en": "ballpoint pen",
+     "pl": "długopis"
+    },
+    {
+     "en": "Barbie doll",
+     "pl": "lalka Barbie"
+    },
+    {
+     "en": "bottom",
+     "pl": "dno"
+    },
+    {
+     "en": "bra",
+     "pl": "biustonosz"
+    },
+    {
+     "en": "brass",
+     "pl": "mosiądz"
+    },
+    {
+     "en": "can",
+     "pl": "konserwa, puszka"
+    },
+    {
+     "en": "can opener",
+     "pl": "otwieracz do puszek"
+    },
+    {
+     "en": "canvas",
+     "pl": "płótno"
+    },
+    {
+     "en": "carbon fibre",
+     "pl": "włókno węglowe"
+    },
+    {
+     "en": "chocolate chip cookies",
+     "pl": "ciastka z"
+    },
+    {
+     "en": "cloth",
+     "pl": "materiał"
+    },
+    {
+     "en": "coffee filter",
+     "pl": "filtr do kawy"
+    },
+    {
+     "en": "co-found",
+     "pl": "być współzałożycielem"
+    },
+    {
+     "en": "copper",
+     "pl": "miedź"
+    },
+    {
+     "en": "corset",
+     "pl": "gorset"
+    },
+    {
+     "en": "demand",
+     "pl": "popyt"
+    },
+    {
+     "en": "device",
+     "pl": "urządzenie"
+    },
+    {
+     "en": "dispense",
+     "pl": "wydzielać"
+    },
+    {
+     "en": "disposable nappies/diapers",
+     "pl": "pieluszki jednorazowe"
+    },
+    {
+     "en": "durable",
+     "pl": "trwały"
+    },
+    {
+     "en": "dye",
+     "pl": "farbować"
+    },
+    {
+     "en": "dynamite",
+     "pl": "dynamit"
+    },
+    {
+     "en": "energy-saving",
+     "pl": "energooszczedny"
+    },
+    {
+     "en": "entrepreneur",
+     "pl": "przedsiębiorca"
+    },
+    {
+     "en": "fabric",
+     "pl": "tkanina, włókno"
+    },
+    {
+     "en": "fasten",
+     "pl": "przymocować"
+    },
+    {
+     "en": "fireproof",
+     "pl": "ogniotrwały"
+    },
+    {
+     "en": "flat-bottomed",
+     "pl": "z płaskim dnem"
+    },
+    {
+     "en": "flexible",
+     "pl": "giętki"
+    },
+    {
+     "en": "fold",
+     "pl": "zaginać"
+    },
+    {
+     "en": "Frisbee",
+     "pl": "Frisbee"
+    },
+    {
+     "en": "gas",
+     "pl": "gaz"
+    },
+    {
+     "en": "glass fibre",
+     "pl": "włókno szklane"
+    },
+    {
+     "en": "glue",
+     "pl": "przyklejać"
+    },
+    {
+     "en": "impermeable",
+     "pl": "nieprzepuszczalny"
+    },
+    {
+     "en": "inefficient",
+     "pl": "mało wydajny"
+    },
+    {
+     "en": "ingenious",
+     "pl": "genialny"
+    },
+    {
+     "en": "innovative",
+     "pl": "innowacyjny"
+    },
+    {
+     "en": "invention",
+     "pl": "wynalazek"
+    },
+    {
+     "en": "iron",
+     "pl": "żelazo"
+    },
+    {
+     "en": "light bulb",
+     "pl": "żarówka"
+    },
+    {
+     "en": "liquid",
+     "pl": "ciecz"
+    },
+    {
+     "en": "liquid crystal display",
+     "pl": "wyświetlacz ciekłokrystaliczny"
+    },
+    {
+     "en": "merchant",
+     "pl": "handlowiec"
+    },
+    {
+     "en": "miniaturization",
+     "pl": "miniaturyzacja"
+    },
+    {
+     "en": "obsolete",
+     "pl": "przestarzały"
+    },
+    {
+     "en": "optical fibre",
+     "pl": "światłowód"
+    },
+    {
+     "en": "paperclip",
+     "pl": "spinacz do papieru"
+    },
+    {
+     "en": "patent",
+     "pl": "opatentować"
+    },
+    {
+     "en": "permeable",
+     "pl": "przepuszczalny"
+    },
+    {
+     "en": "plastic",
+     "pl": "plastic"
+    },
+    {
+     "en": "poke",
+     "pl": "wbijać się"
+    },
+    {
+     "en": "press studs",
+     "pl": "zatrzaski"
+    },
+    {
+     "en": "prolific",
+     "pl": "płodny kawałkami czekolady"
+    },
+    {
+     "en": "purchase",
+     "pl": "kupować"
+    },
+    {
+     "en": "rainproof",
+     "pl": "od deszczu"
+    },
+    {
+     "en": "rotary engine",
+     "pl": "silnik rotacyjny"
+    },
+    {
+     "en": "rotate",
+     "pl": "obracać się"
+    },
+    {
+     "en": "rubber",
+     "pl": "guma"
+    },
+    {
+     "en": "safety pin",
+     "pl": "agrafka"
+    },
+    {
+     "en": "sew",
+     "pl": "szyć"
+    },
+    {
+     "en": "shoe-cutting machine",
+     "pl": "maszyna obuwnicza"
+    },
+    {
+     "en": "silk",
+     "pl": "jedwab"
+    },
+    {
+     "en": "solid (n; adj)",
+     "pl": "ciało state: stały"
+    },
+    {
+     "en": "stainless steel",
+     "pl": "stal nierdzewna"
+    },
+    {
+     "en": "steam engine",
+     "pl": "silnik parowy"
+    },
+    {
+     "en": "steel",
+     "pl": "stal, stalowy"
+    },
+    {
+     "en": "sticky",
+     "pl": "lepki"
+    },
+    {
+     "en": "stiffen",
+     "pl": "usztywniać"
+    },
+    {
+     "en": "stitch",
+     "pl": "szew"
+    },
+    {
+     "en": "suede",
+     "pl": "zamsz"
+    },
+    {
+     "en": "supply",
+     "pl": "podaż"
+    },
+    {
+     "en": "telegraph",
+     "pl": "telegraf"
+    },
+    {
+     "en": "tight",
+     "pl": "obcisły"
+    },
+    {
+     "en": "tin",
+     "pl": "cyna"
+    },
+    {
+     "en": "upholstery",
+     "pl": "tapicerka"
+    },
+    {
+     "en": "waterproof",
+     "pl": "wodoodporny"
+    },
+    {
+     "en": "whalebone",
+     "pl": "kość wieloryba"
+    },
+    {
+     "en": "windproof",
+     "pl": "nieprzepuszczający wiatru"
+    },
+    {
+     "en": "wireless (n; v)",
+     "pl": "radio. radiowy"
+    },
+    {
+     "en": "withstand",
+     "pl": "wytrzymać"
+    },
+    {
+     "en": "workwear",
+     "pl": "ubranie robocze"
+    }
+   ]
+  },
+  {
+   "deck": "13.1 Natural disasters",
+   "items": [
+    {
+     "en": "casualties",
+     "pl": "ofiary, straty w ludziach"
+    },
+    {
+     "en": "dam",
+     "pl": "zapora wodna"
+    },
+    {
+     "en": "death toll",
+     "pl": "śmiertelne żniwo"
+    },
+    {
+     "en": "deficiency",
+     "pl": "niedobór"
+    },
+    {
+     "en": "devastate",
+     "pl": "zdewastować"
+    },
+    {
+     "en": "drought",
+     "pl": "susza"
+    },
+    {
+     "en": "earthquake",
+     "pl": "trzęsienie ziemi"
+    },
+    {
+     "en": "epicentre",
+     "pl": "epicentrum"
+    },
+    {
+     "en": "eye of the storm",
+     "pl": "oko cyklonu"
+    },
+    {
+     "en": "famine",
+     "pl": "głód"
+    },
+    {
+     "en": "flood",
+     "pl": "powódź"
+    },
+    {
+     "en": "hail",
+     "pl": "grad"
+    },
+    {
+     "en": "hazard",
+     "pl": "niebezpieczeństwo"
+    },
+    {
+     "en": "hurricane",
+     "pl": "huragan"
+    },
+    {
+     "en": "landslide",
+     "pl": "osuwisko"
+    },
+    {
+     "en": "mudflow",
+     "pl": "powódź błotna"
+    },
+    {
+     "en": "property damage",
+     "pl": "zniszczenie mienia"
+    },
+    {
+     "en": "secondary effect",
+     "pl": "efekt wtórny"
+    },
+    {
+     "en": "seismic",
+     "pl": "sejsmiczny"
+    },
+    {
+     "en": "seismology",
+     "pl": "sejsmologia"
+    },
+    {
+     "en": "starvation",
+     "pl": "głód"
+    },
+    {
+     "en": "strike",
+     "pl": "uderzyć"
+    },
+    {
+     "en": "thunderstorm",
+     "pl": "burza z piorunami"
+    },
+    {
+     "en": "tornado",
+     "pl": "tornado"
+    },
+    {
+     "en": "tropical cyclone",
+     "pl": "cyklon tropikalny"
+    },
+    {
+     "en": "tsunami",
+     "pl": "tsunami"
+    },
+    {
+     "en": "typhoon",
+     "pl": "tajfun"
+    },
+    {
+     "en": "volcanic eruption",
+     "pl": "wybuch wulkanu"
+    },
+    {
+     "en": "volcano",
+     "pl": "wulkan"
+    },
+    {
+     "en": "zjawisko",
+     "pl": "4 Look at using tl"
+    },
+    {
+     "en": "acquired",
+     "pl": "nabyty Spójrz"
+    },
+    {
+     "en": "bubonic plague",
+     "pl": "dżuma"
+    },
+    {
+     "en": "disease",
+     "pl": "choroba"
+    },
+    {
+     "en": "epidemic",
+     "pl": "epidemia acquired"
+    },
+    {
+     "en": "eradicate",
+     "pl": "eliminować, niszczyć respirato"
+    },
+    {
+     "en": "immune",
+     "pl": "odporny"
+    },
+    {
+     "en": "immune system",
+     "pl": "układ odpornościowy"
+    },
+    {
+     "en": "immunodeficiency",
+     "pl": "niedobór odporności"
+    },
+    {
+     "en": "influenza/flu",
+     "pl": "grypa"
+    },
+    {
+     "en": "malaria",
+     "pl": "malaria"
+    },
+    {
+     "en": "pandemic",
+     "pl": "pandemia"
+    },
+    {
+     "en": "respiratory",
+     "pl": "oddechowy"
+    },
+    {
+     "en": "severe",
+     "pl": "poważny"
+    },
+    {
+     "en": "sexually transmitted",
+     "pl": "przenoszony drogą płciową"
+    },
+    {
+     "en": "smallpox",
+     "pl": "ospa ‘Spanish"
+    },
+    {
+     "en": "flue’ (1918 flu pandemic)",
+     "pl": "grypa „hiszpanka” (pandemia grypy w roku 1918)"
+    },
+    {
+     "en": "subtype",
+     "pl": "podtyp"
+    },
+    {
+     "en": "syndrome",
+     "pl": "zespół. syndrom"
+    },
+    {
+     "en": "transmit",
+     "pl": "przenosić"
+    },
+    {
+     "en": "tuberculosis",
+     "pl": "gruźlica"
+    },
+    {
+     "en": "virus",
+     "pl": "wirus pogodowe"
+    }
+   ]
+  },
+  {
+   "deck": "13.2 The universe",
+   "items": [
+    {
+     "en": "asteroid",
+     "pl": "asteroida ed than what"
+    },
+    {
+     "en": "astronom",
+     "pl": "span of this"
+    },
+    {
+     "en": "Big Bang theory",
+     "pl": "teoria Wielkiego Wybuchu"
+    },
+    {
+     "en": "Big Crunch theory",
+     "pl": "teoria Wielkiej Zapaści planets, and,"
+    },
+    {
+     "en": "black dwarf",
+     "pl": "czarny karzeł xting thought"
+    },
+    {
+     "en": "black hole",
+     "pl": "czarna dziura endred billion"
+    },
+    {
+     "en": "celestial",
+     "pl": "niebieski (związany z niebem) sews is that it"
+    },
+    {
+     "en": "collapse",
+     "pl": "rozpaść się. załamać, upaść »e and more"
+    },
+    {
+     "en": "contract",
+     "pl": "kurczyć się"
+    },
+    {
+     "en": "contraction",
+     "pl": "kurczenie się universe was"
+    },
+    {
+     "en": "energy",
+     "pl": "energia sion of space,"
+    },
+    {
+     "en": "entropy",
+     "pl": "entropia d that nobody"
+    },
+    {
+     "en": "expand",
+     "pl": "rozszerzać się ch is now the"
+    },
+    {
+     "en": "expansion",
+     "pl": "rozszerzanie się = universe will"
+    },
+    {
+     "en": "force",
+     "pl": "siła se is directing t possible. An the Big Bang. the process of ntracting into z no space for Big Crunch of n is an infinite zdchildren are"
+    },
+    {
+     "en": "meteorite",
+     "pl": "meteoryt"
+    },
+    {
+     "en": "nebula",
+     "pl": "mgławica"
+    },
+    {
+     "en": "orbit the Earth",
+     "pl": "okrążać Ziemię"
+    },
+    {
+     "en": "particles",
+     "pl": "cząstki"
+    },
+    {
+     "en": "planet",
+     "pl": "planeta"
+    },
+    {
+     "en": "pulsar",
+     "pl": "pulsar"
+    },
+    {
+     "en": "quasar",
+     "pl": "kwazar ,"
+    },
+    {
+     "en": "rotate",
+     "pl": "obracać się"
+    },
+    {
+     "en": "the Earth",
+     "pl": "Ziemia"
+    },
+    {
+     "en": "Jupiter",
+     "pl": "Jowisz"
+    },
+    {
+     "en": "Mars",
+     "pl": "Mars"
+    },
+    {
+     "en": "Mercury",
+     "pl": "Merkury"
+    },
+    {
+     "en": "Neptune",
+     "pl": "Neptun"
+    },
+    {
+     "en": "Saturn",
+     "pl": "Saturn"
+    },
+    {
+     "en": "galaxy",
+     "pl": "galaktyka"
+    },
+    {
+     "en": "the Sun",
+     "pl": "Słońce"
+    },
+    {
+     "en": "gravitational force",
+     "pl": "siła grawitacyjna"
+    },
+    {
+     "en": "Uranus",
+     "pl": "Uran"
+    },
+    {
+     "en": "gravity",
+     "pl": "przyciąganie ziemskie"
+    },
+    {
+     "en": "Venus",
+     "pl": "Wenus"
+    },
+    {
+     "en": "matter",
+     "pl": "materia"
+    },
+    {
+     "en": "meteor",
+     "pl": "meteor"
+    }
+   ]
+  },
+  {
+   "deck": "14.1 Poverty and other world problems",
+   "items": [
+    {
+     "en": "abuse",
+     "pl": "wykorzystywanie"
+    },
+    {
+     "en": "access",
+     "pl": "dostęp"
+    },
+    {
+     "en": "accession",
+     "pl": "przystąpienie"
+    },
+    {
+     "en": "armed conflict",
+     "pl": "konflikt zbrojny"
+    },
+    {
+     "en": "bank loan",
+     "pl": "kredyt bankowy"
+    },
+    {
+     "en": "convention",
+     "pl": "konwencja"
+    },
+    {
+     "en": "deprivation",
+     "pl": "pozbawienie"
+    },
+    {
+     "en": "developed countries",
+     "pl": "kraje rozwinięte"
+    },
+    {
+     "en": "developing countries",
+     "pl": "kraje rozwijające się"
+    },
+    {
+     "en": "economic crisis",
+     "pl": "kryzys ekonomiczny"
+    },
+    {
+     "en": "economic growth",
+     "pl": "rozwój ekonomiczny"
+    },
+    {
+     "en": "education",
+     "pl": "edukacja"
+    },
+    {
+     "en": "ensure",
+     "pl": "zapewniać"
+    },
+    {
+     "en": "equality",
+     "pl": "równość"
+    },
+    {
+     "en": "foreign policy",
+     "pl": "polityka zagraniczna"
+    },
+    {
+     "en": "hazardous",
+     "pl": "niebezpieczny"
+    },
+    {
+     "en": "health services",
+     "pl": "usługi zdrowotne"
+    },
+    {
+     "en": "healthcare",
+     "pl": "opieka zdrowotna"
+    },
+    {
+     "en": "improve",
+     "pl": "poprawić"
+    },
+    {
+     "en": "inequality",
+     "pl": "nierówność"
+    },
+    {
+     "en": "infant mortality",
+     "pl": "umieralność"
+    },
+    {
+     "en": "injustice",
+     "pl": "niesprawiedliwos¢"
+    },
+    {
+     "en": "integration",
+     "pl": "integracja"
+    },
+    {
+     "en": "international organizations",
+     "pl": "organizacje międzynarodowe"
+    },
+    {
+     "en": "issue",
+     "pl": "sprawa, zagadnienie"
+    },
+    {
+     "en": "legal act",
+     "pl": "akt prawny"
+    },
+    {
+     "en": "maternal mortality",
+     "pl": "umieralność matek"
+    },
+    {
+     "en": "membership",
+     "pl": "członkostwo"
+    },
+    {
+     "en": "neglect",
+     "pl": "zaniedbywać"
+    },
+    {
+     "en": "population",
+     "pl": "ludność"
+    },
+    {
+     "en": "powerful",
+     "pl": "potężny"
+    },
+    {
+     "en": "poverty",
+     "pl": "bieda"
+    },
+    {
+     "en": "priority",
+     "pl": "priorytet"
+    },
+    {
+     "en": "protect",
+     "pl": "chronić"
+    },
+    {
+     "en": "protection",
+     "pl": "ochrona"
+    },
+    {
+     "en": "provide",
+     "pl": "dostarczać"
+    },
+    {
+     "en": "raise funds",
+     "pl": "zbierać fundusze"
+    },
+    {
+     "en": "right",
+     "pl": "prawo"
+    },
+    {
+     "en": "safety",
+     "pl": "bezpieczeństwo"
+    },
+    {
+     "en": "security policy",
+     "pl": "polityka bezpieczeństwa"
+    },
+    {
+     "en": "social",
+     "pl": "społeczny"
+    },
+    {
+     "en": "tackle",
+     "pl": "stawiać czoło"
+    },
+    {
+     "en": "threat",
+     "pl": "zagrożenie"
+    },
+    {
+     "en": "violence",
+     "pl": "przemoc"
+    },
+    {
+     "en": "weak",
+     "pl": "słaby niemowląt"
+    },
+    {
+     "en": "weapons",
+     "pl": "broń"
+    }
+   ]
+  },
+  {
+   "deck": "14.2 Religion",
+   "items": [
+    {
+     "en": "Anglicanism",
+     "pl": "anglikanizm"
+    },
+    {
+     "en": "Baptists",
+     "pl": "baptyści"
+    },
+    {
+     "en": "Buddhism",
+     "pl": "buddyzm"
+    },
+    {
+     "en": "Buddhist",
+     "pl": "buddysta/ka"
+    },
+    {
+     "en": "Catholicism",
+     "pl": "katolicyzm"
+    },
+    {
+     "en": "Confucianism",
+     "pl": "konfucjanizm"
+    },
+    {
+     "en": "Eastern Orthodox Church",
+     "pl": "Kościół prawosławny"
+    },
+    {
+     "en": "Hinduism",
+     "pl": "hinduizm"
+    },
+    {
+     "en": "Islam",
+     "pl": "islam"
+    },
+    {
+     "en": "Jainism",
+     "pl": "dzinizm"
+    },
+    {
+     "en": "Jew",
+     "pl": "żyd"
+    },
+    {
+     "en": "Judaism",
+     "pl": "judaizm"
+    },
+    {
+     "en": "Muslim",
+     "pl": "muzułmanin/ka"
+    },
+    {
+     "en": "Protestantism",
+     "pl": "protestantyzm"
+    },
+    {
+     "en": "Roman Catholic church",
+     "pl": "Kościół rzymskokatolicki"
+    },
+    {
+     "en": "Shinto",
+     "pl": "szintoizm"
+    },
+    {
+     "en": "Sikhism",
+     "pl": "sikhizm"
+    },
+    {
+     "en": "the Annunciation",
+     "pl": "zwiastowanie"
+    },
+    {
+     "en": "Apostle",
+     "pl": "apostoł"
+    },
+    {
+     "en": "asceticism",
+     "pl": "ascetyzm"
+    },
+    {
+     "en": "baptism",
+     "pl": "chrzest"
+    },
+    {
+     "en": "belief",
+     "pl": "wiara"
+    },
+    {
+     "en": "believe",
+     "pl": "wierzyć"
+    },
+    {
+     "en": "caste system",
+     "pl": "system kastowy"
+    },
+    {
+     "en": "ceremony",
+     "pl": "ceremonia"
+    },
+    {
+     "en": "civilization",
+     "pl": "cywilizacja"
+    },
+    {
+     "en": "conscience",
+     "pl": "sumienie"
+    },
+    {
+     "en": "creator",
+     "pl": "stwórca"
+    },
+    {
+     "en": "cross",
+     "pl": "krzyż"
+    },
+    {
+     "en": "crucify",
+     "pl": "ukrzyżować"
+    },
+    {
+     "en": "deadly sins",
+     "pl": "grzechy główne"
+    },
+    {
+     "en": "Decalogue",
+     "pl": "Dekalog"
+    },
+    {
+     "en": "deeds",
+     "pl": "uczynki"
+    },
+    {
+     "en": "deity",
+     "pl": "bóstwo"
+    },
+    {
+     "en": "eternal life",
+     "pl": "życie wieczne"
+    },
+    {
+     "en": "ethical",
+     "pl": "etyczny"
+    },
+    {
+     "en": "evil",
+     "pl": "zło"
+    },
+    {
+     "en": "Five Pillars of islam",
+     "pl": "pieć filarów islamu"
+    },
+    {
+     "en": "glory",
+     "pl": "chwała"
+    },
+    {
+     "en": "God",
+     "pl": "Bóg"
+    },
+    {
+     "en": "heaven",
+     "pl": "niebo"
+    },
+    {
+     "en": "hell",
+     "pl": "piekło"
+    },
+    {
+     "en": "Holy Spirit",
+     "pl": "Duch Święty"
+    },
+    {
+     "en": "karma Lord's Prayer/Our Father/Pater Noster",
+     "pl": "Ojcze nasz"
+    },
+    {
+     "en": "Mecca",
+     "pl": "Mekka"
+    },
+    {
+     "en": "meditation",
+     "pl": "medytacja"
+    },
+    {
+     "en": "miracle",
+     "pl": "cud"
+    },
+    {
+     "en": "monotheistic",
+     "pl": "monoteistyczny"
+    },
+    {
+     "en": "moral",
+     "pl": "moralny"
+    },
+    {
+     "en": "mortal sin",
+     "pl": "grzech śmiertelny"
+    },
+    {
+     "en": "Muhammad",
+     "pl": "Mahomet"
+    },
+    {
+     "en": "New Testament",
+     "pl": "Nowy Testament"
+    },
+    {
+     "en": "Old Testament",
+     "pl": "Stary Testament"
+    },
+    {
+     "en": "origins",
+     "pl": "początki"
+    },
+    {
+     "en": "pilgrimage",
+     "pl": "pielgrzymka"
+    },
+    {
+     "en": "polytheistic",
+     "pl": "politeistyczny"
+    },
+    {
+     "en": "preach",
+     "pl": "głosić, nauczać"
+    },
+    {
+     "en": "punish",
+     "pl": "karać"
+    },
+    {
+     "en": "purgatory",
+     "pl": "czyściec"
+    },
+    {
+     "en": "Ramadan",
+     "pl": "ramadan"
+    },
+    {
+     "en": "reincarnation",
+     "pl": "reinkarnacja"
+    },
+    {
+     "en": "the Resurrection",
+     "pl": "zmartwychwstanie"
+    },
+    {
+     "en": "reward",
+     "pl": "nagradzać"
+    },
+    {
+     "en": "ritual",
+     "pl": "rytuał"
+    },
+    {
+     "en": "Satan",
+     "pl": "Szatan"
+    },
+    {
+     "en": "saviour",
+     "pl": "zbawiciel"
+    },
+    {
+     "en": "sect",
+     "pl": "sekta"
+    },
+    {
+     "en": "shrine",
+     "pl": "kaplica"
+    },
+    {
+     "en": "sin",
+     "pl": "grzech, zgrzeszyć"
+    },
+    {
+     "en": "temple",
+     "pl": "świątynia"
+    },
+    {
+     "en": "temptation",
+     "pl": "pokusa"
+    },
+    {
+     "en": "Ten Commandments",
+     "pl": "dziesięć przykazań Bożych"
+    },
+    {
+     "en": "trespass",
+     "pl": "naruszać czyjeś prawa"
+    },
+    {
+     "en": "virtue",
+     "pl": "cnota"
+    },
+    {
+     "en": "worship",
+     "pl": "oddawać cześć, wielbić"
+    },
+    {
+     "en": "envy",
+     "pl": "zazdrość"
+    },
+    {
+     "en": "gluttony",
+     "pl": "nieumiarkowanie w jedzeniu i piciu"
+    },
+    {
+     "en": "greed",
+     "pl": "chciwość"
+    },
+    {
+     "en": "lust",
+     "pl": "nieczystość"
+    },
+    {
+     "en": "pride",
+     "pl": "pycha"
+    },
+    {
+     "en": "sloth",
+     "pl": "lenistwo"
+    },
+    {
+     "en": "wrath",
+     "pl": "gniew"
+    }
+   ]
+  },
+  {
+   "deck": "14.3 Henry VIII",
+   "items": [
+    {
+     "en": "s wives",
+     "pl": "and « in times when him fame. and. She had . and married king, still being sd until he was crowned queen."
+    },
+    {
+     "en": "adultery",
+     "pl": "cudzołóstwo"
+    },
+    {
+     "en": "annul",
+     "pl": "anulować"
+    },
+    {
+     "en": "annulment",
+     "pl": "anulowanie"
+    },
+    {
+     "en": "behead",
+     "pl": "ściąć"
+    },
+    {
+     "en": "betroth",
+     "pl": "zaręczyć się"
+    },
+    {
+     "en": "bravery",
+     "pl": "męstwo, odwaga"
+    },
+    {
+     "en": "coronation",
+     "pl": "koronacja"
+    },
+    {
+     "en": "court",
+     "pl": "dwór"
+    },
+    {
+     "en": "crowned",
+     "pl": "koronowany"
+    },
+    {
+     "en": "dowry",
+     "pl": "posag"
+    },
+    {
+     "en": "execution",
+     "pl": "egzekucja"
+    },
+    {
+     "en": "heir",
+     "pl": "dziedzic, następca tronu"
+    },
+    {
+     "en": "illegitimate children",
+     "pl": "nieślubne dzieci"
+    },
+    {
+     "en": "incest",
+     "pl": "kazirodztwo"
+    },
+    {
+     "en": "infidelity",
+     "pl": "niewierność"
+    },
+    {
+     "en": "mistress",
+     "pl": "kochanka"
+    },
+    {
+     "en": "out of wedlock",
+     "pl": "z nieprawego łoża"
+    },
+    {
+     "en": "political match",
+     "pl": "małżeństwo polityczne"
+    },
+    {
+     "en": "renounce",
+     "pl": "zrzec się (tytułu)"
+    },
+    {
+     "en": "royalty",
+     "pl": "rodzina królewska"
+    },
+    {
+     "en": "stillborn",
+     "pl": "martwo urodzony"
+    },
+    {
+     "en": "successor",
+     "pl": "następca"
+    },
+    {
+     "en": "treason",
+     "pl": "zdrada państwa"
+    }
+   ]
+  }
+ ]
+}
