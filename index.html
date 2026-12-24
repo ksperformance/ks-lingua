@@ -327,6 +327,7 @@ function pickItems(scope,n){const sd=selDecks(),all=Object.values(S.items).filte
 
 /* ---------- import ---------- */
 function parseDeck(txt,name){txt=txt.trim();if(!txt)throw new Error('pole jest puste');
+ if(/^%PDF|\uFFFD{3}/.test(txt)||(txt.match(/[\u0000-\u0008\u000e-\u001f\uFFFD]/g)||[]).length>20)throw new Error('to jest plik PDF, nie kurs – wrzuć go do czatu z Claude');
  let deck=name||'Moja talia',rows=[],book='';
  if(txt[0]==='{'||txt[0]==='['){const j=JSON.parse(txt);
   if(j&&j.items&&!Array.isArray(j.items))return{backup:j};
@@ -629,7 +630,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='q'){libQ=t.value;const p=t.selectionStart;draw();const n=$('#q');if(n){n.focus();n.setSelectionRange(p,p)}}
  else if(t.id==='s-lang'){S.set.lang=t.value;S.sel=[];curBook=null;save();draw()}
  else if(t.id==='s-len'||t.id==='s-len2'){S.set.len=+t.value;save();if(t.id==='s-len2')draw()}else if(t.id==='s-nw'){S.set.nw=+t.value;save()}else if(t.id==='s-dir'){S.set.dir=t.value;save()}});
-document.addEventListener('change',e=>{if(e.target.id==='ph'&&e.target.files&&e.target.files.length){readPhotos(e.target.files);return}if(e.target.id==='fl'&&e.target.files[0]){const r=new FileReader();r.onload=()=>{$('#imp').value=String(r.result)};r.readAsText(e.target.files[0])}});
+document.addEventListener('change',e=>{if(e.target.id==='ph'&&e.target.files&&e.target.files.length){readPhotos(e.target.files);return}if(e.target.id==='fl'&&e.target.files[0]){if(/\.(pdf|docx?|jpe?g|png|zip)$/i.test(e.target.files[0].name)){toast('To nie jest plik kursu. PDF wrzuć do czatu z Claude – zrobię z niego kurs.');e.target.value='';return}const r=new FileReader();r.onload=()=>{$('#imp').value=String(r.result)};r.readAsText(e.target.files[0])}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b)act(b.dataset.act,b)});
 async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  switch(a){
