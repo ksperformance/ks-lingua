@@ -1,0 +1,775 @@
+{
+ "book": "Rosyjski w tłumaczeniach – próbka (lekcje 16 i 34)",
+ "lang": "ru",
+ "decks": [
+  {
+   "deck": "Lekcja 16 – Przysłówki: słówka",
+   "items": [
+    {
+     "en": "хорошо́",
+     "pl": "dobrze",
+     "type": "word"
+    },
+    {
+     "en": "пло́хо",
+     "pl": "źle",
+     "type": "word"
+    },
+    {
+     "en": "гро́мко",
+     "pl": "głośno",
+     "type": "word"
+    },
+    {
+     "en": "ти́хо",
+     "pl": "cicho",
+     "type": "word"
+    },
+    {
+     "en": "бы́стро",
+     "pl": "szybko",
+     "type": "word"
+    },
+    {
+     "en": "ме́дленно",
+     "pl": "wolno",
+     "type": "word"
+    },
+    {
+     "en": "пра́вильно",
+     "pl": "prawidłowo",
+     "type": "word"
+    },
+    {
+     "en": "до́лго",
+     "pl": "długo",
+     "type": "word"
+    },
+    {
+     "en": "легко́",
+     "pl": "łatwo",
+     "type": "word"
+    },
+    {
+     "en": "сло́жно",
+     "pl": "trudno",
+     "type": "word"
+    },
+    {
+     "en": "кру́то / клёво",
+     "pl": "super (potocznie)",
+     "type": "word"
+    },
+    {
+     "en": "безопа́сно",
+     "pl": "bezpiecznie",
+     "type": "word"
+    },
+    {
+     "en": "опа́сно",
+     "pl": "niebezpiecznie",
+     "type": "word"
+    },
+    {
+     "en": "ма́ло",
+     "pl": "mało",
+     "type": "word"
+    },
+    {
+     "en": "мно́го",
+     "pl": "dużo",
+     "type": "word"
+    },
+    {
+     "en": "о́чень",
+     "pl": "bardzo",
+     "type": "word"
+    },
+    {
+     "en": "сли́шком",
+     "pl": "zbyt",
+     "type": "word"
+    },
+    {
+     "en": "то́чно",
+     "pl": "dokładnie",
+     "type": "word"
+    },
+    {
+     "en": "ве́село",
+     "pl": "wesoło",
+     "type": "word"
+    },
+    {
+     "en": "ску́чно",
+     "pl": "nudno",
+     "type": "word"
+    },
+    {
+     "en": "прия́тно",
+     "pl": "miło",
+     "type": "word"
+    },
+    {
+     "en": "гру́стно",
+     "pl": "smutno",
+     "type": "word"
+    },
+    {
+     "en": "хо́лодно",
+     "pl": "zimno",
+     "type": "word"
+    },
+    {
+     "en": "жа́рко",
+     "pl": "gorąco",
+     "type": "word"
+    },
+    {
+     "en": "тепло́",
+     "pl": "ciepło",
+     "type": "word"
+    },
+    {
+     "en": "шу́мно",
+     "pl": "hałaśliwie",
+     "type": "word"
+    },
+    {
+     "en": "бли́зко",
+     "pl": "blisko",
+     "type": "word"
+    },
+    {
+     "en": "недалеко́",
+     "pl": "niedaleko",
+     "type": "word"
+    },
+    {
+     "en": "далеко́",
+     "pl": "daleko",
+     "type": "word"
+    },
+    {
+     "en": "как?",
+     "pl": "jak?",
+     "type": "word"
+    },
+    {
+     "en": "когда́?",
+     "pl": "kiedy?",
+     "type": "word"
+    },
+    {
+     "en": "весна́ – весно́й",
+     "pl": "wiosna – wiosną",
+     "type": "word"
+    },
+    {
+     "en": "ле́то – ле́том",
+     "pl": "lato – latem",
+     "type": "word"
+    },
+    {
+     "en": "о́сень – о́сенью",
+     "pl": "jesień – jesienią",
+     "type": "word"
+    },
+    {
+     "en": "зима́ – зимо́й",
+     "pl": "zima – zimą",
+     "type": "word"
+    },
+    {
+     "en": "по-англи́йски",
+     "pl": "po angielsku",
+     "type": "word"
+    },
+    {
+     "en": "по-украи́нски",
+     "pl": "po ukraińsku",
+     "type": "word"
+    },
+    {
+     "en": "по-испа́нски",
+     "pl": "po hiszpańsku",
+     "type": "word"
+    },
+    {
+     "en": "по-францу́зски",
+     "pl": "po francusku",
+     "type": "word"
+    },
+    {
+     "en": "по-по́льски",
+     "pl": "po polsku",
+     "type": "word"
+    },
+    {
+     "en": "по-неме́цки",
+     "pl": "po niemiecku",
+     "type": "word"
+    },
+    {
+     "en": "по-италья́нски",
+     "pl": "po włosku",
+     "type": "word"
+    },
+    {
+     "en": "по-шве́дски",
+     "pl": "po szwedzku",
+     "type": "word"
+    },
+    {
+     "en": "по-кита́йски",
+     "pl": "po chińsku",
+     "type": "word"
+    },
+    {
+     "en": "по-португа́льски",
+     "pl": "po portugalsku",
+     "type": "word"
+    },
+    {
+     "en": "по-япо́нски",
+     "pl": "po japońsku",
+     "type": "word"
+    }
+   ],
+   "t": 1
+  },
+  {
+   "deck": "Lekcja 16 – Przysłówki: zdania PL→RU",
+   "items": [
+    {
+     "en": "Как она́ поёт?",
+     "pl": "Jak ona śpiewa?",
+     "type": "sentence"
+    },
+    {
+     "en": "Она́ бы́стро чита́ет?",
+     "pl": "Ona szybko czyta?",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́та студе́нтка рису́ет краси́во.",
+     "pl": "Ta studentka pięknie rysuje.",
+     "type": "sentence"
+    },
+    {
+     "en": "Все ба́бушки вку́сно гото́вят.",
+     "pl": "Wszystkie babcie smacznie gotują.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я ничего́ не понима́ю, потому́ что он бы́стро говори́т.",
+     "pl": "Niczego nie rozumiem, dlatego że on szybko mówi.",
+     "type": "sentence"
+    },
+    {
+     "en": "Как хорошо́ ты сего́дня вы́глядишь!",
+     "pl": "Jak dobrze dzisiaj wyglądasz!",
+     "type": "sentence"
+    },
+    {
+     "en": "Как ты себя́ чу́вствуешь? Хорошо́ и́ли пло́хо?",
+     "pl": "Jak się czujesz? Dobrze czy źle?",
+     "type": "sentence"
+    },
+    {
+     "en": "Я ужа́сно себя́ чу́вствую.",
+     "pl": "Czuję się okropnie.",
+     "type": "sentence"
+    },
+    {
+     "en": "Сего́дня мы отли́чно себя́ чу́вствуем.",
+     "pl": "Dzisiaj czujemy się wspaniale.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы внима́тельно слу́шаем учи́теля на уро́ке.",
+     "pl": "My uważnie słuchamy nauczyciela na lekcji.",
+     "type": "sentence"
+    },
+    {
+     "en": "Зимо́й и о́сенью хо́лодно, а ле́том и весно́й тепло́.",
+     "pl": "Zimą i jesienią jest chłodno, a latem i wiosną jest ciepło.",
+     "type": "sentence"
+    },
+    {
+     "en": "Сего́дня в Калинингра́де жа́рко.",
+     "pl": "Dzisiaj w Kaliningradzie jest upalnie/gorąco.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я не люблю́, когда́ так шу́мно.",
+     "pl": "Nie lubię, jak jest tak hałaśliwie.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы живём бли́зко больни́цы.",
+     "pl": "My mieszkamy blisko szpitala.",
+     "type": "sentence"
+    },
+    {
+     "en": "На́ша шко́ла недалеко́ от до́ма.",
+     "pl": "Nasza szkoła jest niedaleko domu.",
+     "type": "sentence"
+    },
+    {
+     "en": "Моя́ кварти́ра далеко́.",
+     "pl": "Moje mieszkanie jest daleko.",
+     "type": "sentence"
+    },
+    {
+     "en": "Ле́том о́чень жа́рко.",
+     "pl": "Latem jest bardzo upalnie/gorąco.",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́тот а́втор пи́шет интере́сно, а тот неинтере́сно.",
+     "pl": "Ten autor ciekawie pisze, a tamten – nieciekawie.",
+     "type": "sentence"
+    },
+    {
+     "en": "Вы говори́те по-ру́сски хорошо́, а мы пло́хо.",
+     "pl": "Wy mówicie po rosyjsku dobrze, a my – słabo.",
+     "type": "sentence"
+    },
+    {
+     "en": "Молоды́е лю́ди бе́гло говоря́т по-англи́йски.",
+     "pl": "Młodzi ludzie biegle mówią po angielsku.",
+     "type": "sentence"
+    },
+    {
+     "en": "Как вы говори́те по-по́льски?",
+     "pl": "Jak wy mówicie po polsku?",
+     "type": "sentence"
+    },
+    {
+     "en": "Я немно́жко говорю́ по-францу́зски.",
+     "pl": "Ja trochę mówię po francusku.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы ма́ло спим в бу́дни, потому́ что мы мно́го рабо́таем.",
+     "pl": "W tygodniu mało śpimy, bo dużo pracujemy.",
+     "type": "sentence"
+    },
+    {
+     "en": "Ты о́чень гро́мко поёшь.",
+     "pl": "Bardzo głośno śpiewasz.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы сли́шком ма́ло отдыха́ем по выходны́м.",
+     "pl": "My za mało odpoczywamy w weekendy.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мне ве́село.",
+     "pl": "Jest mi wesoło.",
+     "type": "sentence"
+    },
+    {
+     "en": "Почему́ вам так ве́село?",
+     "pl": "Dlaczego jest panu tak wesoło?",
+     "type": "sentence"
+    },
+    {
+     "en": "Бра́ту ску́чно на уро́ке матема́тики.",
+     "pl": "Bratu jest nudno na lekcji matematyki.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мне о́чень прия́тно.",
+     "pl": "Jest mi bardzo miło.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мне гру́стно, а ей ве́село.",
+     "pl": "Jest mi smutno, a jej jest wesoło.",
+     "type": "sentence"
+    },
+    {
+     "en": "Вы высоко́ пры́гаете?",
+     "pl": "Wysoko skaczecie?",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы то́чно не зна́ем, что э́то.",
+     "pl": "My dokładnie nie wiemy, co to jest.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я серьёзно ду́маю о бу́дущем.",
+     "pl": "Ja poważnie myślę o przyszłości.",
+     "type": "sentence"
+    },
+    {
+     "en": "Осторо́жно! Там опа́сно!",
+     "pl": "Uwaga! Tam jest niebezpiecznie!",
+     "type": "sentence"
+    },
+    {
+     "en": "Здесь безопа́сно.",
+     "pl": "Tutaj jest bezpiecznie.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я́цек споко́йно отвеча́ет на вопро́сы.",
+     "pl": "Jacek spokojnie odpowiada na pytania.",
+     "type": "sentence"
+    }
+   ],
+   "t": 0
+  },
+  {
+   "deck": "Lekcja 34 – Znak miękki: słówka",
+   "items": [
+    {
+     "en": "семья́",
+     "pl": "rodzina",
+     "type": "word"
+    },
+    {
+     "en": "серьёзный",
+     "pl": "poważny",
+     "type": "word"
+    },
+    {
+     "en": "пальто́",
+     "pl": "płaszcz",
+     "type": "word"
+    },
+    {
+     "en": "пла́тье",
+     "pl": "sukienka",
+     "type": "word"
+    },
+    {
+     "en": "ско́лько",
+     "pl": "ile",
+     "type": "word"
+    },
+    {
+     "en": "то́лько",
+     "pl": "tylko",
+     "type": "word"
+    },
+    {
+     "en": "карье́ра",
+     "pl": "kariera",
+     "type": "word"
+    },
+    {
+     "en": "мышь",
+     "pl": "mysz",
+     "type": "word"
+    },
+    {
+     "en": "ночь",
+     "pl": "noc",
+     "type": "word"
+    },
+    {
+     "en": "тетра́дь",
+     "pl": "zeszyt",
+     "type": "word"
+    },
+    {
+     "en": "мать",
+     "pl": "matka",
+     "type": "word"
+    },
+    {
+     "en": "пло́щадь",
+     "pl": "plac",
+     "type": "word"
+    },
+    {
+     "en": "дочь",
+     "pl": "córka",
+     "type": "word"
+    },
+    {
+     "en": "ра́дость",
+     "pl": "radość",
+     "type": "word"
+    },
+    {
+     "en": "мысль",
+     "pl": "myśl",
+     "type": "word"
+    },
+    {
+     "en": "друг – друзья́",
+     "pl": "przyjaciel – przyjaciele",
+     "type": "word"
+    },
+    {
+     "en": "брат – бра́тья",
+     "pl": "brat – bracia",
+     "type": "word"
+    },
+    {
+     "en": "сын – сыновья́",
+     "pl": "syn – synowie",
+     "type": "word"
+    },
+    {
+     "en": "де́рево – дере́вья",
+     "pl": "drzewo – drzewa",
+     "type": "word"
+    },
+    {
+     "en": "лист – ли́стья",
+     "pl": "liść – liście",
+     "type": "word"
+    },
+    {
+     "en": "чита́ть",
+     "pl": "czytać",
+     "type": "word"
+    },
+    {
+     "en": "де́лать",
+     "pl": "robić",
+     "type": "word"
+    },
+    {
+     "en": "занима́ться",
+     "pl": "zajmować się",
+     "type": "word"
+    },
+    {
+     "en": "купи́ть",
+     "pl": "kupić",
+     "type": "word"
+    },
+    {
+     "en": "прода́ть",
+     "pl": "sprzedać",
+     "type": "word"
+    },
+    {
+     "en": "бить",
+     "pl": "bić",
+     "type": "word"
+    },
+    {
+     "en": "пить",
+     "pl": "pić",
+     "type": "word"
+    },
+    {
+     "en": "шить",
+     "pl": "szyć",
+     "type": "word"
+    },
+    {
+     "en": "пять – два́дцать",
+     "pl": "5 – 20",
+     "type": "word"
+    },
+    {
+     "en": "три́дцать",
+     "pl": "30",
+     "type": "word"
+    },
+    {
+     "en": "пятьдеся́т – во́семьдесят",
+     "pl": "50 – 80",
+     "type": "word"
+    }
+   ],
+   "t": 1
+  },
+  {
+   "deck": "Lekcja 34 – Znak miękki: zdania PL→RU",
+   "items": [
+    {
+     "en": "Я хочу́ рабо́тать в фи́рме «Матрёшка».",
+     "pl": "Ja chcę pracować w firmie Matrioszka.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я о́чень люблю́ чита́ть кни́ги.",
+     "pl": "Bardzo lubię czytać książki.",
+     "type": "sentence"
+    },
+    {
+     "en": "Что ты говори́шь?",
+     "pl": "Co ty mówisz?",
+     "type": "sentence"
+    },
+    {
+     "en": "Куда́ ты идёшь?",
+     "pl": "Dokąd idziesz?",
+     "type": "sentence"
+    },
+    {
+     "en": "Я увлека́юсь спо́ртом.",
+     "pl": "Pasjonuję się sportem.",
+     "type": "sentence"
+    },
+    {
+     "en": "Чем ты занима́ешься?",
+     "pl": "Czym się zajmujesz?",
+     "type": "sentence"
+    },
+    {
+     "en": "Кому́ они́ улыба́ются?",
+     "pl": "Do kogo oni się uśmiechają?",
+     "type": "sentence"
+    },
+    {
+     "en": "Вы у́читесь в шко́ле?",
+     "pl": "Wy uczycie się w szkole?",
+     "type": "sentence"
+    },
+    {
+     "en": "Я интересу́юсь маши́нами.",
+     "pl": "Ja interesuję się samochodami.",
+     "type": "sentence"
+    },
+    {
+     "en": "Где вы встреча́етесь?",
+     "pl": "Gdzie się spotykacie?",
+     "type": "sentence"
+    },
+    {
+     "en": "Нам на́до учи́ться.",
+     "pl": "Musimy się uczyć.",
+     "type": "sentence"
+    },
+    {
+     "en": "Я хочу́ прода́ть кварти́ру.",
+     "pl": "Chcę sprzedać mieszkanie.",
+     "type": "sentence"
+    },
+    {
+     "en": "Моя́ дочь пое́хала на кани́кулы.",
+     "pl": "Moja córka pojechała na wakacje.",
+     "type": "sentence"
+    },
+    {
+     "en": "Там мышь!",
+     "pl": "Tam jest mysz!",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́то бу́дет дли́нная ночь.",
+     "pl": "To będzie długa noc.",
+     "type": "sentence"
+    },
+    {
+     "en": "Где твоя́ тетра́дь?",
+     "pl": "Gdzie twój zeszyt?",
+     "type": "sentence"
+    },
+    {
+     "en": "Мо́жешь откры́ть дверь?",
+     "pl": "Możesz otworzyć drzwi?",
+     "type": "sentence"
+    },
+    {
+     "en": "Моя́ ма́ма шьёт сви́тер.",
+     "pl": "Moja mama szyje sweter.",
+     "type": "sentence"
+    },
+    {
+     "en": "Моя́ семья́ живёт в Росси́и.",
+     "pl": "Moja rodzina mieszka w Rosji.",
+     "type": "sentence"
+    },
+    {
+     "en": "У меня́ но́вое пла́тье.",
+     "pl": "Mam nową sukienkę.",
+     "type": "sentence"
+    },
+    {
+     "en": "Как твоё здоро́вье?",
+     "pl": "Jak twoje zdrowie?",
+     "type": "sentence"
+    },
+    {
+     "en": "Где моё пальто́?",
+     "pl": "Gdzie jest mój płaszcz?",
+     "type": "sentence"
+    },
+    {
+     "en": "Мои́ бра́тья уже́ до́ма.",
+     "pl": "Moi bracia są już w domu.",
+     "type": "sentence"
+    },
+    {
+     "en": "Где твои́ друзья́?",
+     "pl": "Gdzie są twoi przyjaciele?",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́то ста́рые и высо́кие дере́вья.",
+     "pl": "To są stare i wysokie drzewa.",
+     "type": "sentence"
+    },
+    {
+     "en": "Она́ по́лька.",
+     "pl": "Ona jest Polką.",
+     "type": "sentence"
+    },
+    {
+     "en": "Почему́ э́та по́лка пуста́я?",
+     "pl": "Dlaczego ta półka jest pusta?",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́то у́гол.",
+     "pl": "To jest kąt.",
+     "type": "sentence"
+    },
+    {
+     "en": "Э́то у́голь.",
+     "pl": "To jest węgiel.",
+     "type": "sentence"
+    },
+    {
+     "en": "Кра́сная пло́щадь – э́то гла́вная пло́щадь Москвы́.",
+     "pl": "Plac Czerwony jest głównym placem Moskwy.",
+     "type": "sentence"
+    },
+    {
+     "en": "Ско́лько тебе́ лет?",
+     "pl": "Ile masz lat?",
+     "type": "sentence"
+    },
+    {
+     "en": "Мне два́дцать пять лет.",
+     "pl": "Mam dwadzieścia pięć lat.",
+     "type": "sentence"
+    },
+    {
+     "en": "Ему́ шестна́дцать лет.",
+     "pl": "On ma szesnaście lat.",
+     "type": "sentence"
+    },
+    {
+     "en": "Мы дру́жим уже́ три́дцать шесть лет.",
+     "pl": "Przyjaźnimy się już trzydzieści sześć lat.",
+     "type": "sentence"
+    },
+    {
+     "en": "Ско́лько вам лет?",
+     "pl": "Ile macie lat? / Ile pani/pan ma lat?",
+     "type": "sentence"
+    },
+    {
+     "en": "Бра́ту шесть лет, а сестре́ три го́да.",
+     "pl": "Brat ma sześć lat, a siostra – trzy lata.",
+     "type": "sentence"
+    }
+   ],
+   "t": 0
+  }
+ ]
+}
