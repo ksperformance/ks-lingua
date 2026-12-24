@@ -603,7 +603,12 @@ function vSummary(){const s=SES,rate=s.total?s.ok/s.total:0;
  '<div class="row" style="margin-top:22px"><div class="stat"><b>'+s.ok+'/'+s.total+'</b><span>od razu dobrze</span></div><div class="stat"><b>+'+s.xp+'</b><span>punktów XP</span></div><div class="stat"><b>'+s.grads+'</b><span>wyszło z biblioteki</span></div></div>'+
  '<div style="margin-top:26px;display:grid;gap:12px"><button class="btn block" data-act="again">'+(S.set.len?'Jeszcze '+S.set.len+' '+plw(S.set.len):'Jeszcze raz')+'</button>'+(s.missed.size?'<button class="btn sec block" data-act="start" data-mode="mix" data-scope="lib">Powtórz wpadki teraz</button>':'')+'<button class="btn ghost" data-act="home">Na dziś wystarczy – to też sukces</button></div>'}
 
-function draw(){let h;
+function cleanJunk(){try{const bad=/\bobj\b|endobj|<<|>>|%PDF|\/Type\b|\/Filter|\bstream\b/;let n=0;
+ Object.keys(S.decks).forEach(d=>{const its=Object.values(S.items).filter(i=>i.deck===d);if(its.length<50)return;
+  const j=its.filter(i=>bad.test(i.en)||bad.test(i.pl)).length;if(j<10||j<its.length*.05)return;
+  its.forEach(i=>delete S.items[i.id]);delete S.decks[d];n++});
+ if(n){S.sel=(S.sel||[]).filter(k=>S.decks[k]);if(curBook&&!Object.keys(S.decks).some(k=>S.decks[k].book===curBook))curBook=null;save();toast('Usunięto śmieciowy kurs z PDF-a')}}catch(e){}}
+function draw(){cleanJunk();let h;
  if(view==='session')h=vSession();else if(view==='summary')h=vSummary();
  else h=({home:vHome,lib:vLib,decks:vDecks,mine:vMine,set:vSet}[view]||vHome)()+tabbar();
  app.innerHTML=h;scrollTo(0,0);const a=$('#ans');if(a)a.focus({preventScroll:true});navSync()}
