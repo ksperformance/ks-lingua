@@ -1,0 +1,1007 @@
+{
+ "book": "Rosyjski dla początkujących (Czyrko, Spirydowicz) – lekcje 1–10",
+ "lang": "ru",
+ "t": 1,
+ "decks": [
+  {
+   "deck": "Lekcja 1 – Co to jest?",
+   "items": [
+    {
+     "en": "что?",
+     "pl": "co? (czyt. szto)",
+     "type": "word"
+    },
+    {
+     "en": "э́то",
+     "pl": "to (czyt. eta)",
+     "type": "word"
+    },
+    {
+     "en": "ко́мната",
+     "pl": "pokój (czyt. komnata)",
+     "type": "word"
+    },
+    {
+     "en": "потоло́к",
+     "pl": "sufit (czyt. patałók)",
+     "type": "word"
+    },
+    {
+     "en": "пол",
+     "pl": "podłoga (czyt. poł)",
+     "type": "word"
+    },
+    {
+     "en": "да",
+     "pl": "tak (czyt. da)",
+     "type": "word"
+    },
+    {
+     "en": "доска́",
+     "pl": "tablica (czyt. daska)",
+     "type": "word"
+    },
+    {
+     "en": "па́рта",
+     "pl": "ławka szkolna (czyt. parta)",
+     "type": "word"
+    },
+    {
+     "en": "ла́мпа",
+     "pl": "lampa (czyt. lampa)",
+     "type": "word"
+    },
+    {
+     "en": "стол",
+     "pl": "stół (czyt. stoł)",
+     "type": "word"
+    },
+    {
+     "en": "стул",
+     "pl": "krzesło (czyt. stuł)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 2 – Torba, mapa, książka",
+   "items": [
+    {
+     "en": "су́мка",
+     "pl": "teczka, torba (czyt. sumka)",
+     "type": "word"
+    },
+    {
+     "en": "ка́рта",
+     "pl": "mapa (czyt. karta)",
+     "type": "word"
+    },
+    {
+     "en": "нет",
+     "pl": "nie (czyt. niet)",
+     "type": "word"
+    },
+    {
+     "en": "не",
+     "pl": "nie (czyt. nie)",
+     "type": "word"
+    },
+    {
+     "en": "кни́га",
+     "pl": "książka (czyt. kniga)",
+     "type": "word"
+    },
+    {
+     "en": "карти́на",
+     "pl": "obraz (czyt. kartina)",
+     "type": "word"
+    },
+    {
+     "en": "каранда́ш",
+     "pl": "ołówek (czyt. karandasz)",
+     "type": "word"
+    },
+    {
+     "en": "перо́",
+     "pl": "pióro (czyt. pieró)",
+     "type": "word"
+    },
+    {
+     "en": "вот",
+     "pl": "oto (czyt. wot)",
+     "type": "word"
+    },
+    {
+     "en": "тут",
+     "pl": "tu, tutaj (czyt. tut)",
+     "type": "word"
+    },
+    {
+     "en": "то́же",
+     "pl": "też, także (czyt. tóże)",
+     "type": "word"
+    },
+    {
+     "en": "сестра́",
+     "pl": "siostra (czyt. siestra)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 3 – Gdzie co leży",
+   "items": [
+    {
+     "en": "как",
+     "pl": "jak (czyt. kak)",
+     "type": "word"
+    },
+    {
+     "en": "пи́шет",
+     "pl": "pisze (czyt. piszyt)",
+     "type": "word"
+    },
+    {
+     "en": "и́ли",
+     "pl": "czy, albo (czyt. ili)",
+     "type": "word"
+    },
+    {
+     "en": "лежи́т",
+     "pl": "leży (czyt. leżyt)",
+     "type": "word"
+    },
+    {
+     "en": "стои́т",
+     "pl": "stoi (czyt. stajit)",
+     "type": "word"
+    },
+    {
+     "en": "виси́т",
+     "pl": "wisi (czyt. wisit)",
+     "type": "word"
+    },
+    {
+     "en": "ландша́фт",
+     "pl": "pejzaż (czyt. łandszaft)",
+     "type": "word"
+    },
+    {
+     "en": "портфе́ль",
+     "pl": "teczka, teka (czyt. partfiel)",
+     "type": "word"
+    },
+    {
+     "en": "па́пка",
+     "pl": "teczka (papierowa, tekturowa) (czyt. papka)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 4 – Gdzie kto pracuje",
+   "items": [
+    {
+     "en": "сиди́т",
+     "pl": "siedzi (czyt. sidit)",
+     "type": "word"
+    },
+    {
+     "en": "на сту́ле",
+     "pl": "na krześle (czyt. na stulie)",
+     "type": "word"
+    },
+    {
+     "en": "живёт",
+     "pl": "mieszka (czyt. żywiot)",
+     "type": "word"
+    },
+    {
+     "en": "рабо́тает",
+     "pl": "pracuje (czyt. rabótajet)",
+     "type": "word"
+    },
+    {
+     "en": "на заво́де",
+     "pl": "w zakładzie przemysłowym (czyt. na zawodzie)",
+     "type": "word"
+    },
+    {
+     "en": "твоя́",
+     "pl": "twoja (czyt. twaja)",
+     "type": "word"
+    },
+    {
+     "en": "тётя",
+     "pl": "ciocia (czyt. tiotia)",
+     "type": "word"
+    },
+    {
+     "en": "в магази́не",
+     "pl": "w sklepie (czyt. w magaz'inie)",
+     "type": "word"
+    },
+    {
+     "en": "моя́",
+     "pl": "moja (czyt. maja)",
+     "type": "word"
+    },
+    {
+     "en": "мой дя́дя",
+     "pl": "mój wujek (czyt. moj diadia)",
+     "type": "word"
+    },
+    {
+     "en": "тетра́дь",
+     "pl": "zeszyt (czyt. tietrat')",
+     "type": "word"
+    },
+    {
+     "en": "ма́льчик",
+     "pl": "chłopiec (czyt. malczyk)",
+     "type": "word"
+    },
+    {
+     "en": "на стене́",
+     "pl": "na ścianie (czyt. na stienie)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 5 – Rodzina i zawody",
+   "items": [
+    {
+     "en": "мать",
+     "pl": "matka (czyt. mat')",
+     "type": "word"
+    },
+    {
+     "en": "оте́ц",
+     "pl": "ojciec (czyt. atiec)",
+     "type": "word"
+    },
+    {
+     "en": "в больни́це",
+     "pl": "w szpitalu (czyt. w balnicy)",
+     "type": "word"
+    },
+    {
+     "en": "врач",
+     "pl": "lekarz (czyt. wracz)",
+     "type": "word"
+    },
+    {
+     "en": "инжене́р",
+     "pl": "inżynier (czyt. inżyniér)",
+     "type": "word"
+    },
+    {
+     "en": "ма́стер",
+     "pl": "majster (czyt. mast'er)",
+     "type": "word"
+    },
+    {
+     "en": "ведь",
+     "pl": "przecież (czyt. wied')",
+     "type": "word"
+    },
+    {
+     "en": "учи́тельница",
+     "pl": "nauczycielka (czyt. uczytiel'nica)",
+     "type": "word"
+    },
+    {
+     "en": "телеви́зор",
+     "pl": "telewizor (czyt. tel'ewizar)",
+     "type": "word"
+    },
+    {
+     "en": "учени́к",
+     "pl": "uczeń (czyt. ucz'enik)",
+     "type": "word"
+    },
+    {
+     "en": "учени́ца",
+     "pl": "uczennica (czyt. ucz'enica)",
+     "type": "word"
+    },
+    {
+     "en": "о́коло",
+     "pl": "obok, koło (czyt. okała)",
+     "type": "word"
+    },
+    {
+     "en": "уже́",
+     "pl": "już (czyt. uże)",
+     "type": "word"
+    },
+    {
+     "en": "учи́тель",
+     "pl": "nauczyciel (czyt. uczytiel')",
+     "type": "word"
+    },
+    {
+     "en": "тепе́рь",
+     "pl": "teraz, obecnie (czyt. t'ep'er')",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 6 – Czytam, słucham, oglądam",
+   "items": [
+    {
+     "en": "письмо́",
+     "pl": "list (czyt. pis'mo)",
+     "type": "word"
+    },
+    {
+     "en": "включа́ет",
+     "pl": "włącza (czyt. fkliuczajet)",
+     "type": "word"
+    },
+    {
+     "en": "газе́ту",
+     "pl": "gazetę (czyt. gaziettu)",
+     "type": "word"
+    },
+    {
+     "en": "каку́ю",
+     "pl": "jaką (czyt. kakuju)",
+     "type": "word"
+    },
+    {
+     "en": "това́рищ",
+     "pl": "kolega (czyt. tawarisz'cz)",
+     "type": "word"
+    },
+    {
+     "en": "журна́л",
+     "pl": "czasopismo (czyt. żurnał)",
+     "type": "word"
+    },
+    {
+     "en": "смо́трит",
+     "pl": "ogląda, patrzy (czyt. smotrit)",
+     "type": "word"
+    },
+    {
+     "en": "по телеви́зору",
+     "pl": "przez telewizor (czyt. pa t'el'ewizaru)",
+     "type": "word"
+    },
+    {
+     "en": "матч",
+     "pl": "mecz (czyt. macz)",
+     "type": "word"
+    },
+    {
+     "en": "я слу́шаю",
+     "pl": "słucham (czyt. ja słuszaju)",
+     "type": "word"
+    },
+    {
+     "en": "переда́чу",
+     "pl": "audycję (czyt. p'er'edaczu)",
+     "type": "word"
+    },
+    {
+     "en": "по ра́дио",
+     "pl": "przez radio (czyt. pa radia)",
+     "type": "word"
+    },
+    {
+     "en": "реша́ет",
+     "pl": "rozwiązuje (czyt. r'eszajet)",
+     "type": "word"
+    },
+    {
+     "en": "зада́чу",
+     "pl": "zadanie (czyt. zadaczu)",
+     "type": "word"
+    },
+    {
+     "en": "о́чень",
+     "pl": "bardzo (czyt. oczen')",
+     "type": "word"
+    },
+    {
+     "en": "сло́жная",
+     "pl": "skomplikowana, złożona (czyt. słożnaja)",
+     "type": "word"
+    },
+    {
+     "en": "почему́",
+     "pl": "dlaczego (czyt. paczemu)",
+     "type": "word"
+    },
+    {
+     "en": "все",
+     "pl": "wszyscy (czyt. fsie)",
+     "type": "word"
+    },
+    {
+     "en": "они́",
+     "pl": "oni (czyt. ani)",
+     "type": "word"
+    },
+    {
+     "en": "бегу́т",
+     "pl": "biegną (czyt. b'egut)",
+     "type": "word"
+    },
+    {
+     "en": "бы́стро",
+     "pl": "szybko, prędko (czyt. bystra)",
+     "type": "word"
+    },
+    {
+     "en": "ну",
+     "pl": "no (czyt. nu)",
+     "type": "word"
+    },
+    {
+     "en": "понима́ешь",
+     "pl": "rozumiesz (czyt. panimajesz)",
+     "type": "word"
+    },
+    {
+     "en": "прибежи́т",
+     "pl": "przybiegnie (czyt. prib'eżyt)",
+     "type": "word"
+    },
+    {
+     "en": "получи́т",
+     "pl": "otrzyma (czyt. pałuczit)",
+     "type": "word"
+    },
+    {
+     "en": "награ́ду",
+     "pl": "nagrodę (czyt. nagradu)",
+     "type": "word"
+    },
+    {
+     "en": "но",
+     "pl": "ale (czyt. no)",
+     "type": "word"
+    },
+    {
+     "en": "заче́м",
+     "pl": "po co (czyt. zaczem)",
+     "type": "word"
+    },
+    {
+     "en": "оста́льные",
+     "pl": "pozostali (czyt. astal'nyje)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 7 – Kim pracujesz?",
+   "items": [
+    {
+     "en": "в магази́не",
+     "pl": "w sklepie (czyt. w magaz'inie)",
+     "type": "word"
+    },
+    {
+     "en": "продавщи́цей",
+     "pl": "jako sprzedawczyni (czyt. prodafszczicej)",
+     "type": "word"
+    },
+    {
+     "en": "в колхо́зе",
+     "pl": "w kołchozie (czyt. f kałchoz'e)",
+     "type": "word"
+    },
+    {
+     "en": "тракто́ристом",
+     "pl": "jako traktorzysta (czyt. traktaristam)",
+     "type": "word"
+    },
+    {
+     "en": "води́телем",
+     "pl": "jako kierowca (czyt. wadit'eliem)",
+     "type": "word"
+    },
+    {
+     "en": "сле́сарем",
+     "pl": "jako ślusarz (czyt. sliesariem)",
+     "type": "word"
+    },
+    {
+     "en": "те́хником",
+     "pl": "jako technik (czyt. tiechnikam)",
+     "type": "word"
+    },
+    {
+     "en": "на фа́брике",
+     "pl": "w fabryce (czyt. na fabrikie)",
+     "type": "word"
+    },
+    {
+     "en": "давно́",
+     "pl": "dawno (czyt. dawno)",
+     "type": "word"
+    },
+    {
+     "en": "неда́вно",
+     "pl": "niedawno (czyt. n'edawna)",
+     "type": "word"
+    },
+    {
+     "en": "то́карем",
+     "pl": "jako tokarz (czyt. tokariem)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 8 – Spotkanie, grzeczność",
+   "items": [
+    {
+     "en": "встре́ча",
+     "pl": "spotkanie (czyt. fstrieczia)",
+     "type": "word"
+    },
+    {
+     "en": "авто́бус",
+     "pl": "autobus (czyt. aftobus)",
+     "type": "word"
+    },
+    {
+     "en": "здра́вствуйте!",
+     "pl": "witajcie! dzień dobry! (czyt. zdrastwujt'e)",
+     "type": "word"
+    },
+    {
+     "en": "до́брый день!",
+     "pl": "dzień dobry! (czyt. dobryj dien')",
+     "type": "word"
+    },
+    {
+     "en": "как вы себя́ чу́вствуете?",
+     "pl": "jak się czujecie? (czyt. kak wy s'ebia czustwujet'e)",
+     "type": "word"
+    },
+    {
+     "en": "благодарю́",
+     "pl": "dziękuję (czyt. błagadarju)",
+     "type": "word"
+    },
+    {
+     "en": "отли́чно",
+     "pl": "wspaniale (czyt. atliczna)",
+     "type": "word"
+    },
+    {
+     "en": "сейча́с",
+     "pl": "teraz, obecnie (czyt. s'ejczas)",
+     "type": "word"
+    },
+    {
+     "en": "как пожива́ет ва́ша жена́?",
+     "pl": "jak się miewa pańska żona? (czyt. kak pażywajet wasza żyna)",
+     "type": "word"
+    },
+    {
+     "en": "спаси́бо",
+     "pl": "dziękuję (czyt. spasiba)",
+     "type": "word"
+    },
+    {
+     "en": "здесь выхожу́",
+     "pl": "tutaj wysiadam (czyt. zdies' wychażu)",
+     "type": "word"
+    },
+    {
+     "en": "до свида́нья!",
+     "pl": "do widzenia! (czyt. da swidania)",
+     "type": "word"
+    },
+    {
+     "en": "жела́ю успе́ха",
+     "pl": "życzę powodzenia, sukcesów (czyt. żełaju uspiecha)",
+     "type": "word"
+    },
+    {
+     "en": "мо́жно вас навести́ть?",
+     "pl": "czy można pana (panią) odwiedzić? (czyt. można was naw'estit')",
+     "type": "word"
+    },
+    {
+     "en": "пожа́луйста, жду вас",
+     "pl": "proszę bardzo, czekam na pana (czyt. pażałsta żdu was)",
+     "type": "word"
+    },
+    {
+     "en": "пе́рвый",
+     "pl": "pierwszy (czyt. p'erwyj)",
+     "type": "word"
+    },
+    {
+     "en": "второ́й",
+     "pl": "drugi (czyt. ftaroj)",
+     "type": "word"
+    },
+    {
+     "en": "тре́тий",
+     "pl": "trzeci (czyt. triet'ij)",
+     "type": "word"
+    },
+    {
+     "en": "четвёртый",
+     "pl": "czwarty (czyt. czetwiortyj)",
+     "type": "word"
+    },
+    {
+     "en": "пя́тый",
+     "pl": "piąty (czyt. piatyj)",
+     "type": "word"
+    },
+    {
+     "en": "шесто́й",
+     "pl": "szósty (czyt. szystoj)",
+     "type": "word"
+    },
+    {
+     "en": "седьмо́й",
+     "pl": "siódmy (czyt. s'ed'moj)",
+     "type": "word"
+    },
+    {
+     "en": "восьмо́й",
+     "pl": "ósmy (czyt. was'moj)",
+     "type": "word"
+    },
+    {
+     "en": "девя́тый",
+     "pl": "dziewiąty (czyt. d'ewiatyj)",
+     "type": "word"
+    },
+    {
+     "en": "деся́тый",
+     "pl": "dziesiąty (czyt. d'esiatyj)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 9 – Mój tydzień",
+   "items": [
+    {
+     "en": "неде́ля",
+     "pl": "tydzień (czyt. n'edielia)",
+     "type": "word"
+    },
+    {
+     "en": "(я) за́втракаю",
+     "pl": "jem śniadanie (czyt. zaftrakaju)",
+     "type": "word"
+    },
+    {
+     "en": "встаю́",
+     "pl": "wstaję (czyt. fstaju)",
+     "type": "word"
+    },
+    {
+     "en": "в шесть часо́в утра́",
+     "pl": "o szóstej rano (czyt. f szest' czasof utra)",
+     "type": "word"
+    },
+    {
+     "en": "снача́ла",
+     "pl": "najpierw (czyt. snaczała)",
+     "type": "word"
+    },
+    {
+     "en": "одева́юсь",
+     "pl": "ubieram się (czyt. ad'ewajus')",
+     "type": "word"
+    },
+    {
+     "en": "пото́м",
+     "pl": "potem (czyt. patom)",
+     "type": "word"
+    },
+    {
+     "en": "бре́юсь",
+     "pl": "golę się (czyt. bri'ejus')",
+     "type": "word"
+    },
+    {
+     "en": "умыва́юсь",
+     "pl": "myję się (czyt. umywajus')",
+     "type": "word"
+    },
+    {
+     "en": "причёсываюсь",
+     "pl": "czeszę się (czyt. priczosywajus')",
+     "type": "word"
+    },
+    {
+     "en": "по́сле за́втрака",
+     "pl": "po śniadaniu (czyt. posl'e zaftraka)",
+     "type": "word"
+    },
+    {
+     "en": "беру́",
+     "pl": "biorę (czyt. b'eru)",
+     "type": "word"
+    },
+    {
+     "en": "иду́ на рабо́ту",
+     "pl": "idę do pracy (czyt. idu na rabotu)",
+     "type": "word"
+    },
+    {
+     "en": "покупа́ю",
+     "pl": "kupuję (czyt. pakupaju)",
+     "type": "word"
+    },
+    {
+     "en": "спешу́ на остано́вку",
+     "pl": "śpieszę na przystanek (czyt. sp'eszu na astanofku)",
+     "type": "word"
+    },
+    {
+     "en": "е́ду",
+     "pl": "jadę (czyt. jedu)",
+     "type": "word"
+    },
+    {
+     "en": "чем вы занима́етесь?",
+     "pl": "co robicie? (czyt. czem wy zanimajet'es')",
+     "type": "word"
+    },
+    {
+     "en": "отдыха́ю",
+     "pl": "odpoczywam (czyt. addychaju)",
+     "type": "word"
+    },
+    {
+     "en": "обы́чно",
+     "pl": "zazwyczaj, zwykle (czyt. abyczna)",
+     "type": "word"
+    },
+    {
+     "en": "в понеде́льник",
+     "pl": "w poniedziałek (czyt. f pan'ediel'nik)",
+     "type": "word"
+    },
+    {
+     "en": "во вто́рник",
+     "pl": "we wtorek (czyt. wa ftornik)",
+     "type": "word"
+    },
+    {
+     "en": "в сре́ду",
+     "pl": "w środę (czyt. f sriedu)",
+     "type": "word"
+    },
+    {
+     "en": "в четве́рг",
+     "pl": "w czwartek (czyt. f czetwierk)",
+     "type": "word"
+    },
+    {
+     "en": "в пя́тницу",
+     "pl": "w piątek (czyt. f piatnicu)",
+     "type": "word"
+    },
+    {
+     "en": "в суббо́ту",
+     "pl": "w sobotę (czyt. f subotu)",
+     "type": "word"
+    },
+    {
+     "en": "в воскресе́нье",
+     "pl": "w niedzielę (czyt. w waskries'jenje)",
+     "type": "word"
+    },
+    {
+     "en": "молодо́й челове́к",
+     "pl": "młody człowiek (czyt. małado'j czełowiek)",
+     "type": "word"
+    },
+    {
+     "en": "не учу́сь",
+     "pl": "nie uczę się (czyt. n'e uczus')",
+     "type": "word"
+    },
+    {
+     "en": "ко́нчили",
+     "pl": "ukończyliście, skończyliście (czyt. końc'ili)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Lekcja 10 – Która godzina?",
+   "items": [
+    {
+     "en": "кото́рый час?",
+     "pl": "która godzina? (czyt. katoryj czas)",
+     "type": "word"
+    },
+    {
+     "en": "так ра́но",
+     "pl": "tak wcześnie (czyt. tak rana)",
+     "type": "word"
+    },
+    {
+     "en": "начина́ешь рабо́тать",
+     "pl": "zaczynasz pracę (czyt. naczinajesz rabotat')",
+     "type": "word"
+    },
+    {
+     "en": "иногда́",
+     "pl": "niekiedy, czasami (czyt. inagda)",
+     "type": "word"
+    },
+    {
+     "en": "в столо́вой",
+     "pl": "w stołówce (czyt. f stalowoj)",
+     "type": "word"
+    },
+    {
+     "en": "но",
+     "pl": "lecz, ale (czyt. no)",
+     "type": "word"
+    },
+    {
+     "en": "дово́льно",
+     "pl": "dość (czyt. dawol'na)",
+     "type": "word"
+    },
+    {
+     "en": "в закусо́чной",
+     "pl": "w barze (czyt. w zakusacznoj)",
+     "type": "word"
+    },
+    {
+     "en": "скажи́",
+     "pl": "powiedz (czyt. skażi)",
+     "type": "word"
+    },
+    {
+     "en": "возмо́жно",
+     "pl": "możliwe, być może (czyt. wazmożna)",
+     "type": "word"
+    },
+    {
+     "en": "спеша́т",
+     "pl": "śpieszą się (czyt. sp'eszat)",
+     "type": "word"
+    },
+    {
+     "en": "ду́маю",
+     "pl": "myślę (czyt. dumaju)",
+     "type": "word"
+    },
+    {
+     "en": "зна́чит",
+     "pl": "to znaczy (czyt. znaczit)",
+     "type": "word"
+    },
+    {
+     "en": "ро́вно",
+     "pl": "punktualnie (czyt. rowna)",
+     "type": "word"
+    },
+    {
+     "en": "отстаю́т",
+     "pl": "późnią się (o zegarku) (czyt. atstajut)",
+     "type": "word"
+    },
+    {
+     "en": "не спим",
+     "pl": "nie śpimy (czyt. n'e spim)",
+     "type": "word"
+    },
+    {
+     "en": "ночь",
+     "pl": "noc (czyt. nocz')",
+     "type": "word"
+    },
+    {
+     "en": "всегда́",
+     "pl": "zawsze (czyt. fs'egda)",
+     "type": "word"
+    },
+    {
+     "en": "куда́",
+     "pl": "dokąd (czyt. kudá)",
+     "type": "word"
+    },
+    {
+     "en": "дово́льный",
+     "pl": "zadowolony (czyt. dawol'nyj)",
+     "type": "word"
+    },
+    {
+     "en": "пришёл",
+     "pl": "przyszedł (czyt. priszoł)",
+     "type": "word"
+    },
+    {
+     "en": "я спал",
+     "pl": "spałem (czyt. ja spał)",
+     "type": "word"
+    },
+    {
+     "en": "ра́ньше всех",
+     "pl": "najwcześniej (czyt. ran'sze fs'iech)",
+     "type": "word"
+    },
+    {
+     "en": "отве́тил",
+     "pl": "odpowiedział (czyt. atwietił)",
+     "type": "word"
+    },
+    {
+     "en": "вчера́",
+     "pl": "wczoraj (czyt. fczera)",
+     "type": "word"
+    },
+    {
+     "en": "по́здно",
+     "pl": "późno (czyt. pozna)",
+     "type": "word"
+    },
+    {
+     "en": "опа́здывал",
+     "pl": "spóźniał się (czyt. apazdywał)",
+     "type": "word"
+    },
+    {
+     "en": "ему́",
+     "pl": "jemu (czyt. jemu)",
+     "type": "word"
+    },
+    {
+     "en": "лека́рство",
+     "pl": "lekarstwo (czyt. l'ekarstwa)",
+     "type": "word"
+    },
+    {
+     "en": "помо́чь",
+     "pl": "pomóc (czyt. pamocz')",
+     "type": "word"
+    },
+    {
+     "en": "легко́",
+     "pl": "łatwo, lekko (czyt. l'echko)",
+     "type": "word"
+    },
+    {
+     "en": "просну́лся",
+     "pl": "obudził się (czyt. prasnułsia)",
+     "type": "word"
+    },
+    {
+     "en": "уви́дел",
+     "pl": "zobaczył (czyt. uwid'ieł)",
+     "type": "word"
+    },
+    {
+     "en": "буди́льник",
+     "pl": "budzik (czyt. budil'nik)",
+     "type": "word"
+    },
+    {
+     "en": "ещё",
+     "pl": "jeszcze (czyt. jeszczo)",
+     "type": "word"
+    },
+    {
+     "en": "звони́л",
+     "pl": "dzwonił (czyt. zwanił)",
+     "type": "word"
+    }
+   ]
+  }
+ ]
+}
