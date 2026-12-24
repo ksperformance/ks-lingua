@@ -213,7 +213,7 @@ async function pull(){if(!DBC)return;let snap;
   else v=(never||dirty.has(k))?l:null;
   out[k]=v;if(r)ns[k]=strH(JSON.stringify(r));
   if(JSON.stringify(v||null)!==JSON.stringify(r||null))nd.add(k)}
- const m=out.meta||{};const NS=DEF();NS.xp=m.xp||0;NS.days=m.days||{};NS.set=Object.assign(DEF().set,m.set||{});NS.sel=m.sel||[];
+ const m=out.meta||{};const NS=DEF();NS.xp=m.xp||0;NS.days=m.days||{};NS.set=Object.assign(DEF().set,m.set||{});if(S&&S.set&&S.set.lang)NS.set.lang=S.set.lang;NS.sel=m.sel||[];
  Object.keys(out).forEach(k=>{const d=out[k];if(k==='meta'||!d||!d.name)return;NS.decks[d.name]={book:d.book||'Moje talie',added:d.added||0,lang:d.lang||'en',t:d.t||0};
   Object.values(d.items||{}).forEach(it=>{it.deck=d.name;NS.items[it.id]=it})});
  S=NS;synced=ns;dirty=nd;nd.forEach(k=>gen[k]=(gen[k]||0)+1);saveLocal();persistSync();syncReady=true;
@@ -654,7 +654,7 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
   break}
  case'fblogout':if(await ask('Wylogować? Dane zostaną w bazie i na tym urządzeniu.','Wyloguj')){try{await FB.U.signOut(FB.auth)}catch(e){}fbUser=null;DBC=null;syncReady=false;setSync('local');draw()}break;
  case'fbsync':await pull();toast(syncState==='ok'?'Zsynchronizowano':'Nie udało się zsynchronizować');draw();break;
- case'builtin':{b.disabled=true;try{const r=await fetch(d.f||'kurs-angielski-nie-gryzie.json',{cache:'no-cache'});if(!r.ok)throw 0;await doImport(await r.text(),'','')}catch(e){toast('Nie udało się pobrać kursu – sprawdź internet');draw()}break}
+ case'builtin':{b.disabled=true;try{const r=await fetch(d.f||'kurs-angielski-nie-gryzie.json',{cache:'no-cache'});if(!r.ok)throw 0;await doImport(await r.text(),'','')}catch(e){toast('Nie udało się pobrać kursu ('+((e&&e.message)||'brak pliku')+')');draw()}break}
  case'openbook':curBook=d.b;draw();break;
  case'closebook':curBook=null;draw();break;
  case'studydeck':S.sel=[d.d];save();startSession('today',d.mode||'mix',d.tf);break;
