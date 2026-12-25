@@ -610,10 +610,10 @@ function cleanJunk(){try{const bad=/\bobj\b|endobj|<<|>>|%PDF|\/Type\b|\/Filter|
   const j=its.filter(i=>bad.test(i.en)||bad.test(i.pl)).length;if(j<10||j<its.length*.05)return;
   its.forEach(i=>delete S.items[i.id]);delete S.decks[d];n++});
  if(n){S.sel=(S.sel||[]).filter(k=>S.decks[k]);if(curBook&&!Object.keys(S.decks).some(k=>S.decks[k].book===curBook))curBook=null;save();toast('Usunięto śmieciowy kurs z PDF-a')}}catch(e){}}
-function draw(){cleanJunk();let h;
+function draw(keep){cleanJunk();let h;const y=window.scrollY;
  if(view==='session')h=vSession();else if(view==='summary')h=vSummary();
  else h=({home:vHome,lib:vLib,decks:vDecks,mine:vMine,set:vSet}[view]||vHome)()+tabbar();
- app.innerHTML=h;scrollTo(0,0);const a=$('#ans');if(a)a.focus({preventScroll:true});navSync()}
+ app.innerHTML=h;if(keep===true)scrollTo(0,y);else scrollTo(0,0);const a=$('#ans');if(a)a.focus({preventScroll:true});navSync()}
 let navKey='home|';try{history.replaceState({v:'home',b:null},'')}catch(e){}
 function navSync(){const k=view+'|'+(view==='decks'&&curBook?curBook:'');if(k===navKey)return;navKey=k;try{history.pushState({v:view,b:view==='decks'?curBook:null},'')}catch(e){}}
 window.addEventListener('popstate',e=>{const t=e.state||{v:'home',b:null};let v=t.v||'home';if(v==='session'||v==='summary')v='home';view=v;curBook=v==='decks'?(t.b||null):null;SES=null;if(v!=='mine'&&ocr&&!ocr.rows)ocr=null;navKey=view+'|'+(view==='decks'&&curBook?curBook:'');draw()});
@@ -663,7 +663,7 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'fblogout':if(await ask('Wylogować? Dane zostaną w bazie i na tym urządzeniu.','Wyloguj')){try{await FB.U.signOut(FB.auth)}catch(e){}fbUser=null;DBC=null;syncReady=false;setSync('local');draw()}break;
  case'fbsync':await pull();toast(syncState==='ok'?'Zsynchronizowano':'Nie udało się zsynchronizować');draw();break;
  case'builtin':{b.disabled=true;try{const r=await fetch(d.f||'kurs-angielski-nie-gryzie.json',{cache:'no-cache'});if(!r.ok)throw 0;await doImport(await r.text(),'','')}catch(e){toast('Nie udało się pobrać kursu ('+((e&&e.message)||'brak pliku')+')');draw()}break}
- case'toggledeck':openD=openD===d.d?null:d.d;draw();break;
+ case'toggledeck':openD=openD===d.d?null:d.d;draw(true);break;
  case'openbook':curBook=d.b;openD=null;draw();break;
  case'closebook':curBook=null;draw();break;
  case'studydeck':S.sel=[d.d];save();startSession('today',d.mode||'mix',d.tf);break;
