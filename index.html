@@ -664,10 +664,12 @@ function vCyr(){const c=S.set.cy||{st:2,n:5};
  return '<div class="top"><button class="btn sec small" data-act="cyexit">← Wróć</button><span class="small mute" style="margin-left:auto">Zdanie '+(CY.i+1)+' / '+CY.n+' · etap '+CY.st+'</span></div><div class="card" style="margin-top:12px;padding:22px"><div class="small mute">Jak to brzmi po polsku?</div><div style="font-size:28px;line-height:1.45;margin:12px 0 18px;font-weight:700;word-break:break-word">'+esc(shown)+'</div>'+(CY.phase==='ask'?'<input id="cy-ans" class="txt" placeholder="Wpisz po polsku…" autocomplete="off" autocapitalize="off"><button class="btn block" style="margin-top:12px" data-act="cycheck">Sprawdź</button>':'<div style="padding:12px;border-radius:14px;background:'+(good?'rgba(46,158,91,.15)':'rgba(224,138,75,.15)')+'"><b>'+(good?'✅ Tak!':'Poprawna wersja:')+'</b><div style="font-size:19px;margin-top:4px">'+esc(orig)+'</div>'+(good||!CY.val?'':'<div class="small mute" style="margin-top:6px">Ty: '+esc(CY.val)+'</div>')+'</div><button class="btn block" style="margin-top:12px" data-act="cynext">'+(CY.i+1>=CY.n?'Zakończ':'Dalej →')+'</button>')+'</div>'}
 let MIC=null;
 function stopMic(){const m=window.__mic;window.__mic=null;if(m){m.want=false;try{m.rec.stop()}catch(e){}}const b=$('#mic');if(b)b.textContent='🎤';const a=$('#ans');if(a)a.oninput=null}
+function micRefs(){try{const q=SES&&SES.q;if(!q)return[];if(q.k==='talk'&&q.tk)return variants(q.tk.en);if(q.k==='cloze'&&q.cl)return q.cl.answers.slice();const it=S.items[q.id];return it?variants(it.en):[]}catch(e){return[]}}
+function bestAlt(res,refs){let b=res[0].transcript,bs=-1;for(let k=0;k<res.length;k++){let sc=refs.length?diffTalk(res[k].transcript,refs).ratio:0;sc-=k*0.001;if(sc>bs){bs=sc;b=res[k].transcript}}return b}
 function startMic(){const a=$('#ans');if(!a)return;const m={want:true,rec:null,base:a.value?a.value.replace(/\s+$/,'')+' ':'',skip:0,last:0};window.__mic=m;const mb=$('#mic');if(mb)mb.textContent='⏹';
  a.oninput=()=>{m.base=a.value?a.value.replace(/\s+$/,'')+' ':'';m.skip=m.last};
- const go=()=>{if(window.__mic!==m||!m.want)return;const r=new SR();m.rec=r;m.skip=0;m.last=0;r.lang=(LANGS[curL()]||LANGS.en).v;r.continuous=true;r.interimResults=true;r.maxAlternatives=1;
-  r.onresult=e=>{m.last=e.results.length;let t='';for(let i=m.skip;i<e.results.length;i++)t+=e.results[i][0].transcript+' ';const x=$('#ans');if(x)x.value=(m.base+t).replace(/\s+$/,'')};
+ const go=()=>{if(window.__mic!==m||!m.want)return;const r=new SR();m.rec=r;m.skip=0;m.last=0;r.lang=(LANGS[curL()]||LANGS.en).v;r.continuous=true;r.interimResults=true;r.maxAlternatives=5;const refs=micRefs();if(refs.length&&window.SpeechRecognitionPhrase&&'phrases' in r){try{const ws=new Set();refs.forEach(x=>ntok(x).forEach(w=>ws.add(w)));r.phrases=[...refs.map(x=>new SpeechRecognitionPhrase(x.replace(/\([^)]*\)/g,'').trim(),6)),...[...ws].slice(0,60).map(w=>new SpeechRecognitionPhrase(w,4))]}catch(e){}}
+  r.onresult=e=>{m.last=e.results.length;let t='';for(let i=m.skip;i<e.results.length;i++)t+=bestAlt(e.results[i],refs)+' ';const x=$('#ans');if(x)x.value=(m.base+t).replace(/\s+$/,'')};
   r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){m.want=false;toast('Zezwól na mikrofon w przeglądarce')}};
   r.onend=()=>{if(window.__mic===m&&m.want&&$('#ans')){const x=$('#ans');m.base=x.value?x.value.replace(/\s+$/,'')+' ':'';setTimeout(go,150)}else if(window.__mic===m){stopMic()}};
   try{r.start()}catch(e){stopMic()}};
@@ -764,7 +766,7 @@ case'cyn':{const c=S.set.cy||{st:2,n:5};S.set.cy={st:c.st,n:+d.n};save();draw(tr
  case'reset':if(await ask('Usunąć wszystkie talie i postępy? Tego nie da się cofnąć.','Usuń wszystko')){S=DEF();save();view='home';draw()}break;
  }}
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.__ks={diffTalk,startMic,stopMic,cyrText,doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
+window.__ks={bestAlt,diffTalk,startMic,stopMic,cyrText,doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
 draw();initSync();initDesktop();
 })();
 </script>
