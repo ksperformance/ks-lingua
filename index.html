@@ -413,7 +413,7 @@ function vHome(){const c=counts();
  '<button class="tile t1'+(curL()==='en'?'':' wide')+'" data-act="start" data-mode="type"><div class="e">✍️</div><b>Kartkówka</b><span>Wpisz po '+LN(0)+'</span></button>'+
  (curL()==='en'?'<button class="tile t3" data-act="start" data-mode="cloze"><div class="e">🧩</div><b>Luka</b><span>Uzupełnij zdanie</span></button>':'')+
  '<button class="tile t4 wide" data-act="start" data-mode="cards"><div class="e">🃏</div><b>Fiszki</b><span>Odwróć i oceń</span></button>'+
- '<button class="tile t5 wide" data-act="start" data-mode="match"><div class="e">🔗</div><div><b>Dopasuj pary</b><br><span>Połącz słówko z tłumaczeniem</span></div></button><button class="tile t6 wide" data-act="start" data-mode="talk"><div class="e">🎤</div><div><b>Rozmowy</b><br><span>Powiedz lub napisz zdanie po '+LN(0)+'</span></div></button></div>'}
+ ''+(curL()==='ru'?'<button class="tile t1 wide" data-act="cyopen"><div class="e">🔤</div><div><b>Cyrylica po polsku</b><br><span>Polskie zdania zapisane cyrylicą – przeczytaj i przetłumacz</span></div></button>':'')+'<button class="tile t5 wide" data-act="start" data-mode="match"><div class="e">🔗</div><div><b>Dopasuj pary</b><br><span>Połącz słówko z tłumaczeniem</span></div></button><button class="tile t6 wide" data-act="start" data-mode="talk"><div class="e">🎤</div><div><b>Rozmowy</b><br><span>Powiedz lub napisz zdanie po '+LN(0)+'</span></div></button></div>'}
 function vLib(){const all=Object.values(S.items).filter(inL),c=counts();
  const tabs=[['lib','Wpadki',c.lib],['learn','Uczę się',c.learn],['done','Opanowane',c.done],['new','Nowe',c.neu]];
  let list=all.filter(i=>i.st===libTab);const q=libQ.trim().toLowerCase();
@@ -617,12 +617,12 @@ function cleanJunk(){try{const bad=/\bobj\b|endobj|<<|>>|%PDF|\/Type\b|\/Filter|
   its.forEach(i=>delete S.items[i.id]);delete S.decks[d];n++});
  if(n){S.sel=(S.sel||[]).filter(k=>S.decks[k]);if(curBook&&!Object.keys(S.decks).some(k=>S.decks[k].book===curBook))curBook=null;save();toast('Usunięto śmieciowy kurs z PDF-a')}}catch(e){}}
 function draw(keep){cleanJunk();let h;const y=window.scrollY;
- if(view==='session')h=vSession();else if(view==='summary')h=vSummary();
+ if(view==='session')h=vSession();else if(view==='cyr')h=vCyr();else if(view==='summary')h=vSummary();
  else h=({home:vHome,lib:vLib,decks:vDecks,mine:vMine,set:vSet}[view]||vHome)()+tabbar();
- app.innerHTML=h;if(keep===true)scrollTo(0,y);else scrollTo(0,0);const a=$('#ans');if(a)a.focus({preventScroll:true});navSync()}
+ app.innerHTML=h;if(keep===true)scrollTo(0,y);else scrollTo(0,0);const a=$('#ans')||$('#cy-ans');if(a)a.focus({preventScroll:true});navSync()}
 let navKey='home|';try{history.replaceState({v:'home',b:null},'')}catch(e){}
 function navSync(){const k=view+'|'+(view==='decks'&&curBook?curBook:'');if(k===navKey)return;navKey=k;try{history.pushState({v:view,b:view==='decks'?curBook:null},'')}catch(e){}}
-window.addEventListener('popstate',e=>{const t=e.state||{v:'home',b:null};let v=t.v||'home';if(v==='session'||v==='summary')v='home';view=v;curBook=v==='decks'?(t.b||null):null;SES=null;if(v!=='mine'&&ocr&&!ocr.rows)ocr=null;navKey=view+'|'+(view==='decks'&&curBook?curBook:'');draw()});
+window.addEventListener('popstate',e=>{const t=e.state||{v:'home',b:null};let v=t.v||'home';if(v==='session'||v==='summary'||v==='cyr')v='home';view=v;curBook=v==='decks'?(t.b||null):null;SES=null;if(v!=='mine'&&ocr&&!ocr.rows)ocr=null;navKey=view+'|'+(view==='decks'&&curBook?curBook:'');draw()});
 
 /* ---------- zdarzenia ---------- */
 async function doImport(text,name,bk){
@@ -636,6 +636,25 @@ async function topUp(){try{for(const x of BUILTIN){if(!x.up)continue;const k='tu
  if(miss.length){const p=parseDeck(JSON.stringify(Object.assign({},j,{decks:miss})),'');(p.multi||[]).forEach(d=>addDeck(d.deck,d.rows,d.book||j.book,d.lang,d.t));save();if(view==='home'||view==='decks')draw(true);toast('Nowy rozdział: '+miss.map(d=>d.deck).join(', '))}
  localStorage.setItem(k,'1')}}catch(e){}}
 setTimeout(topUp,2500);
+/* ===== Cyrylica po polsku: polskie zdania zapisywane stopniowo cyrylicą ===== */
+const CY_SENT=["Ala ma kota.","Dzisiaj jest piękna pogoda.","Lubię pić kawę rano.","Gdzie jest najbliższy sklep?","Mój brat mieszka w Krakowie.","Chciałabym zamówić herbatę.","Co robisz w weekend?","Jutro idę na trening.","To jest bardzo smaczna zupa.","Przepraszam, nie rozumiem.","Mam dwa psy i jednego kota.","Czy możesz mi pomóc?","Wracam do domu o szóstej.","Moja mama gotuje obiad.","Wczoraj byłam w kinie.","Tutaj jest bardzo cicho.","Zimą pada śnieg.","Lubię czytać książki wieczorem.","Szukam dobrego trenera.","Dzień dobry, jak się masz?","Dziękuję za pomoc.","Na stole leży chleb i ser.","Pracuję w studiu treningowym.","Mój telefon jest w torbie.","Idziemy razem na spacer.","Ona pięknie śpiewa.","Mamy dziś dużo pracy.","Nie mam czasu na kawę.","Ten samochód jest czerwony.","Pociąg odjeżdża za pięć minut.","Jem śniadanie o siódmej.","Kocham morze i góry.","Poproszę wodę z cytryną.","W lodówce nie ma mleka.","Czy to jest daleko stąd?","Mój kolega gra w piłkę.","Zrobiłam dziś trzy serie przysiadów.","Wieczorem oglądam film.","Dobranoc i do zobaczenia jutro.","Mieszkam blisko dworca.","Jestem zmęczona, ale szczęśliwa.","Kupiłam świeże jabłka na targu.","Powiedz mi, co się stało.","Tej nocy świeci księżyc.","Muszę się uczyć rosyjskiego.","Moja siostra ma urodziny w maju.","Dzieci bawią się w parku.","Prosto, a potem w prawo.","Ile kosztuje ten bilet?","Lato jest moją ulubioną porą roku.","Chodźmy na obiad do restauracji.","Wszystko będzie dobrze.","Zaraz wracam.","Mam ochotę na szarlotkę.","Przyjdź jutro o dziesiątej.","Umiem już czytać po rosyjsku.","Drzewa są zielone, a niebo niebieskie.","Dziś zrobię mały krok do przodu.","Szybko się uczę nowych liter.","Rzeka płynie przez miasto.","Trzymam kciuki za Ciebie."];
+const CY_ST=[["p r s","p→п  r→р  s→с"],["sz cz szcz rz ż ch h","sz→ш  cz→ч  szcz→щ  rz/ż→ж  ch/h→х"],["a e k m o t w b","a→а  e→э  k→к  m→м  o→о  t→т  w→в  b→б"],["f d g","f→ф  d→д  g→г"],["n z c","n→н  z→з  c→ц"],["i j y","i→и  j→й  y→ы"],["u ó","u/ó→у"],["wszystko","ja→я  ju→ю  jo→ё  l/ł→л  ą ę ć ś ź ń dz dż – cały zapis"]];
+function cyrText(t,st){const S1={p:['п',1],r:['р',1],s:['с',1],'ż':['ж',2],h:['х',2],a:['а',3],e:['э',3],k:['к',3],m:['м',3],o:['о',3],t:['т',3],w:['в',3],b:['б',3],f:['ф',4],d:['д',4],g:['г',4],n:['н',5],z:['з',5],c:['ц',5],i:['и',6],j:['й',6],y:['ы',6],u:['у',7],'ó':['у',7],l:['л',8],'ł':['л',8],'ą':['он',8],'ę':['ен',8],'ć':['ть',8],'ś':['сь',8],'ź':['зь',8],'ń':['нь',8]};
+ const DG={szcz:['щ',2],sz:['ш',2],cz:['ч',2],rz:['ж',2],ch:['х',2],dz:['дз',8],'dż':['дж',8],ja:['я',8],ju:['ю',8],jo:['ё',8]};
+ let o='',i=0;const L=t.toLowerCase();
+ while(i<t.length){let m=null,len=1;for(const k of ['szcz','sz','cz','rz','ch','dz','dż','ja','ju','jo']){if(L.startsWith(k,i)){m=k;len=k.length;break}}
+  let out;if(m){out=DG[m][1]<=st?DG[m][0]:t.substr(i,len)}else{const c=L[i],r=S1[c];out=(r&&r[1]<=st)?r[0]:t[i]}
+  if(t[i]!==L[i]&&out!==t.substr(i,len))out=out.charAt(0).toUpperCase()+out.slice(1);
+  o+=out;i+=len}
+ return o}
+const cyFold=x=>String(x).toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+let CY=null;
+function cyStart(){const c=S.set.cy||{st:2,n:5};const pool=CY_SENT.slice().sort(()=>Math.random()-.5).slice(0,c.n);CY={st:c.st,n:c.n,list:pool,i:0,ok:0,phase:'ask',val:''};view='cyr';draw()}
+function vCyr(){const c=S.set.cy||{st:2,n:5};
+ if(!CY){return '<div class="top"><button class="btn sec small" data-act="tab" data-v="home">← Wróć</button></div><div class="card" style="margin-top:12px"><h2 style="margin:0 0 6px">🔤 Cyrylica po polsku</h2><p class="small mute" style="margin:0 0 12px">Dostajesz polskie zdanie zapisane po części cyrylicą. Przeczytaj je na głos i wpisz, jak brzmi po polsku. Z etapu na etap zamieniamy coraz więcej liter, a wcześniejsze zostają.</p><label class="small mute">Etap</label><select id="cy-st" style="margin:4px 0 6px">'+CY_ST.map((e,k)=>'<option value="'+(k+1)+'"'+(c.st===k+1?' selected':'')+'>Etap '+(k+1)+' – '+(k===7?'cała cyrylica':'dochodzi: '+e[0])+'</option>').join('')+'</select><div class="small mute" style="margin-bottom:12px">'+CY_ST[c.st-1][1]+'</div><label class="small mute">Ile zdań</label><div class="chips" style="margin:6px 0 16px">'+[1,3,5,10].map(n=>'<button class="chip'+(c.n===n?' on':'')+'" style="'+(c.n===n?'background:#2e9e5b;color:#fff;border-color:#2e9e5b':'')+'" data-act="cyn" data-n="'+n+'">'+n+'</button>').join('')+'</div><button class="btn block" data-act="cystart">Start →</button></div>'}
+ if(CY.phase==='end')return '<div class="top"><button class="btn sec small" data-act="cyexit">← Wróć</button></div><div class="card" style="margin-top:12px;text-align:center;padding:26px"><div style="font-size:44px">🎉</div><h2 style="margin:6px 0">Gotowe!</h2><p style="font-size:18px">Dobrze: <b>'+CY.ok+' / '+CY.n+'</b></p><button class="btn block" data-act="cystart">Jeszcze raz</button><button class="btn sec block" style="margin-top:10px" data-act="cyexit">Zmień etap</button></div>';
+ const orig=CY.list[CY.i],shown=cyrText(orig,CY.st),good=CY.phase==='fb'&&cyFold(CY.val)===cyFold(orig);
+ return '<div class="top"><button class="btn sec small" data-act="cyexit">← Wróć</button><span class="small mute" style="margin-left:auto">Zdanie '+(CY.i+1)+' / '+CY.n+' · etap '+CY.st+'</span></div><div class="card" style="margin-top:12px;padding:22px"><div class="small mute">Jak to brzmi po polsku?</div><div style="font-size:28px;line-height:1.45;margin:12px 0 18px;font-weight:700;word-break:break-word">'+esc(shown)+'</div>'+(CY.phase==='ask'?'<input id="cy-ans" class="txt" placeholder="Wpisz po polsku…" autocomplete="off" autocapitalize="off"><button class="btn block" style="margin-top:12px" data-act="cycheck">Sprawdź</button>':'<div style="padding:12px;border-radius:14px;background:'+(good?'rgba(46,158,91,.15)':'rgba(224,138,75,.15)')+'"><b>'+(good?'✅ Tak!':'Poprawna wersja:')+'</b><div style="font-size:19px;margin-top:4px">'+esc(orig)+'</div>'+(good||!CY.val?'':'<div class="small mute" style="margin-top:6px">Ty: '+esc(CY.val)+'</div>')+'</div><button class="btn block" style="margin-top:12px" data-act="cynext">'+(CY.i+1>=CY.n?'Zakończ':'Dalej →')+'</button>')+'</div>'}
 function backupText(){return JSON.stringify(S)}
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&view==='session'&&SES.q){const q=SES.q;
  if(q.k==='intro'){act('introok');e.preventDefault()}
@@ -646,6 +665,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='mn'&&ocr){ocr.name=t.value;return}
  if(t.id==='fb-mail'){fbMail=t.value;return}
  if(t.id==='q'){libQ=t.value;const p=t.selectionStart;draw();const n=$('#q');if(n){n.focus();n.setSelectionRange(p,p)}}
+ else if(t.id==='cy-st'){const c=S.set.cy||{st:2,n:5};S.set.cy={st:+t.value,n:c.n};save();draw(true)}
  else if(t.id==='s-hd'){homeD=t.value;draw(true)}
  else if(t.id==='s-lang'){S.set.lang=t.value;S.sel=[];curBook=null;save();draw()}
  else if(t.id==='s-len'||t.id==='s-len2'){S.set.len=+t.value;save();if(t.id==='s-len2')draw()}else if(t.id==='s-nw'){S.set.nw=+t.value;save()}else if(t.id==='s-dir'){S.set.dir=t.value;save()}});
@@ -675,7 +695,13 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'fblogout':if(await ask('Wylogować? Dane zostaną w bazie i na tym urządzeniu.','Wyloguj')){try{await FB.U.signOut(FB.auth)}catch(e){}fbUser=null;DBC=null;syncReady=false;setSync('local');draw()}break;
  case'fbsync':await pull();toast(syncState==='ok'?'Zsynchronizowano':'Nie udało się zsynchronizować');draw();break;
  case'builtin':{b.disabled=true;try{const r=await fetch(d.f||'kurs-angielski-nie-gryzie.json',{cache:'no-cache'});if(!r.ok)throw 0;await doImport(await r.text(),'','')}catch(e){toast('Nie udało się pobrać kursu ('+((e&&e.message)||'brak pliku')+')');draw()}break}
- case'toggledeck':openD=openD===d.d?null:d.d;draw(true);break;
+case'cyn':{const c=S.set.cy||{st:2,n:5};S.set.cy={st:c.st,n:+d.n};save();draw(true);break}
+ case'cyopen':CY=null;view='cyr';draw();break;
+ case'cystart':cyStart();break;
+ case'cyexit':CY=null;view=S.set.cy&&false?'home':'home';draw();break;
+ case'cycheck':{CY.val=($('#cy-ans')||{}).value||'';CY.phase='fb';if(cyFold(CY.val)===cyFold(CY.list[CY.i]))CY.ok++;draw(true);break}
+ case'cynext':{CY.i++;CY.val='';if(CY.i>=CY.n)CY.phase='end';else CY.phase='ask';draw();break}
+  case'toggledeck':openD=openD===d.d?null:d.d;draw(true);break;
  case'openbook':curBook=d.b;openD=null;draw();break;
  case'closebook':curBook=null;draw();break;
  case'studydeck':S.sel=[d.d];save();startSession('today',d.mode||'mix',d.tf);break;
@@ -725,7 +751,7 @@ async function act(a,b){const d=b?b.dataset:{};const q=SES&&SES.q;
  case'reset':if(await ask('Usunąć wszystkie talie i postępy? Tego nie da się cofnąć.','Usuń wszystko')){S=DEF();save();view='home';draw()}break;
  }}
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.__ks={doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
+window.__ks={cyrText,doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
 draw();initSync();initDesktop();
 })();
 </script>
