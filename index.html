@@ -616,7 +616,7 @@ function cleanJunk(){try{const bad=/\bobj\b|endobj|<<|>>|%PDF|\/Type\b|\/Filter|
   const j=its.filter(i=>bad.test(i.en)||bad.test(i.pl)).length;if(j<10||j<its.length*.05)return;
   its.forEach(i=>delete S.items[i.id]);delete S.decks[d];n++});
  if(n){S.sel=(S.sel||[]).filter(k=>S.decks[k]);if(curBook&&!Object.keys(S.decks).some(k=>S.decks[k].book===curBook))curBook=null;save();toast('Usunięto śmieciowy kurs z PDF-a')}}catch(e){}}
-function draw(keep){cleanJunk();let h;const y=window.scrollY;
+function draw(keep){cleanJunk();if(window.__mic&&view!=='session')stopMic();let h;const y=window.scrollY;
  if(view==='session')h=vSession();else if(view==='cyr')h=vCyr();else if(view==='summary')h=vSummary();
  else h=({home:vHome,lib:vLib,decks:vDecks,mine:vMine,set:vSet}[view]||vHome)()+tabbar();
  app.innerHTML=h;if(keep===true)scrollTo(0,y);else scrollTo(0,0);const a=$('#ans')||$('#cy-ans');if(a)a.focus({preventScroll:true});navSync()}
@@ -655,6 +655,16 @@ function vCyr(){const c=S.set.cy||{st:2,n:5};
  if(CY.phase==='end')return '<div class="top"><button class="btn sec small" data-act="cyexit">← Wróć</button></div><div class="card" style="margin-top:12px;text-align:center;padding:26px"><div style="font-size:44px">🎉</div><h2 style="margin:6px 0">Gotowe!</h2><p style="font-size:18px">Dobrze: <b>'+CY.ok+' / '+CY.n+'</b></p><button class="btn block" data-act="cystart">Jeszcze raz</button><button class="btn sec block" style="margin-top:10px" data-act="cyexit">Zmień etap</button></div>';
  const orig=CY.list[CY.i],shown=cyrText(orig,CY.st),good=CY.phase==='fb'&&cyFold(CY.val)===cyFold(orig);
  return '<div class="top"><button class="btn sec small" data-act="cyexit">← Wróć</button><span class="small mute" style="margin-left:auto">Zdanie '+(CY.i+1)+' / '+CY.n+' · etap '+CY.st+'</span></div><div class="card" style="margin-top:12px;padding:22px"><div class="small mute">Jak to brzmi po polsku?</div><div style="font-size:28px;line-height:1.45;margin:12px 0 18px;font-weight:700;word-break:break-word">'+esc(shown)+'</div>'+(CY.phase==='ask'?'<input id="cy-ans" class="txt" placeholder="Wpisz po polsku…" autocomplete="off" autocapitalize="off"><button class="btn block" style="margin-top:12px" data-act="cycheck">Sprawdź</button>':'<div style="padding:12px;border-radius:14px;background:'+(good?'rgba(46,158,91,.15)':'rgba(224,138,75,.15)')+'"><b>'+(good?'✅ Tak!':'Poprawna wersja:')+'</b><div style="font-size:19px;margin-top:4px">'+esc(orig)+'</div>'+(good||!CY.val?'':'<div class="small mute" style="margin-top:6px">Ty: '+esc(CY.val)+'</div>')+'</div><button class="btn block" style="margin-top:12px" data-act="cynext">'+(CY.i+1>=CY.n?'Zakończ':'Dalej →')+'</button>')+'</div>'}
+let MIC=null;
+function stopMic(){const m=window.__mic;window.__mic=null;if(m){m.want=false;try{m.rec.stop()}catch(e){}}const b=$('#mic');if(b)b.textContent='🎤';const a=$('#ans');if(a)a.oninput=null}
+function startMic(){const a=$('#ans');if(!a)return;const m={want:true,rec:null,base:a.value?a.value.replace(/\s+$/,'')+' ':'',skip:0,last:0};window.__mic=m;const mb=$('#mic');if(mb)mb.textContent='⏹';
+ a.oninput=()=>{m.base=a.value?a.value.replace(/\s+$/,'')+' ':'';m.skip=m.last};
+ const go=()=>{if(window.__mic!==m||!m.want)return;const r=new SR();m.rec=r;m.skip=0;m.last=0;r.lang=(LANGS[curL()]||LANGS.en).v;r.continuous=true;r.interimResults=true;r.maxAlternatives=1;
+  r.onresult=e=>{m.last=e.results.length;let t='';for(let i=m.skip;i<e.results.length;i++)t+=e.results[i][0].transcript+' ';const x=$('#ans');if(x)x.value=(m.base+t).replace(/\s+$/,'')};
+  r.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed'){m.want=false;toast('Zezwól na mikrofon w przeglądarce')}};
+  r.onend=()=>{if(window.__mic===m&&m.want&&$('#ans')){const x=$('#ans');m.base=x.value?x.value.replace(/\s+$/,'')+' ':'';setTimeout(go,150)}else if(window.__mic===m){stopMic()}};
+  try{r.start()}catch(e){stopMic()}};
+ go()}
 function backupText(){return JSON.stringify(S)}
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&view==='session'&&SES.q){const q=SES.q;
  if(q.k==='intro'){act('introok');e.preventDefault()}
@@ -724,15 +734,11 @@ case'cyn':{const c=S.set.cy||{st:2,n:5};S.set.cy={st:c.st,n:+d.n};save();draw(tr
  case'next':next();break;
  case'hint':{const it=S.items[q.id],w=(q.k==='cloze'?q.cl.answers[0]:variants(it.en)[0]);q.hint=true;q.hintTxt=w.split(' ').map(x=>x[0]+'_'.repeat(Math.max(0,x.length-1))).join('  ');const v=$('#ans').value;draw();$('#ans').value=v;break}
  case'showtr':{const v=$('#ans')?$('#ans').value:'';q.tr=true;draw();if($('#ans'))$('#ans').value=v;break}
- case'idk':resolve(false,'bad');break;
+ case'idk':stopMic();resolve(false,'bad');break;
  case'mic':{if(!SR){toast('Ta przeglądarka nie obsługuje mikrofonu – wpisz odpowiedź');break}
-  if(window.__rec){try{__rec.stop()}catch(e){}break}
-  const r=new SR();window.__rec=r;r.lang=(LANGS[curL()]||LANGS.en).v;r.interimResults=false;r.maxAlternatives=1;const mb=$('#mic');if(mb)mb.textContent='⏹';
-  r.onresult=e=>{const t=e.results[0][0].transcript;const a=$('#ans');if(a)a.value=t};
-  r.onerror=e=>{toast(e.error==='not-allowed'?'Zezwól na mikrofon w przeglądarce':'Nie udało się usłyszeć – spróbuj jeszcze raz')};
-  r.onend=()=>{window.__rec=null;const b=$('#mic');if(b)b.textContent='🎤'};
-  try{r.start()}catch(e){window.__rec=null}break}
- case'submit':{const it=S.items[q.id]||{},val=$('#ans').value;if(!val.trim()){toast('Wpisz odpowiedź albo stuknij „Nie wiem”');break}
+  if(window.__mic){stopMic();break}
+  startMic();break}
+ case'submit':{stopMic();const it=S.items[q.id]||{},val=$('#ans').value;if(!val.trim()){toast('Wpisz odpowiedź albo stuknij „Nie wiem”');break}
   if(q.k==='talk'){const df=diffTalk(val,variants(q.tk.en)),v=df.exact?'ok':df.ratio>=.85?'typo':'bad';q.df=df;resolve(v!=='bad',v);break}
   const ans=q.k==='cloze'?q.cl.answers:ansList(it.en);let v=judge(val,ans);
   if(v==='ok'&&q.hint){resolve(false,'typo');q.msg='Z podpowiedzią – słówko jeszcze wróci';break}
@@ -751,7 +757,7 @@ case'cyn':{const c=S.set.cy||{st:2,n:5};S.set.cy={st:c.st,n:+d.n};save();draw(tr
  case'reset':if(await ask('Usunąć wszystkie talie i postępy? Tego nie da się cofnąć.','Usuń wszystko')){S=DEF();save();view='home';draw()}break;
  }}
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.__ks={cyrText,doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
+window.__ks={startMic,stopMic,cyrText,doImport,isPhr,parseNotes,SES:()=>SES,S:()=>S,judge,blankify,mark,norm,variants,ansList,parseDeck,SAMPLE};
 draw();initSync();initDesktop();
 })();
 </script>
