@@ -1767,6 +1767,176 @@
      "type": "sentence"
     }
    ]
+  },
+  {
+   "deck": "Quiz liter – jak się to czyta?",
+   "items": [
+    {
+     "en": "ა",
+     "pl": "„a” – jak polskie a",
+     "type": "word"
+    },
+    {
+     "en": "ბ",
+     "pl": "„b” – jak b",
+     "type": "word"
+    },
+    {
+     "en": "გ",
+     "pl": "„g” – jak g",
+     "type": "word"
+    },
+    {
+     "en": "დ",
+     "pl": "„d” – jak d",
+     "type": "word"
+    },
+    {
+     "en": "ე",
+     "pl": "„e” – jak e",
+     "type": "word"
+    },
+    {
+     "en": "ვ",
+     "pl": "„w” – jak w (lub angielskie v)",
+     "type": "word"
+    },
+    {
+     "en": "ზ",
+     "pl": "„z” – jak z",
+     "type": "word"
+    },
+    {
+     "en": "თ",
+     "pl": "„t” – jak t, ale z przydechem (mocne „th”)",
+     "type": "word"
+    },
+    {
+     "en": "ი",
+     "pl": "„i” – jak i",
+     "type": "word"
+    },
+    {
+     "en": "კ",
+     "pl": "„k” – jak k, ale „twarde”, bez przydechu, z uciskiem w gardle",
+     "type": "word"
+    },
+    {
+     "en": "ლ",
+     "pl": "„l” – jak l",
+     "type": "word"
+    },
+    {
+     "en": "მ",
+     "pl": "„m” – jak m",
+     "type": "word"
+    },
+    {
+     "en": "ნ",
+     "pl": "„n” – jak n",
+     "type": "word"
+    },
+    {
+     "en": "ო",
+     "pl": "„o” – jak o",
+     "type": "word"
+    },
+    {
+     "en": "პ",
+     "pl": "„p” – jak p, ale „twarde”, bez przydechu, z uciskiem w gardle",
+     "type": "word"
+    },
+    {
+     "en": "ჟ",
+     "pl": "„ż” – jak ż w „żaba”",
+     "type": "word"
+    },
+    {
+     "en": "რ",
+     "pl": "„r” – jak polskie r (przetaczane)",
+     "type": "word"
+    },
+    {
+     "en": "ს",
+     "pl": "„s” – jak s",
+     "type": "word"
+    },
+    {
+     "en": "ტ",
+     "pl": "„t” – jak t, ale „twarde”, bez przydechu, z uciskiem w gardle",
+     "type": "word"
+    },
+    {
+     "en": "უ",
+     "pl": "„u” – jak u",
+     "type": "word"
+    },
+    {
+     "en": "ფ",
+     "pl": "„p” – jak p z przydechem (jak angielskie „p” w „pen”)",
+     "type": "word"
+    },
+    {
+     "en": "ქ",
+     "pl": "„k” – jak k z przydechem (jak angielskie „k” w „key”)",
+     "type": "word"
+    },
+    {
+     "en": "ღ",
+     "pl": "„gh” – dźwięczne gardłowe, jak ukraińskie г lub francuskie r",
+     "type": "word"
+    },
+    {
+     "en": "ყ",
+     "pl": "„q” – k wymawiane głęboko w gardle, z uciskiem",
+     "type": "word"
+    },
+    {
+     "en": "შ",
+     "pl": "„sz” – jak sz",
+     "type": "word"
+    },
+    {
+     "en": "ჩ",
+     "pl": "„cz” – jak cz (z przydechem)",
+     "type": "word"
+    },
+    {
+     "en": "ც",
+     "pl": "„c” – jak c (z przydechem)",
+     "type": "word"
+    },
+    {
+     "en": "ძ",
+     "pl": "„dz” – jak dz",
+     "type": "word"
+    },
+    {
+     "en": "წ",
+     "pl": "„c” – jak c, ale „twarde”, z uciskiem w gardle",
+     "type": "word"
+    },
+    {
+     "en": "ჭ",
+     "pl": "„cz” – jak cz, ale „twarde”, z uciskiem w gardle",
+     "type": "word"
+    },
+    {
+     "en": "ხ",
+     "pl": "„ch” – jak polskie ch",
+     "type": "word"
+    },
+    {
+     "en": "ჯ",
+     "pl": "„dż” – jak dż w „dżem”",
+     "type": "word"
+    },
+    {
+     "en": "ჰ",
+     "pl": "„h” – jak h",
+     "type": "word"
+    }
+   ]
   }
  ]
 }

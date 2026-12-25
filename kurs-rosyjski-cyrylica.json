@@ -1,1 +1,657 @@
-{"book": "Rosyjski – cyrylica od zera", "lang": "ru", "t": 1, "decks": [{"deck": "Etap 1 – Przyjaciele", "items": [{"en": "А а", "pl": "„a” – jak polskie a. Wygląda jak łacińskie A.", "type": "word"}, {"en": "К к", "pl": "„k” – jak polskie k. Wygląda jak K.", "type": "word"}, {"en": "М м", "pl": "„m” – jak polskie m. Wygląda jak M.", "type": "word"}, {"en": "О о", "pl": "„o” – jak polskie o. Wygląda jak O. (bez akcentu czyta się jak „a”)", "type": "word"}, {"en": "Т т", "pl": "„t” – jak polskie t. Wygląda jak T. (pisane ręcznie przypomina łacińskie m)", "type": "word"}, {"en": "Е е", "pl": "„je” – jak „je” w „jest”. Wygląda jak E, ale czyta się „je”.", "type": "word"}, {"en": "Э э", "pl": "„e” – jak polskie e. Wygląda jak E odbite w lustrze.", "type": "word"}, {"en": "мама", "pl": "mama (czyt. mama)", "type": "word"}, {"en": "там", "pl": "tam (czyt. tam)", "type": "word"}, {"en": "как", "pl": "jak (czyt. kak)", "type": "word"}, {"en": "так", "pl": "tak (czyt. tak)", "type": "word"}, {"en": "кот", "pl": "kot (czyt. kot)", "type": "word"}, {"en": "мак", "pl": "mak (czyt. mak)", "type": "word"}, {"en": "кто", "pl": "kto (czyt. kto)", "type": "word"}, {"en": "тот", "pl": "tamten (czyt. tot)", "type": "word"}, {"en": "это", "pl": "to (czyt. eto)", "type": "word"}, {"en": "эта", "pl": "ta (czyt. eta)", "type": "word"}]}, {"deck": "Etap 2 – Fałszywi przyjaciele", "items": [{"en": "В в", "pl": "„w” – jak polskie w. Wygląda jak B, a czyta się W!", "type": "word"}, {"en": "Н н", "pl": "„n” – jak polskie n. Wygląda jak H, a czyta się N!", "type": "word"}, {"en": "Р р", "pl": "„r” – jak polskie r (twarde, toczone). Wygląda jak P, a czyta się R!", "type": "word"}, {"en": "С с", "pl": "„s” – jak polskie s. Wygląda jak C, a czyta się S!", "type": "word"}, {"en": "У у", "pl": "„u” – jak polskie u. Wygląda jak y, a czyta się U!", "type": "word"}, {"en": "Х х", "pl": "„ch” – jak polskie ch. Wygląda jak X, a czyta się CH!", "type": "word"}, {"en": "нос", "pl": "nos (czyt. nos)", "type": "word"}, {"en": "сок", "pl": "sok (czyt. sok)", "type": "word"}, {"en": "сон", "pl": "sen (czyt. son)", "type": "word"}, {"en": "рот", "pl": "usta (czyt. rot)", "type": "word"}, {"en": "торт", "pl": "tort (czyt. tort)", "type": "word"}, {"en": "мост", "pl": "most (czyt. most)", "type": "word"}, {"en": "метро", "pl": "metro (czyt. mietro)", "type": "word"}, {"en": "ресторан", "pl": "restauracja (czyt. riestoran)", "type": "word"}, {"en": "ухо", "pl": "ucho (czyt. ucho)", "type": "word"}, {"en": "сумка", "pl": "torba (czyt. sumka)", "type": "word"}, {"en": "вот", "pl": "oto (czyt. wot)", "type": "word"}, {"en": "кран", "pl": "kran (czyt. kran)", "type": "word"}]}, {"deck": "Etap 3 – Znajome dźwięki", "items": [{"en": "Б б", "pl": "„b” – jak polskie b. Podobne do 6 z „brzuszkiem” u góry: B jak „brzuch”.", "type": "word"}, {"en": "Г г", "pl": "„g” – jak polskie g. Kształt jak szubienica lub „górka”: G jak „górka”.", "type": "word"}, {"en": "Д д", "pl": "„d” – jak polskie d. Kształt jak domek z nóżkami: D jak „domek”.", "type": "word"}, {"en": "З з", "pl": "„z” – jak polskie z. Wygląda jak cyfra 3: „zet” jak „trzy”.", "type": "word"}, {"en": "П п", "pl": "„p” – jak polskie p. Wygląda jak brama: P jak „portal”.", "type": "word"}, {"en": "Л л", "pl": "„l” – jak polskie ł (miękkie l w niektórych wyrazach). Wygląda jak dach: L jak „lampa”.", "type": "word"}, {"en": "Ф ф", "pl": "„f” – jak polskie f. Kółko na patyku: F jak „flaga”.", "type": "word"}, {"en": "банк", "pl": "bank (czyt. bank)", "type": "word"}, {"en": "парк", "pl": "park (czyt. park)", "type": "word"}, {"en": "футбол", "pl": "piłka nożna (czyt. futbol)", "type": "word"}, {"en": "стол", "pl": "stół (czyt. stoł)", "type": "word"}, {"en": "лампа", "pl": "lampa (czyt. lampa)", "type": "word"}, {"en": "дом", "pl": "dom (czyt. dom)", "type": "word"}, {"en": "да", "pl": "tak (czyt. da)", "type": "word"}, {"en": "балкон", "pl": "balkon (czyt. balkon)", "type": "word"}, {"en": "театр", "pl": "teatr (czyt. tiatr)", "type": "word"}, {"en": "город", "pl": "miasto (czyt. gorod)", "type": "word"}, {"en": "друг", "pl": "przyjaciel (czyt. druk)", "type": "word"}, {"en": "зуб", "pl": "ząb (czyt. zup)", "type": "word"}]}, {"deck": "Etap 4 – Dźwięki jak w polskim", "items": [{"en": "Ж ж", "pl": "„ż” – jak polskie ż. Wygląda jak żuk z odnóżami.", "type": "word"}, {"en": "Ш ш", "pl": "„sz” – jak polskie sz. Trzy kreski jak ząbki szczotki: SZ jak „szczotka”.", "type": "word"}, {"en": "Ч ч", "pl": "„cz” – jak polskie cz. Jak filiżanka z uszkiem: CZ jak „czarka”.", "type": "word"}, {"en": "Щ щ", "pl": "„szcz” (miękkie) – jak „szcz” w „szczotka”. Ш z ogonkiem.", "type": "word"}, {"en": "Ц ц", "pl": "„c” – jak polskie c. Wygląda jak U z ogonkiem.", "type": "word"}, {"en": "Й й", "pl": "„j” – jak polskie j. И z daszkiem – krótkie „i”.", "type": "word"}, {"en": "Я я", "pl": "„ja” – jak polskie ja. Wygląda jak R odbite w lustrze: „ja”.", "type": "word"}, {"en": "Ю ю", "pl": "„ju” – jak polskie ju. Wygląda jak „IO”.", "type": "word"}, {"en": "Ё ё", "pl": "„jo” – jak polskie jo. Е z dwiema kropkami.", "type": "word"}, {"en": "чай", "pl": "herbata (czyt. czaj)", "type": "word"}, {"en": "шапка", "pl": "czapka (czyt. szapka)", "type": "word"}, {"en": "яблоко", "pl": "jabłko (czyt. jabłoko)", "type": "word"}, {"en": "юбка", "pl": "spódnica (czyt. jubka)", "type": "word"}, {"en": "муж", "pl": "mąż (czyt. musz)", "type": "word"}, {"en": "душ", "pl": "prysznic (czyt. dusz)", "type": "word"}, {"en": "центр", "pl": "centrum (czyt. centr)", "type": "word"}, {"en": "чемодан", "pl": "walizka (czyt. czemodan)", "type": "word"}, {"en": "шоколад", "pl": "czekolada (czyt. szokołat)", "type": "word"}, {"en": "яйцо", "pl": "jajko (czyt. jajco)", "type": "word"}, {"en": "борщ", "pl": "barszcz (czyt. borszcz)", "type": "word"}, {"en": "мяч", "pl": "piłka (czyt. miacz)", "type": "word"}]}, {"deck": "Etap 5 – Reszta i pierwsze słowa", "items": [{"en": "И и", "pl": "„i” – jak polskie i. Wygląda jak lustrzane N, a czyta się I!", "type": "word"}, {"en": "Ы ы", "pl": "„y” – jak polskie y. Złożone z Ь i I.", "type": "word"}, {"en": "Ь ь", "pl": "znak miękki – nie ma własnego dźwięku, zmiękcza poprzednią spółgłoskę (jak „i” w polskim „ś”, „ć”).", "type": "word"}, {"en": "Ъ ъ", "pl": "znak twardy – rzadki, oddziela przedrostek od samogłoski (np. объект).", "type": "word"}, {"en": "привет", "pl": "cześć (czyt. priwiet)", "type": "word"}, {"en": "спасибо", "pl": "dziękuję (czyt. spasiba)", "type": "word"}, {"en": "пожалуйста", "pl": "proszę (czyt. pażałusta)", "type": "word"}, {"en": "нет", "pl": "nie (czyt. niet)", "type": "word"}, {"en": "хорошо", "pl": "dobrze (czyt. charaszo)", "type": "word"}, {"en": "до свидания", "pl": "do widzenia (czyt. da swidanija)", "type": "word"}, {"en": "здравствуйте", "pl": "dzień dobry (czyt. zdrastwujtie)", "type": "word"}, {"en": "такси", "pl": "taksówka (czyt. taksi)", "type": "word"}, {"en": "ночь", "pl": "noc (czyt. nocz)", "type": "word"}, {"en": "вода", "pl": "woda (czyt. wada)", "type": "word"}, {"en": "книга", "pl": "książka (czyt. kniga)", "type": "word"}, {"en": "школа", "pl": "szkoła (czyt. szkoła)", "type": "word"}]}]}
+{
+ "book": "Rosyjski – cyrylica od zera",
+ "lang": "ru",
+ "t": 1,
+ "decks": [
+  {
+   "deck": "Etap 1 – Przyjaciele",
+   "items": [
+    {
+     "en": "А а",
+     "pl": "„a” – jak polskie a. Wygląda jak łacińskie A.",
+     "type": "word"
+    },
+    {
+     "en": "К к",
+     "pl": "„k” – jak polskie k. Wygląda jak K.",
+     "type": "word"
+    },
+    {
+     "en": "М м",
+     "pl": "„m” – jak polskie m. Wygląda jak M.",
+     "type": "word"
+    },
+    {
+     "en": "О о",
+     "pl": "„o” – jak polskie o. Wygląda jak O. (bez akcentu czyta się jak „a”)",
+     "type": "word"
+    },
+    {
+     "en": "Т т",
+     "pl": "„t” – jak polskie t. Wygląda jak T. (pisane ręcznie przypomina łacińskie m)",
+     "type": "word"
+    },
+    {
+     "en": "Е е",
+     "pl": "„je” – jak „je” w „jest”. Wygląda jak E, ale czyta się „je”.",
+     "type": "word"
+    },
+    {
+     "en": "Э э",
+     "pl": "„e” – jak polskie e. Wygląda jak E odbite w lustrze.",
+     "type": "word"
+    },
+    {
+     "en": "мама",
+     "pl": "mama (czyt. mama)",
+     "type": "word"
+    },
+    {
+     "en": "там",
+     "pl": "tam (czyt. tam)",
+     "type": "word"
+    },
+    {
+     "en": "как",
+     "pl": "jak (czyt. kak)",
+     "type": "word"
+    },
+    {
+     "en": "так",
+     "pl": "tak (czyt. tak)",
+     "type": "word"
+    },
+    {
+     "en": "кот",
+     "pl": "kot (czyt. kot)",
+     "type": "word"
+    },
+    {
+     "en": "мак",
+     "pl": "mak (czyt. mak)",
+     "type": "word"
+    },
+    {
+     "en": "кто",
+     "pl": "kto (czyt. kto)",
+     "type": "word"
+    },
+    {
+     "en": "тот",
+     "pl": "tamten (czyt. tot)",
+     "type": "word"
+    },
+    {
+     "en": "это",
+     "pl": "to (czyt. eto)",
+     "type": "word"
+    },
+    {
+     "en": "эта",
+     "pl": "ta (czyt. eta)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 2 – Fałszywi przyjaciele",
+   "items": [
+    {
+     "en": "В в",
+     "pl": "„w” – jak polskie w. Wygląda jak B, a czyta się W!",
+     "type": "word"
+    },
+    {
+     "en": "Н н",
+     "pl": "„n” – jak polskie n. Wygląda jak H, a czyta się N!",
+     "type": "word"
+    },
+    {
+     "en": "Р р",
+     "pl": "„r” – jak polskie r (twarde, toczone). Wygląda jak P, a czyta się R!",
+     "type": "word"
+    },
+    {
+     "en": "С с",
+     "pl": "„s” – jak polskie s. Wygląda jak C, a czyta się S!",
+     "type": "word"
+    },
+    {
+     "en": "У у",
+     "pl": "„u” – jak polskie u. Wygląda jak y, a czyta się U!",
+     "type": "word"
+    },
+    {
+     "en": "Х х",
+     "pl": "„ch” – jak polskie ch. Wygląda jak X, a czyta się CH!",
+     "type": "word"
+    },
+    {
+     "en": "нос",
+     "pl": "nos (czyt. nos)",
+     "type": "word"
+    },
+    {
+     "en": "сок",
+     "pl": "sok (czyt. sok)",
+     "type": "word"
+    },
+    {
+     "en": "сон",
+     "pl": "sen (czyt. son)",
+     "type": "word"
+    },
+    {
+     "en": "рот",
+     "pl": "usta (czyt. rot)",
+     "type": "word"
+    },
+    {
+     "en": "торт",
+     "pl": "tort (czyt. tort)",
+     "type": "word"
+    },
+    {
+     "en": "мост",
+     "pl": "most (czyt. most)",
+     "type": "word"
+    },
+    {
+     "en": "метро",
+     "pl": "metro (czyt. mietro)",
+     "type": "word"
+    },
+    {
+     "en": "ресторан",
+     "pl": "restauracja (czyt. riestoran)",
+     "type": "word"
+    },
+    {
+     "en": "ухо",
+     "pl": "ucho (czyt. ucho)",
+     "type": "word"
+    },
+    {
+     "en": "сумка",
+     "pl": "torba (czyt. sumka)",
+     "type": "word"
+    },
+    {
+     "en": "вот",
+     "pl": "oto (czyt. wot)",
+     "type": "word"
+    },
+    {
+     "en": "кран",
+     "pl": "kran (czyt. kran)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 3 – Znajome dźwięki",
+   "items": [
+    {
+     "en": "Б б",
+     "pl": "„b” – jak polskie b. Podobne do 6 z „brzuszkiem” u góry: B jak „brzuch”.",
+     "type": "word"
+    },
+    {
+     "en": "Г г",
+     "pl": "„g” – jak polskie g. Kształt jak szubienica lub „górka”: G jak „górka”.",
+     "type": "word"
+    },
+    {
+     "en": "Д д",
+     "pl": "„d” – jak polskie d. Kształt jak domek z nóżkami: D jak „domek”.",
+     "type": "word"
+    },
+    {
+     "en": "З з",
+     "pl": "„z” – jak polskie z. Wygląda jak cyfra 3: „zet” jak „trzy”.",
+     "type": "word"
+    },
+    {
+     "en": "П п",
+     "pl": "„p” – jak polskie p. Wygląda jak brama: P jak „portal”.",
+     "type": "word"
+    },
+    {
+     "en": "Л л",
+     "pl": "„l” – jak polskie ł (miękkie l w niektórych wyrazach). Wygląda jak dach: L jak „lampa”.",
+     "type": "word"
+    },
+    {
+     "en": "Ф ф",
+     "pl": "„f” – jak polskie f. Kółko na patyku: F jak „flaga”.",
+     "type": "word"
+    },
+    {
+     "en": "банк",
+     "pl": "bank (czyt. bank)",
+     "type": "word"
+    },
+    {
+     "en": "парк",
+     "pl": "park (czyt. park)",
+     "type": "word"
+    },
+    {
+     "en": "футбол",
+     "pl": "piłka nożna (czyt. futbol)",
+     "type": "word"
+    },
+    {
+     "en": "стол",
+     "pl": "stół (czyt. stoł)",
+     "type": "word"
+    },
+    {
+     "en": "лампа",
+     "pl": "lampa (czyt. lampa)",
+     "type": "word"
+    },
+    {
+     "en": "дом",
+     "pl": "dom (czyt. dom)",
+     "type": "word"
+    },
+    {
+     "en": "да",
+     "pl": "tak (czyt. da)",
+     "type": "word"
+    },
+    {
+     "en": "балкон",
+     "pl": "balkon (czyt. balkon)",
+     "type": "word"
+    },
+    {
+     "en": "театр",
+     "pl": "teatr (czyt. tiatr)",
+     "type": "word"
+    },
+    {
+     "en": "город",
+     "pl": "miasto (czyt. gorod)",
+     "type": "word"
+    },
+    {
+     "en": "друг",
+     "pl": "przyjaciel (czyt. druk)",
+     "type": "word"
+    },
+    {
+     "en": "зуб",
+     "pl": "ząb (czyt. zup)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 4 – Dźwięki jak w polskim",
+   "items": [
+    {
+     "en": "Ж ж",
+     "pl": "„ż” – jak polskie ż. Wygląda jak żuk z odnóżami.",
+     "type": "word"
+    },
+    {
+     "en": "Ш ш",
+     "pl": "„sz” – jak polskie sz. Trzy kreski jak ząbki szczotki: SZ jak „szczotka”.",
+     "type": "word"
+    },
+    {
+     "en": "Ч ч",
+     "pl": "„cz” – jak polskie cz. Jak filiżanka z uszkiem: CZ jak „czarka”.",
+     "type": "word"
+    },
+    {
+     "en": "Щ щ",
+     "pl": "„szcz” (miękkie) – jak „szcz” w „szczotka”. Ш z ogonkiem.",
+     "type": "word"
+    },
+    {
+     "en": "Ц ц",
+     "pl": "„c” – jak polskie c. Wygląda jak U z ogonkiem.",
+     "type": "word"
+    },
+    {
+     "en": "Й й",
+     "pl": "„j” – jak polskie j. И z daszkiem – krótkie „i”.",
+     "type": "word"
+    },
+    {
+     "en": "Я я",
+     "pl": "„ja” – jak polskie ja. Wygląda jak R odbite w lustrze: „ja”.",
+     "type": "word"
+    },
+    {
+     "en": "Ю ю",
+     "pl": "„ju” – jak polskie ju. Wygląda jak „IO”.",
+     "type": "word"
+    },
+    {
+     "en": "Ё ё",
+     "pl": "„jo” – jak polskie jo. Е z dwiema kropkami.",
+     "type": "word"
+    },
+    {
+     "en": "чай",
+     "pl": "herbata (czyt. czaj)",
+     "type": "word"
+    },
+    {
+     "en": "шапка",
+     "pl": "czapka (czyt. szapka)",
+     "type": "word"
+    },
+    {
+     "en": "яблоко",
+     "pl": "jabłko (czyt. jabłoko)",
+     "type": "word"
+    },
+    {
+     "en": "юбка",
+     "pl": "spódnica (czyt. jubka)",
+     "type": "word"
+    },
+    {
+     "en": "муж",
+     "pl": "mąż (czyt. musz)",
+     "type": "word"
+    },
+    {
+     "en": "душ",
+     "pl": "prysznic (czyt. dusz)",
+     "type": "word"
+    },
+    {
+     "en": "центр",
+     "pl": "centrum (czyt. centr)",
+     "type": "word"
+    },
+    {
+     "en": "чемодан",
+     "pl": "walizka (czyt. czemodan)",
+     "type": "word"
+    },
+    {
+     "en": "шоколад",
+     "pl": "czekolada (czyt. szokołat)",
+     "type": "word"
+    },
+    {
+     "en": "яйцо",
+     "pl": "jajko (czyt. jajco)",
+     "type": "word"
+    },
+    {
+     "en": "борщ",
+     "pl": "barszcz (czyt. borszcz)",
+     "type": "word"
+    },
+    {
+     "en": "мяч",
+     "pl": "piłka (czyt. miacz)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Etap 5 – Reszta i pierwsze słowa",
+   "items": [
+    {
+     "en": "И и",
+     "pl": "„i” – jak polskie i. Wygląda jak lustrzane N, a czyta się I!",
+     "type": "word"
+    },
+    {
+     "en": "Ы ы",
+     "pl": "„y” – jak polskie y. Złożone z Ь i I.",
+     "type": "word"
+    },
+    {
+     "en": "Ь ь",
+     "pl": "znak miękki – nie ma własnego dźwięku, zmiękcza poprzednią spółgłoskę (jak „i” w polskim „ś”, „ć”).",
+     "type": "word"
+    },
+    {
+     "en": "Ъ ъ",
+     "pl": "znak twardy – rzadki, oddziela przedrostek od samogłoski (np. объект).",
+     "type": "word"
+    },
+    {
+     "en": "привет",
+     "pl": "cześć (czyt. priwiet)",
+     "type": "word"
+    },
+    {
+     "en": "спасибо",
+     "pl": "dziękuję (czyt. spasiba)",
+     "type": "word"
+    },
+    {
+     "en": "пожалуйста",
+     "pl": "proszę (czyt. pażałusta)",
+     "type": "word"
+    },
+    {
+     "en": "нет",
+     "pl": "nie (czyt. niet)",
+     "type": "word"
+    },
+    {
+     "en": "хорошо",
+     "pl": "dobrze (czyt. charaszo)",
+     "type": "word"
+    },
+    {
+     "en": "до свидания",
+     "pl": "do widzenia (czyt. da swidanija)",
+     "type": "word"
+    },
+    {
+     "en": "здравствуйте",
+     "pl": "dzień dobry (czyt. zdrastwujtie)",
+     "type": "word"
+    },
+    {
+     "en": "такси",
+     "pl": "taksówka (czyt. taksi)",
+     "type": "word"
+    },
+    {
+     "en": "ночь",
+     "pl": "noc (czyt. nocz)",
+     "type": "word"
+    },
+    {
+     "en": "вода",
+     "pl": "woda (czyt. wada)",
+     "type": "word"
+    },
+    {
+     "en": "книга",
+     "pl": "książka (czyt. kniga)",
+     "type": "word"
+    },
+    {
+     "en": "школа",
+     "pl": "szkoła (czyt. szkoła)",
+     "type": "word"
+    }
+   ]
+  },
+  {
+   "deck": "Quiz liter – jak się to czyta?",
+   "items": [
+    {
+     "en": "А а",
+     "pl": "„a” – jak polskie a",
+     "type": "word"
+    },
+    {
+     "en": "К к",
+     "pl": "„k” – jak polskie k",
+     "type": "word"
+    },
+    {
+     "en": "М м",
+     "pl": "„m” – jak polskie m",
+     "type": "word"
+    },
+    {
+     "en": "О о",
+     "pl": "„o” – jak polskie o",
+     "type": "word"
+    },
+    {
+     "en": "Т т",
+     "pl": "„t” – jak polskie t",
+     "type": "word"
+    },
+    {
+     "en": "Е е",
+     "pl": "„je” – jak „je” w „jest”",
+     "type": "word"
+    },
+    {
+     "en": "Э э",
+     "pl": "„e” – jak polskie e",
+     "type": "word"
+    },
+    {
+     "en": "В в",
+     "pl": "„w” – jak polskie w",
+     "type": "word"
+    },
+    {
+     "en": "Н н",
+     "pl": "„n” – jak polskie n",
+     "type": "word"
+    },
+    {
+     "en": "Р р",
+     "pl": "„r” – jak polskie r (twarde, toczone)",
+     "type": "word"
+    },
+    {
+     "en": "С с",
+     "pl": "„s” – jak polskie s",
+     "type": "word"
+    },
+    {
+     "en": "У у",
+     "pl": "„u” – jak polskie u",
+     "type": "word"
+    },
+    {
+     "en": "Х х",
+     "pl": "„ch” – jak polskie ch",
+     "type": "word"
+    },
+    {
+     "en": "Б б",
+     "pl": "„b” – jak polskie b",
+     "type": "word"
+    },
+    {
+     "en": "Г г",
+     "pl": "„g” – jak polskie g",
+     "type": "word"
+    },
+    {
+     "en": "Д д",
+     "pl": "„d” – jak polskie d",
+     "type": "word"
+    },
+    {
+     "en": "З з",
+     "pl": "„z” – jak polskie z",
+     "type": "word"
+    },
+    {
+     "en": "П п",
+     "pl": "„p” – jak polskie p",
+     "type": "word"
+    },
+    {
+     "en": "Л л",
+     "pl": "„l” – jak polskie ł (miękkie l w niektórych wyrazach)",
+     "type": "word"
+    },
+    {
+     "en": "Ф ф",
+     "pl": "„f” – jak polskie f",
+     "type": "word"
+    },
+    {
+     "en": "Ж ж",
+     "pl": "„ż” – jak polskie ż",
+     "type": "word"
+    },
+    {
+     "en": "Ш ш",
+     "pl": "„sz” – jak polskie sz",
+     "type": "word"
+    },
+    {
+     "en": "Ч ч",
+     "pl": "„cz” – jak polskie cz",
+     "type": "word"
+    },
+    {
+     "en": "Щ щ",
+     "pl": "„szcz” (miękkie) – jak „szcz” w „szczotka”",
+     "type": "word"
+    },
+    {
+     "en": "Ц ц",
+     "pl": "„c” – jak polskie c",
+     "type": "word"
+    },
+    {
+     "en": "Й й",
+     "pl": "„j” – jak polskie j",
+     "type": "word"
+    },
+    {
+     "en": "Я я",
+     "pl": "„ja” – jak polskie ja",
+     "type": "word"
+    },
+    {
+     "en": "Ю ю",
+     "pl": "„ju” – jak polskie ju",
+     "type": "word"
+    },
+    {
+     "en": "Ё ё",
+     "pl": "„jo” – jak polskie jo",
+     "type": "word"
+    },
+    {
+     "en": "И и",
+     "pl": "„i” – jak polskie i",
+     "type": "word"
+    },
+    {
+     "en": "Ы ы",
+     "pl": "„y” – jak polskie y",
+     "type": "word"
+    },
+    {
+     "en": "Ь ь",
+     "pl": "znak miękki – bez własnego dźwięku, zmiękcza poprzednią spółgłoskę",
+     "type": "word"
+    },
+    {
+     "en": "Ъ ъ",
+     "pl": "znak twardy – bez własnego dźwięku, rozdziela przedrostek od samogłoski",
+     "type": "word"
+    }
+   ]
+  }
+ ]
+}
